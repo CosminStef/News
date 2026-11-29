@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Daily personal briefing — dental, AI, technology, psychology, education, medicine, economy, politics. Verified, sourced, concise.">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — 29 November 2026</title>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#161a22; --panel-2:#1b212b; --text:#e6e9ef; --muted:#9aa4b2;
+    --line:#262d39; --accent:#4da3ff; --accent-2:#7cc6a6;
+    --verified:#2f9e6b; --partial:#c9972b; --unverified:#b85c5c;
+    --chip-bg:#1f2733;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:0 16px 64px;}
+  header.top{
+    padding:28px 0 18px; border-bottom:1px solid var(--line); margin-bottom:8px;
+  }
+  .kicker{color:var(--accent); font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:12.5px;}
+  h1{font-size:28px; line-height:1.2; margin:6px 0 6px; font-weight:700;}
+  .date{color:var(--muted); font-size:15px;}
+  .lead{
+    background:var(--panel); border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; margin:16px 0 6px; color:var(--muted); font-size:14.5px;
+  }
+  .lead strong{color:var(--text);}
+  nav.toc{
+    background:var(--panel); border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; margin:18px 0 26px;
+  }
+  nav.toc h2{font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 10px;}
+  nav.toc ol{margin:0; padding-left:20px; columns:2; column-gap:22px;}
+  @media(max-width:520px){nav.toc ol{columns:1;}}
+  nav.toc li{margin:4px 0; break-inside:avoid;}
+  nav.toc a{color:var(--text); text-decoration:none;}
+  nav.toc a:hover{color:var(--accent);}
+  section.cat{margin:34px 0 0; scroll-margin-top:16px;}
+  section.cat > h2{
+    font-size:21px; margin:0 0 4px; padding-bottom:8px; border-bottom:2px solid var(--line);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  section.cat > h2 .num{color:var(--accent); font-weight:700;}
+  h3.sub{font-size:15px; text-transform:uppercase; letter-spacing:.05em; color:var(--accent-2); margin:22px 0 10px;}
+  article.item{
+    background:var(--panel); border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; margin:10px 0;
+  }
+  article.item h4{margin:0 0 6px; font-size:17px; line-height:1.3;}
+  article.item p{margin:0 0 10px; color:var(--text); font-size:15.5px;}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:12.5px;}
+  .chip{
+    display:inline-flex; align-items:center; gap:5px; padding:2px 9px; border-radius:999px;
+    background:var(--chip-bg); color:var(--muted); border:1px solid var(--line);
+  }
+  .chip.date{color:var(--muted);}
+  .conf{font-weight:600; border:none; color:#fff;}
+  .conf.v{background:var(--verified);}
+  .conf.p{background:var(--partial); color:#1a1200;}
+  .conf.u{background:var(--unverified);}
+  .src{font-size:12.5px;}
+  .src a{color:var(--accent); text-decoration:none; word-break:break-word;}
+  .src a:hover{text-decoration:underline;}
+  .src a + a{margin-left:0;}
+  .srcs{display:flex; flex-direction:column; gap:2px; margin-top:2px;}
+  .none{color:var(--muted); font-style:italic; padding:8px 2px; font-size:15px;}
+  .note{
+    background:var(--panel-2); border-left:3px solid var(--accent); border-radius:8px;
+    padding:10px 14px; margin:10px 0; color:var(--muted); font-size:14px;
+  }
+  .backtop{display:inline-block; margin-top:10px; font-size:12.5px; color:var(--muted); text-decoration:none;}
+  .backtop:hover{color:var(--accent);}
+  footer{margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px;}
+  footer a{color:var(--accent); text-decoration:none;}
+  .legend{display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 0;}
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+<header class="top">
+  <div class="kicker">Personal Morning Briefing</div>
+  <h1>Daily Briefing</h1>
+  <div class="date">Sunday, 29 November 2026</div>
+  <div class="legend">
+    <span class="chip conf v">Verified</span>
+    <span class="chip conf p">Partial</span>
+    <span class="chip conf u">Unverified</span>
+  </div>
+</header>
+
+<div class="lead">
+  <strong>Editor's note.</strong> This edition covers the 24–72h window (≈26–29 Nov 2026). This falls on the US Thanksgiving weekend, so hard-news flow — especially M&A, political appointments and legislation — is unusually thin. Where nothing qualified strictly within the window, the freshest sourceable item is given with its real date and flagged accordingly. Every item shows a confidence level and at least one source; single-source or vendor-only items are marked <em>Partial</em> or <em>Unverified</em>. Summaries are paraphrased.
+</div>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">Artificial Intelligence</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psych">Psychology</a></li>
+    <li><a href="#edu">Education</a></li>
+    <li><a href="#med">Medicine</a></li>
+    <li><a href="#econ">Economy</a></li>
+    <li><a href="#pol">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ===================== 1. DENTAL ===================== -->
+<section class="cat" id="dental">
+  <h2><span class="num">1.</span> Dental</h2>
+
+  <h3 class="sub">Medical discoveries</h3>
+  <article class="item">
+    <h4>Omega-3 plus low-dose aspirin rivals antibiotics for severe gum disease</h4>
+    <p>A randomized trial in 109 patients found that six months of adjunctive omega-3 (3 g/day) with low-dose aspirin produced periodontitis outcomes close to the standard antibiotic arm (amoxicillin + metronidazole): roughly 57.7% of the supplement group reached the treatment goal versus ~58.6% on antibiotics. Combining both gave no extra benefit, and no serious side effects were reported. The authors frame it as a possible alternative for selected patients, not a replacement, and call for larger studies.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">26 Nov 2026</span>
+      <span class="chip">Journal of Periodontology</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.sciencedaily.com/releases/2026/11/261126033031.htm">ScienceDaily</a>
+      <a href="https://www.oralhealthgroup.com/clinical/dental-research/omega-3-and-aspirin-show-surprisingly-similar-results-to-antibiotics-in-treating-severe-gum-disease-1003998328">Oral Health Group</a>
+      <a href="https://www.drugs.com/news/aspirin-omega-3-combo-matches-antibiotics-treating-gum-trial-finds-130966.html">Drugs.com</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>No link found between water fluoridation and cognitive decline</h4>
+    <p>Trinity College Dublin researchers reported in the Journal of Dental Research that lifetime exposure to community-fluoridated water showed no association with poorer cognitive function in older Irish adults. The finding pushes back on claims connecting fluoridation to cognitive harm. A second independent primary confirmation could not be opened this session, so it is flagged Partial.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">~9 Nov 2026</span>
+      <span class="chip">outside strict window</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://journals.sagepub.com/home/jdr">Journal of Dental Research (SAGE)</a>
+    </div>
+  </article>
+
+  <h3 class="sub">New technologies (implants, scanners, software, launches)</h3>
+  <div class="note">Context: the Greater New York Dental Meeting (GNYDM), the largest US dental trade show, runs 29 Nov–1 Dec 2026 at the Javits Center. Many "launches" this week are booth debuts and vendor marketing rather than independently reviewed products.</div>
+  <article class="item">
+    <h4>Owandy adds AI auto-segmentation to QuickVision 3D implant software</h4>
+    <p>Owandy Radiology is debuting automatic AI segmentation for its QuickVision 3D planning software at GNYDM. The tool separates teeth, jawbones and the mandibular canal on CBCT scans so a planned implant site can be assessed against bone, roots and the nerve canal, and isolates individual teeth for endodontic planning. The platform already overlays digital impressions on CBCT and simulates placement from a library of 100+ implant brands. Vendor-sourced; no independent accuracy review.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">announced 25 Nov, debuts 29 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.drbicuspid.com/clinical/treatment-software/ai/article/15379747/owandy-adds-ai-features-to-quickvision-3d">Dr. Bicuspid</a>
+      <a href="https://www.dentalcompare.com/News/580780-Owandy-Radiology-to-Highlight-its-Integrated-Dental-Implant-Digital-Workflow-System-at-GNYDM/">Dental Compare</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>SprintRay begins shipping "Foundation" intraoral scanner and "Nano" chairside line</h4>
+    <p>SprintRay's wireless full-color intraoral scanner (Foundation, for its ScanOS software) and the Nano Series chairside print/wash/cure ecosystem — unveiled at 3DNext 2026 — are stated to begin first US shipments in November 2026. It extends the company beyond 3D printing into a connected digital-dentistry platform. Launch event is several weeks old; only the ship date falls in-window.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">shipments begin Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.prnewswire.com/news-releases/sprintray-expands-beyond-3d-printing-with-connected-digital-dentistry-platform-unveiled-at-3dnext-2026-302906373.html">PR Newswire</a>
+      <a href="https://news.digital-dentistry.org/news/sprintray-expands-beyond-3d-printing-with-connected-digital-dentistry-platform-unveiled-at-3dnext-2026/">DDS News</a>
+    </div>
+  </article>
+
+  <h3 class="sub">New clinic processes (call center, patient care, SOP)</h3>
+  <p class="none">Nothing relevant in the last 24h. The space is active but current material is evergreen vendor marketing (AI dental receptionists, after-hours call capture) rather than dated news or published SOPs. Frequently repeated — but self-reported and not independently verified — vendor claims include that ~30% of dental calls go unanswered during business hours and that after-hours accounts for ~27% of call volume. Treat as market color only.</p>
+
+  <h3 class="sub">Clinic sales &amp; acquisitions</h3>
+  <article class="item">
+    <h4>Park Dental Partners completes acquisition of Village Family Dental DSO (~$46M)</h4>
+    <p>Park Dental Partners (NASDAQ: PARK) closed its purchase of the Village Family Dental support organization, entering North Carolina as its fourth state. The deal adds 12 locations and 47 doctors, taking Park to roughly 270 affiliated doctors across about 100 locations; practices keep their brands and local leadership. Terms were cash plus 474,535 restricted rollover-equity shares, with Becker's reporting value up to ~$46M.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">closed 6 Nov, announced 9 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.sec.gov/Archives/edgar/data/0002069604/000110465926124485/tm2629264d1_8k.htm">SEC 8-K</a>
+      <a href="https://www.globenewswire.com/news-release/2026/11/09/3398528/0/en/park-dental-partners-completes-acquisition-of-village-family-dental-support-services-organization-expands-into-north-carolina.html">GlobeNewswire (company release)</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Straine makes its first Indiana acquisition</h4>
+    <p>Sacramento-based dental group Straine acquired a practice in Indiana, its first partnership in that state. No financial terms were disclosed. Single-source listing only.</p>
+    <div class="meta">
+      <span class="chip conf u">Unverified</span>
+      <span class="chip date">~19 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.beckersdental.com/">Becker's Dental</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Romania — no new clinic transaction in-window</h4>
+    <p>No new Romanian dental-clinic deal surfaced within the window. Market context: a 2026 report estimates more than 85% of Romania's dental market is still individual offices, with the top ~10 consolidators holding only 12–15% of service value — a fragmented, actively consolidating market. The freshest Romanian-linked deals are older (Dental Holding's agreed takeover of Greek distributor Memodent, announced Jan 2026; Dental Elite's ~€2M three-clinic expansion, May 2026).</p>
+    <div class="meta">
+      <span class="chip conf p">Partial — context only</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.romania-insider.com/dental-holding-acquisition-greece-jan-2026">Romania Insider (Memodent)</a>
+      <a href="https://www.dentalelite.ro/blog/2-milioane-de-euro-investitie-in-extinderea-dental-elite-3-noi-clinici-stomatologice-inaugurate-in-tara/">Dental Elite</a>
+    </div>
+  </article>
+
+  <h3 class="sub">Key-people moves (leadership / doctors)</h3>
+  <article class="item">
+    <h4>Align Technology names Jennifer L. Davis as CEO</h4>
+    <p>Align Technology (Invisalign, iTero) named Jennifer L. Davis — formerly CEO of P&amp;G's Health Care business — president and CEO, effective 31 December 2026, succeeding Joseph M. Hogan (CEO since 2015). She joined as CEO-elect and director on 2 November 2026. LinkedIn was not accessed directly this session.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">appointed 2 Nov, CEO from 31 Dec 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.drbicuspid.com/dental-business/industry-updates/article/16050447/align-technology-names-new-ceo">Dr. Bicuspid</a>
+      <a href="https://www.sec.gov/Archives/edgar/data/0001097149/000109714926000078/algn-20261026.htm">SEC 8-K</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Parkview Dental Partners appoints Jon Gregoire as CEO</h4>
+    <p>Parkview Dental Partners, a Sarasota, Florida DSO serving Gulf Coast practices, named Jon Gregoire CEO. Gregoire co-founded Cornerstone Dental Partners in 2018 and served as its COO. Coverage dates conflict (Dr. Bicuspid 19 Nov vs Dentistry Today 3 Nov), so the exact date is unresolved.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">early–mid Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.drbicuspid.com/">Dr. Bicuspid</a>
+    </div>
+  </article>
+
+  <h3 class="sub">Lab processes &amp; technologies</h3>
+  <article class="item">
+    <h4>3D Systems releases MJP 300 and advances jetted-denture workflow at Formnext</h4>
+    <p>3D Systems summarized a year of milestones culminating at Formnext 2026 (17–20 Nov), including release of the MJP 300 MultiJet printer and continued investment in its Jetted Denture workflow for dental labs. Single company release; nothing strictly in the 24–72h window for labs.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">16 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.globenewswire.com/news-release/2026/11/16/3404166/8852/en/3d-systems-announces-a-year-of-milestones-in-3d-printing-culminating-at-formnext-2026.html">GlobeNewswire</a>
+    </div>
+  </article>
+
+  <h3 class="sub">Courses &amp; education — online English dental CE (market scan)</h3>
+  <article class="item">
+    <h4>How English-language online dental CE is sold internationally</h4>
+    <p>The dominant model is free-to-access, manufacturer-sponsored CE (live and on-demand webinars) monetized through sponsors and lead generation rather than course fees (e.g. Viva Learning, Glidewell Dental Education, Colgate Oral Health Network); paid/subscription and directory models also exist (Dentaltown OnlineCE, World Dental Academy). Cross-border selling hinges on CE-credit recognition (AGD PACE / ADA CERP), which is what lets a US-origin course be sold to dentists abroad. Consistently high-demand topics: digital dentistry / CAD-CAM (CEREC, Exocad), implants, clear aligners, endodontics, cosmetic/restorative, practice management and, increasingly, AI in practice. Evergreen market scan — flagged Unverified as "news."</p>
+    <div class="meta">
+      <span class="chip conf u">Unverified (market scan)</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.vivalearning.com/">Viva Learning</a>
+      <a href="https://glidewelldental.com/education">Glidewell Education</a>
+      <a href="https://www.worlddentalacademy.com/">World Dental Academy</a>
+    </div>
+  </article>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 2. AI ===================== -->
+<section class="cat" id="ai">
+  <h2><span class="num">2.</span> Artificial Intelligence</h2>
+
+  <h3 class="sub">General</h3>
+  <article class="item">
+    <h4>Nvidia halts AI-server shipments to four Southeast Asian countries</h4>
+    <p>Nvidia reportedly told hardware partners Dell and Super Micro to stop shipping AI servers to Singapore, Malaysia, Thailand and Indonesia after a new US Commerce Department interim rule (effective ~19 Nov) required export licenses for advanced AI chips bound for data-center operators in those countries plus Brazil. The move ties into tightening US controls aimed at preventing chip diversion to China and threatens the region's data-center buildout; reports disagree on whether the pause is temporary.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">26–27 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://qz.com/nvidia-pauses-server-shipments-southeast-asia-export-controls-112726">Quartz</a>
+      <a href="https://www.benzinga.com/markets/tech/26/11/63661506/">Benzinga</a>
+      <a href="https://www.techtimes.com/articles/331670/20261127/">TechTimes</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Nvidia and Microsoft expand AI partnership across Azure, Foundry and Windows</h4>
+    <p>Nvidia and Microsoft announced an expanded AI partnership spanning Azure cloud, Microsoft Foundry, edge systems and Windows PCs, including Microsoft adopting Nvidia RTX PRO 6000 Blackwell GPUs for Bing search models. Only one trade outlet was found, so it is flagged Partial.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">~23 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://datacenter.news/story/nvidia-microsoft-expand-ai-partnership-across-azure">datacenter.news</a>
+    </div>
+  </article>
+  <div class="note">A wave of "new frontier-model launches" (various GPT, Gemini, Claude, Qwen and Meta releases) is circulating on aggregator blogs for late November, but the dates and model lists conflict across sites and none could be corroborated against official vendor release notes this session. Not reported as fact — <strong>Unverified</strong>; confirm against vendor release notes before relying on any of it.</div>
+
+  <h3 class="sub">For a large dental clinic (market perspective)</h3>
+  <article class="item">
+    <h4>Study: patients accept clinician-mediated AI radiograph explanations, reject AI-only diagnosis</h4>
+    <p>A clinical study of ~52 dental patients found strong enthusiasm for AI-generated explanations of their radiographs <em>when a dentist stays involved</em>, but clear rejection of fully automated AI diagnosis without a clinician. The practical read for a large clinic: position AI imaging as a patient-communication and case-acceptance aid with the dentist retaining the diagnostic role, not as an autonomous diagnoser. Likely from a single press release, so treated as one underlying source.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">~25–26 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://bioengineer.org/dental-patients-value-ai-assistance-but-reject-automated-diagnosis-without-clinicians/">Bioengineer.org</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Dental AI-imaging accuracy still needs clinician oversight</h4>
+    <p>A peer-reviewed editorial on AI in dental and maxillofacial radiology stresses the move from proof-of-concept toward clinically trustworthy, commercial tools. It cites an evaluation of the Diagnocat system reporting perfect specificity (1.00) but only moderate sensitivity (0.78), with accuracy varying by tooth type — a useful caution that caries/pathology-detection AI still misses cases. Single academic source.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">~7 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13761917/">PubMed Central (editorial)</a>
+    </div>
+  </article>
+  <p class="none">Note: no new funding or product launch could be sourced in-window for the major dental-AI vendors (Overjet, Pearl, VideaHealth); circulating figures conflict badly across sites.</p>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 3. TECHNOLOGY ===================== -->
+<section class="cat" id="tech">
+  <h2><span class="num">3.</span> Technology — patents &amp; launches</h2>
+
+  <h3 class="sub">Global</h3>
+  <article class="item">
+    <h4>Apple granted patent for "focused listening" between devices</h4>
+    <p>Apple was reported granted a US patent covering technology that lets a user hear audio from an external or public speaker through their own earbuds or headphones — a "focused listening" relay. Reported by two independent outlets; the USPTO patent number could not be opened directly this session.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">24 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.mactech.com/2026/11/24/apple-granted-patent-for-electronic-devices-for-focused-listening/">MacTech</a>
+      <a href="https://appleworld.today/2026/11/apple-granted-patent-for-electronic-devices-for-focused-listening/">AppleWorld.Today</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Fovia launches "F.A.S.T. AI Coding Copilot" for medical-imaging apps</h4>
+    <p>Medical-imaging software firm Fovia announced F.A.S.T. AI Coding Copilot, a tool to speed development of medical-imaging applications, via newswire. It is adjacent to — not specifically — dental imaging. Single primary newswire release, no second independent outlet found.</p>
+    <div class="meta">
+      <span class="chip conf p">Partial</span>
+      <span class="chip date">28 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://globenewswire.com/news-release/2026/11/28/3411547/0/en/fovia-launches-f-a-s-t-ai-coding-copilot">GlobeNewswire</a>
+    </div>
+  </article>
+
+  <h3 class="sub">Romania</h3>
+  <article class="item">
+    <h4>Cosmio FinTech (Cluj-Napoca) launches with €200,000 investment</h4>
+    <p>A Romanian startup combining AI, automation and accounting/financial expertise launched on the local market after a €200,000 round (founder funds plus a private angel) and selection into the Rubik Hub MVP Accelerator. Single source, essentially a company/PR announcement, and just outside the strict window.</p>
+    <div class="meta">
+      <span class="chip conf u">Unverified</span>
+      <span class="chip date">~18 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.revistabiz.ro/">Revista Biz</a>
+    </div>
+  </article>
+  <p class="none">OSIM (Romanian patent office): no November 2026 invention bulletin or Romania-specific grant from the last 72h could be sourced — nothing verifiable in the window.</p>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 4. PSYCHOLOGY ===================== -->
+<section class="cat" id="psych">
+  <h2><span class="num">4.</span> Psychology</h2>
+
+  <h3 class="sub">Adults — one science-backed finding</h3>
+  <article class="item">
+    <h4>A "circadian" subtype of depression is proposed (DSM-5 relevant)</h4>
+    <p>University of Sydney researchers, analysing more than 10,000 adults in the Australian Genetics of Depression Study, propose a distinct "circadian depression" subtype affecting roughly one in four people with severe or recurrent depression. It features earlier onset, more severe symptoms, seasonal shifts, oversleeping and waking exhausted, and appears to respond less well to standard antidepressants — challenging the DSM-5 treatment of major depressive disorder as a single category and arguing for subtyping to guide treatment. Observational, single cohort; the subtype is "proposed."</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">release 21 Oct, coverage to 23 Nov 2026</span>
+      <span class="chip">British Journal of Psychiatry</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.sydney.edu.au/news-opinion/news/2026/10/21/researchers-identify-circadian-subtype-of-depression-.html">University of Sydney</a>
+      <a href="https://www.sciencedaily.com/releases/2026/11/261123005352.htm">ScienceDaily</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Exercise frequency may matter more than intensity for anxiety and depression</h4>
+    <p>A study of more than 10,000 Norwegian college students found that those exercising less frequently were more likely to show depression and anxiety a year later, with frequency a more consistent predictor than intensity. The authors stress it is observational and cannot prove exercise prevents these conditions, as reverse causation (depression reducing activity) is possible. Relevant to DSM-5 major-depressive and generalized-anxiety risk.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">19 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.sciencedaily.com/releases/2026/11/261119194601.htm">ScienceDaily</a>
+      <a href="https://www.earth.com/lifestyle/exercise-frequency-depression-anxiety-students/">Earth.com</a>
+    </div>
+  </article>
+  <div class="note">Background, not new: a widely re-shared piece on a single 25 mg psilocybin dose easing depression within days is based on a JAMA Network Open study from <strong>May 2026</strong> (small, functional unblinding) that merely resurfaced in the news on 26–27 Nov. Noted for context only.</div>
+
+  <h3 class="sub">Children — Andrei (~6, born 2020): brain development &amp; what to watch</h3>
+  <article class="item">
+    <h4>Executive function is coming online</h4>
+    <p>Around ages 5–7 the prefrontal cortex matures gradually (it is among the last brain regions to reach adult maturity), supporting large gains in executive function — working memory, attention-shifting and inhibitory control. Much of this develops after age 5, making this a key window. Parents can support it with routines, games with rules, and gradually increasing responsibility, rather than expecting adult-level self-control. (Reference, not news.)</p>
+    <div class="meta">
+      <span class="chip conf v">Verified reference</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://developingchild.harvard.edu/guide/what-is-executive-function/">Harvard Center on the Developing Child</a>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2792574">Best &amp; Miller, review (PMC)</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Pruning and myelination keep speeding up learning — and what to watch this year</h4>
+    <p>At six, the brain continues synaptic pruning (removing unused connections) and myelination (insulating pathways), which together raise processing speed and underpin faster learning. Typical six-year-olds can focus on a school task for ~15 minutes, begin sounding out simple words using letter sounds, and have a fast-growing vocabulary — with wide variation between children. Over the coming year, watch for: following multi-step directions and ~15+ minutes of focus; emerging phonics and early writing; fine-motor skills (cutting shapes, tying laces); cooperative play and managing frustration. Persistent difficulty in any of these, or loss of previously acquired skills, warrants a pediatric/developmental check.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified reference</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.aap.org/en/patient-care/developmental-surveillance-and-screening-patient-care/developmental-milestones/">AAP developmental milestones</a>
+      <a href="https://sesameworkshop.org/resources/milestones-your-six-year-old/">Sesame Workshop</a>
+    </div>
+  </article>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 5. EDUCATION ===================== -->
+<section class="cat" id="edu">
+  <h2><span class="num">5.</span> Education</h2>
+
+  <h3 class="sub">The next ~20 years vs. the classic school model</h3>
+  <article class="item">
+    <h4>OECD's four scenarios for schooling to 2040</h4>
+    <p>OECD's "Back to the Future of Education" deliberately offers four scenarios rather than a forecast: (1) <em>Schooling Extended</em> — schools persist and expand with more digital tools; (2) <em>Education Outsourced</em> — learning shifts to diverse market and community providers; (3) <em>Schools as Learning Hubs</em> — schools remain but open to community and flexible learning; (4) <em>Learn-as-you-go</em> — learning dissolves into AI-enabled, continuous, anytime/anywhere models. The report explores possibilities without predicting one.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip">reference</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.oecd.org/en/about/projects/future-of-education-and-skills-2030.html">OECD Future of Education &amp; Skills</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>AI and automation will reshape ~27% of jobs — pressure on curricula</h4>
+    <p>OECD estimates about 27% of jobs across member countries are at high risk of significant change from AI and automation. Its Future of Education and Skills 2030/2040 work uses this to argue for teaching adaptability, agency and transferable skills over rote content, with 2025/2026 framing stressing future-ready skills, inclusion and lifelong learning. The broad direction: the one-size classroom is likely to diversify toward flexible, tech-mediated, lifelong models rather than be replaced outright.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.oecd.org/en/topics/sub-issues/trends-shaping-education-and-skills.html">OECD Trends Shaping Education</a>
+      <a href="https://www.oecd.org/en/blogs/2026/02/from-bratislava-to-the-classroom-what-young-people-want-from-education-in-2040.html">OECD (2026)</a>
+    </div>
+  </article>
+
+  <h3 class="sub">Educating a child of Andrei's age (~6)</h3>
+  <article class="item">
+    <h4>Guided play works as well as direct instruction at this age</h4>
+    <p>A Cambridge-affiliated meta-analysis found that "guided play" — where an adult sets a learning goal but the child explores with gentle steering — supports learning at least as well as direct instruction up to around age 8, with the strongest effects in numeracy and no evidence it underperforms. The practical takeaway: pair purposeful play with clear learning goals rather than choosing one or the other.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://news.educ.cam.ac.uk/node/138">University of Cambridge</a>
+      <a href="https://edsource.org/updates/kids-learn-as-much-from-guided-play-as-from-direct-instruction-report-finds">EdSource</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Pair play with explicit, systematic phonics</h4>
+    <p>For a six-year-old learning to read, evidence-based practice combines playful, print-rich activities with explicit, systematic phonics — widely regarded as an essential component of effective early reading instruction. Play can embed it (letter-sound games, labelling, pretend writing), and children this age typically begin sounding out simple words using letter sounds and context.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.the74million.org/zero2eight/the-science-of-reading-and-play-go-hand-in-hand-schools-must-make-it-happen/">The 74</a>
+      <a href="https://www.pbs.org/parents/learn-grow/age-6/literacy/reading">PBS Parents</a>
+    </div>
+  </article>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 6. MEDICINE ===================== -->
+<section class="cat" id="med">
+  <h2><span class="num">6.</span> Medicine</h2>
+  <div class="note">No brand-new (26–29 Nov) peer-reviewed journal "first" met the two-source bar; several late-November headlines are re-runs of earlier-November papers. The advances below are this month's strongest, well-sourced items, each with its true date.</div>
+
+  <article class="item">
+    <h4>Daraxonrasib + chemo shrank most first-line metastatic pancreatic tumours (early phase)</h4>
+    <p>An early phase 1/2 study (RMC-GI-102) combining the RAS(ON) inhibitor daraxonrasib with chemotherapy in previously untreated metastatic pancreatic cancer reported a 60.7% objective tumour-shrinkage rate across 61 patients, with about 90% achieving shrinkage or stable disease. It is single-arm with no chemo-only control, so it cannot yet prove benefit over chemotherapy; it builds on the drug's pivotal phase 3 (NEJM, May 2026) and an August 2026 FDA approval for previously-treated disease.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified (early phase)</span>
+      <span class="chip date">reported Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.dana-farber.org/newsroom/news-releases/2026/rason-inhibitor-daraxonrasib-shows-promising-results-in-advanced-pancreatic-cancer-phase-12-study">Dana-Farber</a>
+      <a href="https://www.emjreviews.com/oncology/news/fda-approved-pancreatic-cancer-drug-shrinks-tumors-in-new-trial/">EMJ</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>AML vaccine (galinpepimut-S) hit its survival endpoint in phase 3</h4>
+    <p>SELLAS reported topline phase 3 REGAL results (126 relapsed AML patients in second-or-later remission, transplant-ineligible): the WT1-targeting peptide vaccine reached median overall survival of 24.0 vs 14.7 months against best available therapy (HR 0.59, p=0.035) — about 41% lower risk of death. The data are company-reported, topline and not yet peer-reviewed, with FDA discussions planned for 2027.</p>
+    <div class="meta">
+      <span class="chip conf p">Verified event / Partial data</span>
+      <span class="chip date">17 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.fiercebiotech.com/biotech/sellas-marks-nine-month-survival-benefit-late-stage-leukemia-vaccine-study">Fierce Biotech</a>
+      <a href="https://oncodaily.com/hematology/galinpepimut-s-cancer-vaccine-636642">OncoDaily</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Experimental drug tears down a tumour's protective "wall" (preclinical)</h4>
+    <p>MedPacto (Seoul) researchers report FEBP-sTβRII, which breaks the TGF-β-driven fibrotic barrier shielding tumours and lets T cells infiltrate. In mice it eliminated tumours in 75% of an aggressive pancreatic model, prevented breast-cancer lung metastases, and produced lasting immune memory (cured mice rejected re-introduced cancer). Preclinical only (mice); human trials are planned. Published in Cancer Cell on 9 Nov, re-covered ~26 Nov.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified (preclinical)</span>
+      <span class="chip date">9 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.eurekalert.org/news-releases/1151161">EurekAlert</a>
+      <a href="https://medicalxpress.com/news/2026-11-experimental-drug-aggressive-pancreatic-tumors.html">Medical Xpress</a>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Low-cost material for injectable glucose sensing (proof-of-concept)</h4>
+    <p>Texas A&amp;M researchers showed that β-mannopentaose can replace a roughly 10× pricier variant in an experimental non-enzymatic, near-infrared injectable glucose sensor, with the hydrogel assay keeping over 94% function across seven days — potentially cutting continuous-monitoring costs. Proof-of-concept in artificial interstitial fluid; no human trials yet.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified (proof-of-concept)</span>
+      <span class="chip date">3 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://stories.tamu.edu/news/2026/11/03/researchers-develop-glucose-sensor-component-at-one-tenth-the-cost/">Texas A&amp;M</a>
+      <a href="https://www.eurekalert.org/news-releases/1150308">EurekAlert</a>
+    </div>
+  </article>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 7. ECONOMY ===================== -->
+<section class="cat" id="econ">
+  <h2><span class="num">7.</span> Economy — M&amp;A</h2>
+
+  <h3 class="sub">European Union (&gt; €100M)</h3>
+  <article class="item">
+    <h4>EU clears Deutsche Börse's €5.3bn takeover of Allfunds, unconditionally</h4>
+    <p>The European Commission granted unconditional first-phase antitrust clearance to Deutsche Börse's roughly €5.3bn acquisition of Amsterdam-listed fund-distribution platform Allfunds. The German exchange operator, which agreed the deal in January 2026, now expects to close in the first half of 2027 in what is described as its largest acquisition ever. This is the clearance of an earlier-announced deal — the main EU-level M&amp;A event inside the window.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">27 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.bloomberg.com/news/articles/2026-11-27/deutsche-boerse-s-5-3-billion-allfunds-deal-gets-eu-approval">Bloomberg</a>
+      <a href="https://www.law360.com/financial-services-uk/articles/2560314">Law360</a>
+    </div>
+  </article>
+
+  <h3 class="sub">USA / China (&gt; $100M)</h3>
+  <article class="item">
+    <h4>Sanofi to acquire US biotech Insmed for ~$41bn</h4>
+    <p>French pharma group Sanofi agreed to buy US respiratory and rare-disease biotech Insmed for $175 per share in cash — about $41.0bn (€37.6bn) and roughly a 46% premium to Insmed's 18 Nov close. The deal brings Sanofi the drugs Brinsupri (brensocatib) and Arikayce plus an early-stage respiratory program, helping offset its looming Dupixent patent cliff. Announced 24 Nov, just at the edge of the window, but the largest recent US-target deal.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified</span>
+      <span class="chip date">24 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm">Sanofi press release (SEC 6-K)</a>
+      <a href="https://www.tradingview.com/news/prnewswire:e8c0bb070f42e:0-a-41-billion-deal-and-three-new-approvals-fill-biotech-s-holiday-week/">PR Newswire recap</a>
+    </div>
+  </article>
+
+  <h3 class="sub">Romania (&gt; €1M)</h3>
+  <article class="item">
+    <h4>Premier Energy finalizes ~€700M purchase of Evryo Group</h4>
+    <p>BVB-listed Premier Energy completed its acquisition of the Evryo Group from Macquarie-managed funds, a deal valued at about €700M that includes regulated distributor Distribuție Energie Oltenia, serving south-western Romania. The purchase was structured via 100% of Felix Distribution Holdings and Evryo Power and backed by a five-year ~€825–850M syndicated facility; the Competition Council had already cleared it. The €700M deal and structure are well-sourced, but the exact 27 Nov completion date rests on a single outlet (treat the completion date as unverified pending a BVB filing).</p>
+    <div class="meta">
+      <span class="chip conf p">Partial (completion date single-sourced)</span>
+      <span class="chip date">~27 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://m.bvb.ro/FinancialInstruments/SelectedData/NewsItem/PE-Acord-achizitie-Distributie-Energie-Oltenia-de-la-fonduri-ale-Macquarie-AM/368AB">BVB filing (PE)</a>
+      <a href="https://business24.ro/premier-energy/consolidare-prezenta-infrastructura-energetica-romania-preluare-deo-1676303">Business24</a>
+    </div>
+  </article>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 8. POLITICS ===================== -->
+<section class="cat" id="pol">
+  <h2><span class="num">8.</span> Politics</h2>
+
+  <h3 class="sub">New leadership appointments (EU / Romania / USA)</h3>
+  <p class="none">Nothing firmly new in the last 24–72h across the three jurisdictions. Romania: a government reshuffle of the Luca Niculescu cabinet is under active discussion before Christmas (PSD pressure on several ministers, incl. Finance Minister Alexandru Nazare), but no resignation or new appointment has been officially confirmed. EU: the nearest moves are new Commission <em>directors</em> named 12 and 18 Nov — just before the window. USA: no full-Senate confirmation landed in the window (nearest: a committee advanced an FCC nominee on 18 Nov).</p>
+
+  <h3 class="sub">New laws adopted (Romania / EU / USA)</h3>
+  <p class="none">Nothing published strictly in the window. Romania: no new acts in Monitorul Oficial on 28 Nov; the most recent substantive laws are earlier in the month (e.g. Law 219/2026 amending the e-communications privacy law, in force 22 Nov; Law 217/2026 amending social-assistance Law 292/2011, in force 16 Nov). EU (EUR-Lex): nothing relevant newly adopted in the window. USA: no bill was signed during the Thanksgiving recess; the most recent batch was signed Fri 20 Nov (below).</p>
+  <article class="item">
+    <h4>USA — most recent bills signed into law (20 Nov, just before window)</h4>
+    <p>Four bills were signed on 20 Nov 2026: the "Common Cents Act" (H.R. 10167), directing Treasury to halt penny production except collector coins and to round cash transactions to the nearest nickel; the "Claiming Age Clarity Act" (H.R. 5284), requiring clearer SSA wording on how claiming age affects benefits; the "Criminal History Access Act" (H.R. 8352), letting DOJ share federal criminal-ID records with state POST agencies; and H.R. 10159, a Fort Bragg land conveyance to North Carolina. Signings are verified via White House statements; exact effective dates and Federal Register numbers were not independently confirmed.</p>
+    <div class="meta">
+      <span class="chip conf v">Verified (signings)</span>
+      <span class="chip date">20 Nov 2026</span>
+    </div>
+    <div class="srcs src">
+      <a href="https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-5284-h-r-8352-and-h-r-10159-signed-into-law/">White House statement</a>
+      <a href="https://www.newstribune.com/news/2026/nov/22/trump-signs-bill-to-halt-penny-production/">AP via News Tribune (Common Cents Act)</a>
+    </div>
+  </article>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<footer>
+  <p><strong>Daily Briefing</strong> · Edition of 29 November 2026 · <a href="arhiva/2026-11-29.html">Archive</a></p>
+  <p>Research assembled from web sources and cross-checked where possible; confidence levels and dates are shown per item. Summaries are paraphrased. Add to iPhone Home Screen via Share → "Add to Home Screen" to open as an app.</p>
+</footer>
+
+</div>
+</body>
+</html>
