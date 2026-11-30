@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — November 30, 2026</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#181b22; --card2:#1f232c; --border:#2a2f3a;
+    --text:#e7e9ee; --muted:#9aa3b2; --accent:#4f9cf9; --accent2:#7c5cff;
+    --green:#3fb950; --amber:#d8a338; --red:#e5674b;
+  }
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --bg:#f6f7f9; --card:#ffffff; --card2:#f0f2f5; --border:#e2e5ea;
+      --text:#1a1d24; --muted:#5b6370; --accent:#1f6fe0; --accent2:#6a44f2;
+      --green:#1a7f37; --amber:#9a6b00; --red:#c23a1e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:16px;}
+  header.masthead{
+    padding:28px 0 18px; border-bottom:1px solid var(--border); margin-bottom:8px;
+  }
+  .kicker{font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); font-weight:700;}
+  h1{font-size:1.9rem; margin:.2em 0 .1em; line-height:1.15;}
+  .date{color:var(--muted); font-size:1rem; margin:0;}
+  .intro{color:var(--muted); font-size:.92rem; margin-top:14px; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 14px;}
+  nav.toc{
+    background:var(--card); border:1px solid var(--border); border-radius:14px;
+    padding:14px 16px; margin:18px 0 28px;
+  }
+  nav.toc h2{font-size:.85rem; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin:0 0 10px;}
+  nav.toc ol{margin:0; padding-left:1.2em; columns:2; column-gap:22px;}
+  @media(max-width:520px){nav.toc ol{columns:1;}}
+  nav.toc li{margin:4px 0;}
+  nav.toc a{color:var(--text); text-decoration:none; font-size:.95rem;}
+  nav.toc a:hover{color:var(--accent); text-decoration:underline;}
+  section.cat{margin:34px 0; scroll-margin-top:12px;}
+  .cat-head{display:flex; align-items:center; gap:10px; border-bottom:2px solid var(--border); padding-bottom:8px; margin-bottom:6px;}
+  .cat-num{
+    flex:0 0 auto; width:30px; height:30px; border-radius:8px; background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:.95rem;
+  }
+  .cat-head h2{font-size:1.4rem; margin:0;}
+  .sub{font-size:1.02rem; color:var(--accent); margin:22px 0 6px; font-weight:700;}
+  .item{
+    background:var(--card); border:1px solid var(--border); border-radius:12px;
+    padding:14px 16px; margin:12px 0;
+  }
+  .item h4{margin:0 0 6px; font-size:1.05rem; line-height:1.3;}
+  .item p{margin:0 0 10px; font-size:.95rem;}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:.8rem;}
+  .badge{display:inline-block; padding:2px 9px; border-radius:999px; font-weight:700; font-size:.72rem; letter-spacing:.02em;}
+  .b-verified{background:color-mix(in srgb,var(--green) 18%,transparent); color:var(--green); border:1px solid color-mix(in srgb,var(--green) 40%,transparent);}
+  .b-partial{background:color-mix(in srgb,var(--amber) 18%,transparent); color:var(--amber); border:1px solid color-mix(in srgb,var(--amber) 40%,transparent);}
+  .b-unverified{background:color-mix(in srgb,var(--red) 18%,transparent); color:var(--red); border:1px solid color-mix(in srgb,var(--red) 40%,transparent);}
+  .when{color:var(--muted);}
+  .srcs{margin-top:4px; font-size:.8rem;}
+  .srcs a{color:var(--accent); text-decoration:none; margin-right:10px; white-space:nowrap;}
+  .srcs a:hover{text-decoration:underline;}
+  .none{color:var(--muted); font-style:italic; font-size:.92rem; padding:8px 0;}
+  .ctx{border-left:3px solid var(--border); background:var(--card2); border-radius:8px; padding:10px 14px; margin:10px 0; font-size:.9rem; color:var(--muted);}
+  .ctx strong{color:var(--text);}
+  .backtop{font-size:.78rem; color:var(--muted); text-decoration:none; display:inline-block; margin-top:6px;}
+  .backtop:hover{color:var(--accent);}
+  footer{margin:40px 0 24px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:.82rem;}
+  footer a{color:var(--accent); text-decoration:none;}
+  .archive-link{display:inline-block; margin-top:8px; background:var(--card); border:1px solid var(--border); border-radius:10px; padding:8px 14px; color:var(--text); text-decoration:none; font-size:.9rem;}
+  .archive-link:hover{border-color:var(--accent); color:var(--accent);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead" id="top">
+  <div class="kicker">Daily Briefing</div>
+  <h1>Morning News &amp; Analysis</h1>
+  <p class="date">Monday, November 30, 2026</p>
+  <p class="intro">
+    <strong>Editor's note on this edition.</strong> The strict 24–48h window (Nov 28–30) fell on the
+    US Thanksgiving holiday weekend, one of the quietest news periods of the year for regulators,
+    markets and legislatures. Genuinely in-window hard news is thin across several categories. Where a
+    subtopic had no verifiable news in the window, it is marked as such; the freshest substantive items
+    of the week (typically Nov 24–27) are included with their true dates and clearly flagged as recent
+    context. Every item carries a confidence rating and source links. A verification caveat applies
+    throughout: this automated run could not open some primary-source pages directly (network limits),
+    so a share of items rest on cross-referenced reporting rather than opened primary documents — these
+    are rated Partial or Unverified accordingly.
+  </p>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">AI</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psych">Psychology</a></li>
+    <li><a href="#edu">Education</a></li>
+    <li><a href="#medicine">Medicine</a></li>
+    <li><a href="#economy">Economy</a></li>
+    <li><a href="#politics">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ===================== 1. DENTAL ===================== -->
+<section class="cat" id="dental">
+  <div class="cat-head"><div class="cat-num">1</div><h2>Dental</h2></div>
+
+  <div class="sub">Medical discoveries &amp; research</div>
+  <div class="item">
+    <h4>Omega-3 plus low-dose aspirin rivals antibiotics for severe gum disease</h4>
+    <p>A one-year, multicenter, double-blind randomized trial reported that six months of omega-3 (3 g/day) with low-dose aspirin after scaling let 57.7% of severe periodontitis patients reach clinical treatment targets at 12 months — on par with antibiotics (58%) and well above placebo (23.1%). Adding antibiotics on top of the omega-3/aspirin combination gave no extra benefit, and the effect held after supplementation stopped. The endpoint is a surrogate (residual deep pockets), not tooth loss.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Coverage Nov 26, 2026 (~4 days old)</span></div>
+    <div class="srcs"><a href="https://www.sciencedaily.com/releases/2026/11/261126033031.htm">ScienceDaily</a><a href="https://pubmed.ncbi.nlm.nih.gov/42124342/">PubMed (trial)</a><a href="https://medicalxpress.com/news/2026-08-omega-dose-aspirin-antibiotic-results.html">MedicalXpress</a></div>
+  </div>
+  <div class="item">
+    <h4>Integrating dental and medical care improves follow-up</h4>
+    <p>A study in the Journal of Dental Research (University of Utah Health) reported that integrating dental care with medical care raised the odds of patients continuing dental care by roughly 30–60%, offered as support for co-located and integrated care models. The specific figures come from a single located source and were not independently cross-confirmed in this run.</p>
+    <div class="meta"><span class="badge b-unverified">Unverified</span><span class="when">Nov 25, 2026 (outside 48h)</span></div>
+    <div class="srcs"><span class="when">Single aggregator source — verify against Journal of Dental Research before relying on specifics.</span></div>
+  </div>
+
+  <div class="sub">New technologies (implants, scanners, software, launches)</div>
+  <div class="item">
+    <h4>Greater New York Dental Meeting 2026 is live — New Product Showcase Nov 29</h4>
+    <p>GNYDM runs Nov 27–Dec 1 at the Javits Center, with a free New Product Showcase on the exhibit floor on Nov 29 and vendors such as W&amp;H demonstrating sterilization, restorative and implant workflows. It is the week's main real-time venue for product reveals, though no single headline launch was isolated in this run. COSLUS separately said it would showcase its consumer-informed E40 "Dial" cordless water flosser at the show (Booth #4607) — a showcase announcement rather than a spec'd launch.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Nov 29–Dec 1, 2026 (in window)</span></div>
+    <div class="srcs"><a href="https://www.gnydm.com/courses-and-events/">GNYDM</a><a href="https://www.globenewswire.com/news-release/2026/11/27/3411433/0/en/coslus-to-showcase-its-consumer-informed-e40-dial-water-flosser-at-gnydm-2026.html">COSLUS release</a></div>
+  </div>
+  <div class="ctx">
+    <strong>Recent context (outside 48h):</strong> SprintRay's connected digital-dentistry platform (Nano Series hardware, Foundation intraoral scanner) was unveiled at 3DNext 2026 with first shipments expected in Nov 2026 (coverage Nov 13). Medit's iE scanner ($10,999) was announced Oct 1. No brand-new scanner or implant launch was confirmed within Nov 28–30.
+  </div>
+
+  <div class="sub">New clinic processes (call center, patient care, SOP)</div>
+  <p class="none">Nothing relevant in the last 24h. (The broader 2026 trend remains AI voice receptionists and after-hours AI patient support augmenting or replacing human call centers, with "AI-for-routine + human-escalation" hybrids — but these are vendor trend pieces, not dated news.)</p>
+
+  <div class="sub">Clinic sales &amp; acquisitions (Romania + global)</div>
+  <div class="item">
+    <h4>Park Dental Partners completes Village Family Dental DSO acquisition (USA)</h4>
+    <p>Park Dental Partners closed its acquisition of the Village Family Dental DSO in North Carolina — its fourth state — adding 12 locations and 47 doctors. The structure mixed cash and stock, with 474,535 restricted common shares issued to the seller for rollover DSO equity and clinical assets sold then leased back; other terms were undisclosed. Post-deal the group reports roughly 270 affiliated doctors across about 100 locations in four states.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Closed Nov 6, announced Nov 9, 2026 (outside 48h)</span></div>
+    <div class="srcs"><a href="https://www.sec.gov/Archives/edgar/data/0002069604/000110465926124485/tm2629264d1_8k.htm">SEC 8-K</a><a href="https://www.citybiz.co/article/931280/park-dental-partners-acquires-village-family-dental-dso-expanding-into-north-carolina/">citybiz</a></div>
+  </div>
+  <div class="item">
+    <h4>Regina Maria to acquire Dorna Medical (Romania) — general healthcare, partial dental</h4>
+    <p>Romania's Regina Maria Healthcare Network agreed to acquire Dorna Medical, a large integrated provider (laboratory, imaging, outpatient and some dental services) in northern/northeastern Romania. This is a general healthcare M&amp;A deal rather than a dental-specific transaction, and financial terms were not disclosed in available coverage.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Nov 23, 2026 (outside 48h)</span></div>
+    <div class="srcs"><a href="https://www.thediplomat.ro/2026/11/23/dorna-medical-one-of-the-largest-and-most-established-healthcare-providers-in-northern-romania-joins-the-regina-maria-healthcare-network/">The Diplomat Romania</a></div>
+  </div>
+  <p class="none">No verified Romanian dental-specific deal dated Nov 28–30 (only standing classified listings of clinics for sale, which are not transactions).</p>
+
+  <div class="sub">Key-people migrations (leadership / doctors)</div>
+  <p class="none">Nothing relevant in the last 24h. LinkedIn could not be queried directly in this run.</p>
+  <div class="ctx">
+    <strong>Recent moves (outside 48h):</strong> Align Technology named Jennifer L. Davis (from P&amp;G) CEO-elect, effective Dec 31, 2026 (announced ~Nov 2). Parkview Dental Partners named Jon Gregoire CEO (Nov 3). Lightwave Dental named Dr. Clifton Cameron CEO (~Nov 11). ADSO named Dr. AJ Acierno Executive Director (Nov 4).
+  </div>
+
+  <div class="sub">New lab processes &amp; technologies</div>
+  <div class="item">
+    <h4>Standard Dental Labs targets Dec 1 launch of "Bridge" AI platform</h4>
+    <p>Standard Dental Labs is targeting a company-wide Dec 1, 2026 rollout of Bridge, an internally built AI-driven CRM and digital-workflow platform now in live testing, with its AI design module still in development. The same announcement covered its acquisition of M&amp;D Dental Arts (Deltona, Florida). The Dec 1 target makes this the week's most window-relevant lab item, though it rests on a single originating release.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Announced Nov 4–5; launch target Dec 1, 2026</span></div>
+    <div class="srcs"><a href="https://www.globenewswire.com/news-release/2026/11/04/3395669/0/en/standard-dental-labs-acquires-m-d-dental-arts-announces-december-1-launch-target-for-bridge-ai-software.html">GlobeNewswire</a></div>
+  </div>
+
+  <div class="sub">Courses &amp; the online English-language dental course market</div>
+  <p class="none">No hard news dated Nov 28–30. Market-assessment signals below are standing analysis, not dated news.</p>
+  <div class="ctx">
+    <strong>Market read (analysis, not news):</strong> Online/hybrid CE has moved from backup to core delivery, with courses scheduled during working hours rising from ~6% pre-pandemic to ~46%. In the English online market, <strong>compliance and coding reliably sell</strong> — e.g. DEA MATE Act opioid-prescriber compliance and CDT dental-coding certificates — with live 3-credit sessions often around $79. A content gap exists around <strong>medical-dental integration</strong> topics (e.g. diabetes screening), which appear under-served relative to demand and thus a sellable niche. No reliable total market-size figure was verifiable.
+    <div class="srcs"><a href="https://webdental.com/blogs/thousands-of-dental-ce-courses-reveals-about-how-dentists-learn">WebDental analysis</a><a href="https://www.ada.org/education/continuing-education">ADA CE</a></div>
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 2. AI ===================== -->
+<section class="cat" id="ai">
+  <div class="cat-head"><div class="cat-num">2</div><h2>Artificial Intelligence</h2></div>
+
+  <div class="sub">News across any domain</div>
+  <div class="item">
+    <h4>OpenAI countersues Apple over alleged trade-secret theft</h4>
+    <p>OpenAI filed a countersuit in federal court in Northern California alleging Apple stole its trade secrets, pressured shared suppliers, and uses employee data-handling policies to accuse departing staff. It responds to Apple's earlier 2026 suit over two ex-Apple engineers who joined OpenAI. Apple characterized the counterclaims as a distraction.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Nov 27, 2026</span></div>
+    <div class="srcs"><a href="https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit">CNN</a><a href="https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft">AppleInsider</a><a href="https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/">CBS News</a></div>
+  </div>
+  <div class="item">
+    <h4>Japan drafts AI-law amendment with penalties and cyber-safety duties</h4>
+    <p>A working group under Japan's AI strategy panel outlined amendments to the AI Promotion Act that would, for the first time, add penalties for advanced-AI providers. Proposed duties include blocking outputs that describe cyberattack or weapon methods, verifying high-risk users' identities, and reporting serious incidents, with enforcement escalating from recommendation to order to penalty. Nothing is in force yet; a bill is targeted for the 2027 Diet, and reporting names OpenAI and Anthropic as apparent targets.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Nov 27, 2026</span></div>
+    <div class="srcs"><a href="https://www.nippon.com/en/articles/-/58131">Nippon.com</a><a href="https://startupfortune.com/japans-draft-ai-law-would-fine-foreign-ai-companies-that-defy-its-orders/">Startup Fortune</a></div>
+  </div>
+  <div class="item">
+    <h4>Google to require AI agents to use its Workspace MCP servers</h4>
+    <p>Google published a Workspace "AI Tools Addendum" requiring that any AI agent, harness or model-driven tool reach Workspace data only through Google's Workspace MCP servers or CLI, while ordinary apps keep using REST. Technical enforcement begins Feb 1, 2027, with user-confirmation gates on sensitive actions, a 5,000-request/day Standard-tier cap, and billing from Apr 1, 2027 — a notable governance move for the agent ecosystem.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Addendum Nov 24; coverage through Nov 29, 2026</span></div>
+    <div class="srcs"><a href="https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/">Help Net Security</a><a href="https://mlq.ai/news/google-workspace-terms-now-require-ai-agents-to-use-its-mcp-servers/">MLQ.ai</a></div>
+  </div>
+  <div class="item">
+    <h4>US tightens AI-chip export curbs; Nvidia partners reportedly pause SE-Asia shipments</h4>
+    <p>A new US rule began requiring licenses for advanced AI-chip shipments to four Southeast Asian nations and Brazil, plus controls on large overseas data-center compute. The Financial Times reported, citing unnamed sources, that Nvidia server partners such as Dell and Supermicro paused shipments to Malaysia, Singapore, Thailand and Indonesia; Reuters separately reported anti-distillation moves slowing Chinese developers. The shipment-halt claim rests on single-source, unnamed reporting.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Nov 26, 2026 (edge of window)</span></div>
+    <div class="srcs"><a href="https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/">Forbes</a><a href="https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154">Investing.com</a></div>
+  </div>
+  <div class="item">
+    <h4>Musk amplifies unverified "AI lab cracked RSA-2048" rumor</h4>
+    <p>Elon Musk said he had "heard from a few people" that a frontier AI lab may have broken 2048-bit RSA encryption, naming no lab or source. No paper, method or factored key exists, and cryptographers pushed back; the largest reported AI-assisted factoring is around 896 bits. That Musk made the comment is confirmed; the underlying claim is unsubstantiated.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Nov 29, 2026</span></div>
+    <div class="srcs"><a href="https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/">Ticker News</a><a href="https://fourweekmba.com/ai-musk-on-rsa-break-rumor-ive-heard-this-from-a-few-people/">FourWeekMBA</a></div>
+  </div>
+
+  <div class="sub">What could help a large dental clinic (market view)</div>
+  <p class="none">Nothing relevant in the last 24h. No dental/healthcare AI product launch, clearance or deal dated Nov 28–30 was verifiable.</p>
+  <div class="ctx">
+    <strong>Recent reference points &amp; direction:</strong> Pearl made its "Practice Intelligence" (surfacing Second Opinion imaging findings in the appointment schedule) available in Canada (Nov 13). The broader market keeps converging imaging AI (caries/perio detection — 29+ FDA-cleared dental-imaging products) with no-show-reducing voice agents and clinical-note/insurance automation. For a large clinic, the practical levers remain AI triage of radiographs for consistency, voice agents for scheduling and after-hours intake, and automated documentation/coding.
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 3. TECHNOLOGY ===================== -->
+<section class="cat" id="tech">
+  <div class="cat-head"><div class="cat-num">3</div><h2>Technology</h2></div>
+  <div class="sub">Patents &amp; launches (global + Romania)</div>
+  <p class="none">Nothing verified as genuinely from the last 24–48h. Patent-office (USPTO/EPO/OSIM) and launch searches for Nov 28–30 returned only earlier-November items.</p>
+  <div class="ctx">
+    <strong>Recent context (outside 48h):</strong><br>
+    • <strong>Global patent:</strong> Google application US 2026/0370899 A1 ("Creating a channel of video experiences tailored to a user" — an AI TV channel starring the viewer), published Nov 19, 2026 (filed May 2025, not granted). <a href="https://ppc.land/google-patent-describes-an-ai-tv-channel-that-stars-the-viewer/">[ppc.land]</a><br>
+    • <strong>Global launch:</strong> Motorola Signature 27 (Snapdragon 8 Elite Extreme Gen 6) went on open retail sale Nov 26, 2026.<br>
+    • <strong>Romania:</strong> ICI Bucharest and IBM signed a cooperation protocol at the Romania Dual-Use Technology Forum (Nov 24). The national EUDI "RO Wallet" is confirmed for public launch Jan 14, 2027, with a limited beta from Dec 22, 2026. <a href="https://www.thediplomat.ro/2026/11/24/ici-bucharest-and-ibm-sign-cooperation-agreement-at-romania-dual-use-technology-forum-2026/">[The Diplomat]</a>
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 4. PSYCHOLOGY ===================== -->
+<section class="cat" id="psych">
+  <div class="cat-head"><div class="cat-num">4</div><h2>Psychology</h2></div>
+
+  <div class="sub">Adults — a science-backed finding, linked to DSM-5</div>
+  <div class="item">
+    <h4>PTSD leaves a distinct molecular brain signature, different from depression</h4>
+    <p>Postmortem brain research continues to show that post-traumatic stress disorder produces molecular and epigenetic changes measurably distinct from those of major depression, despite some overlap. A 2026 DNA-methylation study of fear-circuitry regions reported PTSD-specific marks near roughly 195 genes, building on a 2024 Science study that found the two disorders differ most in the prefrontal cortex, with childhood trauma and suicide history as strong drivers. <em>Links to DSM-5:</em> PTSD (309.81 / F43.10, Trauma- and Stressor-Related Disorders) vs. Major Depressive Disorder (296.x / F32–F33) — the work targets the long-standing differential-diagnosis challenge between them. Exact donor counts differ across secondary reports and could not be reconciled against the primary paper in this run.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">2026 study; distinction established 2024</span></div>
+    <div class="srcs"><a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/41192574">PMC (2026 study)</a><a href="https://dellmed.utexas.edu/news/pioneering-new-study-uncovers-insights-into-ptsd-and-major-depressive-disorder">UT Dell Med (2024 Science)</a></div>
+  </div>
+
+  <div class="sub">Children — Andrei (born 2020, ~6): what's developing &amp; what to watch</div>
+  <div class="item">
+    <h4>Age 6: from "magical" to logical thinking; brain near adult size, self-control still immature</h4>
+    <p>By about age 6 the brain has reached roughly 90% of adult volume, so development now is about efficiency and connectivity — myelination and synaptic pruning — rather than size. Cognitively this is the move toward early concrete-operational thinking: fantasy thinking fades, cause-and-effect reasoning and early reading/writing emerge, vocabulary expands quickly, and the child starts taking others' perspectives while still fairly self-centered. Critically, the prefrontal cortex (planning, impulse control, emotional regulation) matures slowly into the mid-20s, so even a bright 6-year-old still has limited self-control.</p>
+    <p><strong>What to watch in the coming year:</strong> persistent reading/language difficulty well behind peers (occasional b/d reversals are still normal); any loss of previously mastered skills (regression is a notable red flag); difficulty regulating emotions, sustained aggression, or inability to take another's perspective beyond age-typical self-focus. Timing varies — differences of several months to a year are usually normal; use CDC milestone checklists and a pediatrician for clinical judgment.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Foundational science (sources ~2019–2026)</span></div>
+    <div class="srcs"><a href="https://www.scholastic.com/parents/family-life/creativity-and-critical-thinking/development-milestones/cognitive-development-6-7-year-olds.html">Scholastic</a><a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.milestones-for-6-year-olds.ue5723">Kaiser Permanente</a></div>
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 5. EDUCATION ===================== -->
+<section class="cat" id="edu">
+  <div class="cat-head"><div class="cat-num">5</div><h2>Education</h2></div>
+
+  <div class="sub">The next ~20 years vs. the classic school model</div>
+  <div class="item">
+    <h4>Forecasts point toward lifelong, hub-based and AI-mediated learning</h4>
+    <p>The most authoritative frame is the OECD's "Four Scenarios for Schooling" (horizon 2040): schooling extended, education outsourced to learning markets, schools as community learning hubs, and learn-as-you-go with learning embedded in life. The OECD stresses these are strategic-dialogue tools, not predictions, and that "the place called school" still dominates today. Industry outlooks for 2026 (EDUCAUSE Horizon, HolonIQ) converge on AI tutoring, skills- and labor-market-aligned learning, lifelong learning infrastructure, and a shift toward project/portfolio assessment. Specific market-size and adoption percentages from vendor blogs are unsourced and excluded.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">OECD report 2020 (horizon 2040); outlooks 2026</span></div>
+    <div class="srcs"><a href="https://www.oecd.org/en/publications/back-to-the-future-s-of-education_178ef527-en/full-report.html">OECD</a><a href="https://library.educause.edu/resources/2026/5/2026-educause-horizon-report-teaching-and-learning-edition">EDUCAUSE 2026</a></div>
+  </div>
+
+  <div class="sub">Educating a child of Andrei's age (~6) — evidence-based</div>
+  <div class="item">
+    <h4>Combine parent emotion-coaching, structured SEL, and play as context</h4>
+    <p>The best-supported levers for a 6-year-old are parent emotion-coaching (programs like Tuning in to Kids show parenting style significantly shapes children's emotion-regulation) and structured social-emotional and pretend-play training (a Swiss school study of 5–6-year-olds found improved emotion comprehension and reduced aggressive responses vs. controls). An important caveat: play works best as a supportive context, not a guaranteed intervention — some studies found no effect of play alone — so pair it with explicit emotion coaching. Practically: name and coach emotions, use play and real-world tasks to build reasoning, support early reading/writing with low-pressure practice, and keep expectations realistic given immature impulse control.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Studies span ~2021–2026</span></div>
+    <div class="srcs"><a href="https://www.sciencedirect.com/science/article/pii/S0001691823001373">ScienceDirect (pretend-play study)</a><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8554311/">PMC (emotion socialization)</a></div>
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 6. MEDICINE ===================== -->
+<section class="cat" id="medicine">
+  <div class="cat-head"><div class="cat-num">6</div><h2>Medicine</h2></div>
+  <div class="sub">New discoveries &amp; firsts (science-backed)</div>
+  <p class="none">Nothing could be verified as genuinely new within the last 24–48h. The Nov 28–30 window fell on the US holiday weekend, when FDA/EMA actions and journal releases pause; no item met the 2-source, in-window bar.</p>
+  <div class="ctx">
+    <strong>Recent context (outside 48h):</strong><br>
+    • <strong>EMA CHMP (Nov 9–12 meeting):</strong> recommended 7 new medicines for approval, including aumolertinib (NSCLC) and baxdrostat (resistant hypertension), plus 11 indication extensions. <a href="https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026">[EMA]</a><br>
+    • <strong>FDA novel approvals (~Nov 16):</strong> Gazyva (obinutuzumab) as a first treatment for primary membranous nephropathy; Klygefa (gefurulimab) for generalized myasthenia gravis; giredestrant for ER+/ESR1-mutated breast cancer.
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 7. ECONOMY ===================== -->
+<section class="cat" id="economy">
+  <div class="cat-head"><div class="cat-num">7</div><h2>Economy</h2></div>
+  <div class="sub">Acquisitions &amp; sales (EU &gt;€100M · US/China &gt;$100M · Romania &gt;€1M)</div>
+  <p class="none">Nothing could be verified as announced within the last 24–48h (holiday-weekend lull; live deal-tracker feeds were unreachable in this run). The nearest verified deals, for context, are below.</p>
+  <div class="item">
+    <h4>Sanofi to acquire Insmed for ~$41B</h4>
+    <p>Sanofi agreed to buy Insmed in an all-cash deal at $175/share, roughly $41B — the year's largest biopharma transaction — expected to close in H1 2027. The deal deepens Sanofi's immunology and rare-disease pipeline.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Announced Nov 24, 2026 (outside 48h)</span></div>
+    <div class="srcs"><a href="https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html">CNBC</a><a href="https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/">BioPharma Dive</a></div>
+  </div>
+  <div class="item">
+    <h4>Romania: Premier Energy to take over Distribuție Energie Oltenia (Evryo Group) — ~€700M</h4>
+    <p>Premier Energy is acquiring the Evryo Group's Oltenia electricity-distribution business in a deal valued around €700M; financing was signed Nov 16 and Romania's Competition Council gave conditional clearance Nov 23. Sources differ on whether completion has occurred or is expected by end-2026.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Clearance Nov 23, 2026 (outside 48h)</span></div>
+    <div class="srcs"><a href="https://www.agendaconstructiilor.ro/stiri/energie-si-tranzitie-energetica/tranzactie-record-premier-energy-obtine-850-mil-euro-pentru-achizitia-grupului-evryo">Agenda Construcțiilor</a></div>
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ===================== 8. POLITICS ===================== -->
+<section class="cat" id="politics">
+  <div class="cat-head"><div class="cat-num">8</div><h2>Politics</h2></div>
+
+  <div class="sub">New leadership appointments (EU / Romania / USA)</div>
+  <div class="item">
+    <h4>EU: Hernández de Cos put forward as next ECB President</h4>
+    <p>The European Council formally put Pablo Hernández de Cos forward as the next President of the European Central Bank, and nominated Laurence Boone and Markus Brunnermeier to the executive board; he would succeed Christine Lagarde, whose term ends Feb 7, 2027. These are nominations, not final appointments — the Council must still consult the European Parliament and the ECB Governing Council.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Nov 26, 2026 (just outside window)</span></div>
+    <div class="srcs"><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/">European Council</a></div>
+  </div>
+  <div class="item">
+    <h4>Romania: new secretaries of state at the Government General Secretariat</h4>
+    <p>PM Luca Niculescu's government named new secretaries of state at the SGG — Adeline Dan and Florin-Alexandru Gavril (Decisions 500/2026 and 499/2026, Monitorul Oficial Part I no. 984 of Nov 26), with a further appointment naming Claudiu Mureșan in Deputy PM Marian Neacșu's office. The moves continue a wave of appointments across ministries and prefectures under the new cabinet.</p>
+    <div class="meta"><span class="badge b-verified">Verified</span><span class="when">Nov 26–27, 2026 (just outside window)</span></div>
+    <div class="srcs"><a href="https://juridice.ro/872547/sgg-are-noi-secretari-de-stat.html">Juridice.ro</a><a href="https://www.gds.ro/politica/2026-11-27/doi-noi-secretari-de-stat-la-secretariatul-general-al-guvernului/">GDS</a></div>
+  </div>
+  <p class="none">USA: no new administration appointment or Senate confirmation dated Nov 28–29 (weekend; Senate not in session).</p>
+
+  <div class="sub">New laws adopted (Romania / EU / USA)</div>
+  <p class="none">Nothing relevant in the last 24–48h. No new Monitorul Oficial Part I laws appeared on Nov 28–29 (weekend); no EUR-Lex headline act was confirmed for the window; and no US bill signing or Federal Register final rule is dated Nov 28–29 (the Register does not publish on weekends).</p>
+  <div class="ctx">
+    <strong>Recent context (outside 48h):</strong> In the US, bills signed Nov 20–23 include H.R. 10167 "Common Cents Act" (ends penny production) and H.R. 5284 renaming Social Security's "full retirement age" to "standard monthly benefit age" — the latter drew heavy Nov 29–30 coverage, but the signing itself was Nov 20. In the EU, recent Official Journal acts cluster around Nov 16 (e.g. the REACH restriction on lead in gunshot, effective Dec 7, 2026).
+  </div>
+  <a class="backtop" href="#top">↑ Back to top</a>
+</section>
+
+<footer>
+  <p><strong>Daily Briefing</strong> · Edition of November 30, 2026. Automatically researched and compiled; items are summarized in the editor's own words with sources linked. Confidence ratings: <span class="badge b-verified">Verified</span> (2+ independent sources) · <span class="badge b-partial">Partial</span> (limited corroboration) · <span class="badge b-unverified">Unverified</span> (single source). Where a subtopic shows no in-window news, the freshest recent items are provided as dated context.</p>
+  <a class="archive-link" href="arhiva/">📁 Archive — past editions</a>
+</footer>
+
+</div>
+</body>
+</html>
