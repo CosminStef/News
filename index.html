@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Daily curated briefing — dental, AI, technology, psychology, education, medicine, economy, politics.">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — December 2, 2026</title>
+<style>
+  :root{
+    --bg:#0f1115; --surface:#171a21; --surface-2:#1e222b; --border:#2a2f3a;
+    --text:#e8eaed; --muted:#9aa3b2; --accent:#5b9dff; --accent-2:#7c5cff;
+    --ok:#3ecf8e; --warn:#f2c14e; --bad:#ff6b6b;
+    --radius:14px; --maxw:860px;
+  }
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --bg:#f6f7f9; --surface:#ffffff; --surface-2:#f0f2f5; --border:#e2e5ea;
+      --text:#1a1d24; --muted:#5b6473; --accent:#2563eb; --accent-2:#6d44d9;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; font-size:17px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:16px;}
+  header.top{
+    padding:28px 0 8px; border-bottom:1px solid var(--border); margin-bottom:8px;
+  }
+  .kicker{font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700;}
+  h1{font-size:30px; line-height:1.15; margin:6px 0 4px; letter-spacing:-.02em;}
+  .date{color:var(--muted); font-size:15px; margin:0;}
+  .intro{color:var(--muted); font-size:14.5px; margin:14px 0 0; padding:12px 14px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);}
+  nav.toc{
+    margin:18px 0 6px; padding:14px 16px; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+  }
+  nav.toc h2{font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:0 0 10px;}
+  nav.toc ol{margin:0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:8px 16px;}
+  @media (max-width:560px){ nav.toc ol{grid-template-columns:1fr;} }
+  nav.toc a{color:var(--text); text-decoration:none; font-size:15px; display:flex; gap:8px; align-items:baseline;}
+  nav.toc a .num{color:var(--accent); font-weight:700; font-variant-numeric:tabular-nums; min-width:20px;}
+  nav.toc a:active{color:var(--accent);}
+  section.cat{margin:30px 0 0; scroll-margin-top:12px;}
+  .cat-head{display:flex; align-items:center; gap:12px; padding-bottom:8px; border-bottom:2px solid var(--border);}
+  .cat-head .badge{background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#fff; font-weight:700; width:34px; height:34px; border-radius:9px; display:flex; align-items:center; justify-content:center; font-size:17px; flex:0 0 auto;}
+  .cat-head h2{font-size:22px; margin:0; letter-spacing:-.01em;}
+  h3.sub{font-size:15px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:22px 0 10px;}
+  article.item{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+    padding:14px 16px; margin:10px 0;
+  }
+  article.item h4{margin:0 0 6px; font-size:17.5px; line-height:1.3;}
+  article.item p{margin:0 0 10px; font-size:15.5px; color:var(--text);}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:12.5px;}
+  .pill{display:inline-flex; align-items:center; gap:5px; padding:3px 9px; border-radius:999px; font-weight:600; border:1px solid var(--border); background:var(--surface-2); color:var(--muted);}
+  .pill.date{color:var(--muted);}
+  .conf{font-weight:700; padding:3px 9px; border-radius:999px; font-size:12.5px;}
+  .conf.verified{background:rgba(62,207,142,.14); color:var(--ok); border:1px solid rgba(62,207,142,.35);}
+  .conf.partial{background:rgba(242,193,78,.14); color:var(--warn); border:1px solid rgba(242,193,78,.35);}
+  .conf.unverified{background:rgba(255,107,107,.14); color:var(--bad); border:1px solid rgba(255,107,107,.35);}
+  .src{margin-left:auto; display:flex; gap:10px; flex-wrap:wrap;}
+  .src a{color:var(--accent); text-decoration:none; font-weight:600; word-break:break-word;}
+  .src a:active{opacity:.7;}
+  .empty{color:var(--muted); font-style:italic; padding:10px 14px; background:var(--surface); border:1px dashed var(--border); border-radius:var(--radius); margin:10px 0; font-size:15px;}
+  .note{font-size:13px; color:var(--muted); margin-top:6px;}
+  footer{margin:40px 0 24px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:13.5px;}
+  footer a{color:var(--accent); text-decoration:none;}
+  .arch-link{display:inline-block; margin-top:8px; padding:8px 14px; background:var(--surface); border:1px solid var(--border); border-radius:10px; font-weight:600;}
+  .legend{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;}
+  a.back{font-size:12.5px; color:var(--muted); text-decoration:none; margin-left:auto;}
+  sup.ref{color:var(--accent); font-weight:700;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top" id="top">
+  <div class="kicker">Personal News Briefing</div>
+  <h1>Daily Briefing</h1>
+  <p class="date">Wednesday, December 2, 2026 · Window: last ~24–72h</p>
+  <div class="intro">
+    Curated from web research and cross-checked against multiple independent sources where possible.
+    <strong>Confidence labels</strong> — <span class="conf verified" style="font-size:11.5px">Verified</span> (2+ independent sources),
+    <span class="conf partial" style="font-size:11.5px">Partial</span> (reported but not fully corroborated),
+    <span class="conf unverified" style="font-size:11.5px">Unverified</span> (single source). Summaries are paraphrased in-house.
+    Note: in this run, primary pages could not be opened directly (network restriction), so corroboration relied on multiple independent search results — confidence is set accordingly.
+  </div>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental"><span class="num">1</span>Dental</a></li>
+    <li><a href="#ai"><span class="num">2</span>AI</a></li>
+    <li><a href="#technology"><span class="num">3</span>Technology</a></li>
+    <li><a href="#psychology"><span class="num">4</span>Psychology</a></li>
+    <li><a href="#education"><span class="num">5</span>Education</a></li>
+    <li><a href="#medicine"><span class="num">6</span>Medicine</a></li>
+    <li><a href="#economy"><span class="num">7</span>Economy</a></li>
+    <li><a href="#politics"><span class="num">8</span>Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ============ 1. DENTAL ============ -->
+<section class="cat" id="dental">
+  <div class="cat-head"><div class="badge">1</div><h2>Dental</h2><a class="back" href="#top">top ↑</a></div>
+
+  <h3 class="sub">Medical discoveries &amp; research</h3>
+  <article class="item">
+    <h4>Polyphenols may extend the life of adhesive fillings</h4>
+    <p>A study in <em>Clinical and Experimental Dental Research</em> reports that the plant compounds quercetin and resveratrol improved dentin bonding in lab testing, which could prolong the durability of adhesive restorations. Findings are early-stage and come from a single trade report citing the journal.</p>
+    <div class="meta">
+      <span class="pill date">Dec 1, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://medicaldialogues.in/dentistry/news/quercetin-and-resveratrol-may-improve-dental-restoration-longevity-study-182534" target="_blank" rel="noopener">medicaldialogues.in</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>GLP-1 drugs (semaglutide) linked to oral side-effect signals</h4>
+    <p>A pharmacovigilance analysis in <em>JDR Clinical &amp; Translational Research</em> of roughly 364,000 adverse-event reports flagged dry mouth (xerostomia) and taste disturbances associated with semaglutide. These are reporting signals, not measures of incidence or proof of causation, and matter for dental patients increasingly on GLP-1 therapy.</p>
+    <div class="meta">
+      <span class="pill date">~Dec 1, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43034163" target="_blank" rel="noopener">PubMed (related FAERS review)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13807663" target="_blank" rel="noopener">PMC</a></span>
+    </div>
+    <p class="note">Context (out of window): U. Minnesota lactonase-enzyme approach to treat gum disease without wiping out good bacteria — dated Dec 2025, not fresh.</p>
+  </article>
+
+  <h3 class="sub">New technologies (implants, scanners, software)</h3>
+  <article class="item">
+    <h4>Standard Dental Labs targets Dec 1 launch of "Bridge" AI software</h4>
+    <p>Standard Dental Labs announced a Dec 1 target to launch "Bridge," an AI-driven CRM and digital case-submission workflow that lets dentists submit lab cases through the interface for free. The announcement is confirmed across outlets, but there was no independent confirmation that the launch actually went live on the date.</p>
+    <div class="meta">
+      <span class="pill date">Announced Nov 4, 2026</span>
+      <span class="conf partial">Partial (launch status unconfirmed)</span>
+      <span class="src"><a href="https://www.globenewswire.com/news-release/2026/11/04/3395669/0/en/standard-dental-labs-acquires-m-d-dental-arts-announces-december-1-launch-target-for-bridge-ai-software.html" target="_blank" rel="noopener">GlobeNewswire</a> · <a href="https://www.manilatimes.net/2026/11/05/tmt-newswire/globenewswire/standard-dental-labs-acquires-md-dental-arts-announces-december-1-launch-target-for-bridge-ai-software/2462062" target="_blank" rel="noopener">Manila Times</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Vatech EzScan Air intraoral scanner — European rollout</h4>
+    <p>Vatech's EzScan Air, a 113g intraoral scanner covering restorative, implant, ortho and denture workflows, was reported rolling out in Europe. Sourcing is a single secondary industry roundup rather than a Vatech release.</p>
+    <div class="meta">
+      <span class="pill date">~Nov 10, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://dentrends.com/denthink/dentistry-in-2026-industry-developments/" target="_blank" rel="noopener">dentrends.com</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Dental Intelligence "DI Voice" native phone system <span style="font-weight:400;font-size:13px;color:var(--muted)">(context, late Oct)</span></h4>
+    <p>Dental Intelligence launched DI Voice, a native VoIP phone system tying caller ID to the patient record with transcription, sentiment analysis and practice-management sync. Slightly older than the window but relevant to front-desk and call-center operations.</p>
+    <div class="meta">
+      <span class="pill date">Oct 27, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.globenewswire.com/news-release/2026/10/27/3389470/0/en/dental-intelligence-launches-di-voice-bringing-native-phones-into-the-practice-performance-platform.html" target="_blank" rel="noopener">GlobeNewswire</a></span>
+    </div>
+  </article>
+
+  <h3 class="sub">New clinic processes (call center, patient care, SOP)</h3>
+  <div class="empty">Nothing relevant in last 24h (no net-new process launch). Closest recent item: Curve Dental's "Curve Voice" native office phone system with an AI receptionist for busy/after-hours coverage — single release, not independently confirmed. <a style="color:var(--accent)" href="https://www.prnewswire.com/news-releases/curve-dental-announces-curve-voice-bringing-a-native-dental-office-phone-system-and-ai-receptionist-to-its-all-in-one-platform-302949739.html" target="_blank" rel="noopener">PR Newswire</a></div>
+
+  <h3 class="sub">Clinic sales &amp; acquisitions (RO + global)</h3>
+  <article class="item">
+    <h4>Park Dental Partners completes acquisition of Village Family Dental DSO</h4>
+    <p>Park Dental Partners (NASDAQ: PARK) closed its acquisition of the Village Family Dental support organization, adding 12 locations and 47 doctors and entering North Carolina as its 4th state. Earlier reporting cited a deal "worth up to $46M"; final financial terms were not disclosed. Brands are retained.</p>
+    <div class="meta">
+      <span class="pill date">Closed Nov 6, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.globenewswire.com/news-release/2026/11/09/3398528/0/en/park-dental-partners-completes-acquisition-of-village-family-dental-support-services-organization-expands-into-north-carolina.html" target="_blank" rel="noopener">GlobeNewswire</a> · <a href="https://www.sec.gov/Archives/edgar/data/0002069604/000110465926124485/tm2629264d1_ex99-1.htm" target="_blank" rel="noopener">SEC 8-K</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Standard Dental Labs acquires M&amp;D Dental Arts</h4>
+    <p>Standard Dental Labs (OTCQB: TUTH) acquired the assets of M&amp;D Dental Arts, a Deltona, FL dental lab, consolidating the work into its Orlando facility. Terms were undisclosed; M&amp;D staff are not transferring.</p>
+    <div class="meta">
+      <span class="pill date">Nov 4, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.globenewswire.com/news-release/2026/11/04/3395669/0/en/standard-dental-labs-acquires-m-d-dental-arts-announces-december-1-launch-target-for-bridge-ai-software.html" target="_blank" rel="noopener">GlobeNewswire</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Romania — DENT ESTET (MedLife) to buy majority of KronDent, Brașov</h4>
+    <p>The DENT ESTET group (part of MedLife) announced it would acquire a 60% majority stake in KronDent S.R.L., a periodontology/implantology clinic in Brașov. The announcement date fell outside the strict 24–72h window; deal value was not pinned down in available snippets.</p>
+    <div class="meta">
+      <span class="pill date">Recent (undated in source)</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://doingbusiness.ro/stire/grupul-dent-estet-anunta-achizitia-pachetului-majoritar-de-actiuni-al-clinicii-krondent-din-brasov-5677" target="_blank" rel="noopener">doingbusiness.ro</a></span>
+    </div>
+  </article>
+  <div class="empty">Romanian clinic transactions, strict 24h window: Nothing relevant in last 24h. Context: Dental Elite is expanding to ~12 clinics (ACP-backed, &gt;€2M for 2026 openings) — ongoing, not a 24h deal.</div>
+
+  <h3 class="sub">Key-people moves (leadership / doctors)</h3>
+  <article class="item">
+    <h4>Align Technology (Invisalign) names Jennifer L. Davis as CEO</h4>
+    <p>Align Technology appointed Jennifer L. Davis as President &amp; CEO effective Dec 31, 2026, succeeding Joseph M. Hogan (CEO since 2015). Davis, formerly CEO of P&amp;G's Global Healthcare business, joined the board as CEO-elect on Nov 2.</p>
+    <div class="meta">
+      <span class="pill date">Effective Dec 31, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001097149/000109714926000078/algn-ex991pressreleaseceos.htm" target="_blank" rel="noopener">SEC 8-K</a> · <a href="https://www.drbicuspid.com/dental-business/industry-updates/article/16050447/align-technology-names-new-ceo" target="_blank" rel="noopener">DrBicuspid</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Park Dental Partners appoints Virginia "Ginny" Jones to board</h4>
+    <p>Park Dental Partners named Virginia Jones a Class I director on Nov 19, filling a vacancy after Dr. Todd Gerlach resigned. Jones led Village Family Dental through end-2025 and is now CEO of Valleygate Dental Surgery Centers.</p>
+    <div class="meta">
+      <span class="pill date">Nov 19, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.sec.gov/Archives/edgar/data/2069604/000110465926131060/tm2630313d1_8k.htm" target="_blank" rel="noopener">SEC 8-K</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Other moves — Clyde Munro (Scotland) &amp; US DSOs</h4>
+    <p>Louise Reeves was appointed CEO of Scotland's Clyde Munro Dental Group (effective Oct 19). In the US, David Fusco was promoted to CEO of 42 North Dental and Lorri Detrick became CEO of Rodeo Dental &amp; Orthodontics (~Sep 2026). These are from single roundups/newsletters.</p>
+    <div class="meta">
+      <span class="pill date">Oct–Nov 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://www.beneschlaw.com/wp-content/uploads/2026/11/DSO_OctoberNovember-2026-v2.pdf" target="_blank" rel="noopener">Benesch DSO newsletter</a></span>
+    </div>
+  </article>
+  <p class="note">No confirmed key-people move within the last 48h; freshest is the Park Dental board change (Nov 19). LinkedIn confirmation of individual dates could not be opened this run.</p>
+
+  <h3 class="sub">New lab processes &amp; technologies</h3>
+  <article class="item">
+    <h4>"Bridge" AI platform for labs (Standard Dental Labs)</h4>
+    <p>Alongside the M&amp;D lab consolidation, Standard Dental Labs is rolling out "Bridge," an AI-driven CRM and digital case-submission workflow for labs, with a Dec 1 launch target. Announcement verified; live status unconfirmed.</p>
+    <div class="meta">
+      <span class="pill date">Target Dec 1, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://www.globenewswire.com/news-release/2026/11/04/3395669/0/en/standard-dental-labs-acquires-m-d-dental-arts-announces-december-1-launch-target-for-bridge-ai-software.html" target="_blank" rel="noopener">GlobeNewswire</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Knapp Labs — 3D-printed monolithic zirconia crowns</h4>
+    <p>Knapp Labs' site indicated commercial availability of 3D-printed monolithic zirconia crowns "by November 1, 2026," pending FDA marketing clearance. No independent confirmation it launched; single company source.</p>
+    <div class="meta">
+      <span class="pill date">Targeted Nov 1, 2026</span>
+      <span class="conf unverified">Unverified</span>
+      <span class="src"><a href="https://knapplabs.com/" target="_blank" rel="noopener">knapplabs.com</a></span>
+    </div>
+  </article>
+  <p class="note">Research context (out of window): UT Dallas reported a method cutting printed-zirconia processing from up to 100h to under 30 minutes, moving toward same-day printed crowns (Aug 2026).</p>
+
+  <h3 class="sub">Courses — KOLs, platforms, English-language market read</h3>
+  <div class="empty">No new course launch inside the 24–48h window. Market read below (demand inferred from catalogs, not enrollment data).</div>
+  <article class="item">
+    <h4>What sells in English-language online dental CE (2026)</h4>
+    <p><strong>Implants dominate</strong> paid demand (placement, bone/soft-tissue grafting, sinus lifts, CBCT/guided planning). <strong>Clear aligners</strong> are a strong #2 (e.g., World Dental Academy "Clear Aligner Fundamentals," ~AUD 95). <strong>Full-arch / All-on-X and digital workflow</strong> are fast-growing, usually bundled into implant tracks; perio, restorative and ortho are secondary. Signal is from provider catalogs (what is offered), so demand ranking is inferred, not measured.</p>
+    <div class="meta">
+      <span class="pill date">2026 catalogs</span>
+      <span class="conf partial">Partial (inferred)</span>
+      <span class="src"><a href="https://gidedental.com/" target="_blank" rel="noopener">gIDE</a> · <a href="https://www.worlddentalacademy.com/" target="_blank" rel="noopener">World Dental Academy</a> · <a href="https://www.topdental.institute/" target="_blank" rel="noopener">TopDental</a></span>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 2. AI ============ -->
+<section class="cat" id="ai">
+  <div class="cat-head"><div class="badge">2</div><h2>AI</h2><a class="back" href="#top">top ↑</a></div>
+
+  <h3 class="sub">General AI news</h3>
+  <article class="item">
+    <h4>AWS launches "Ergo" open-weight AI model at re:Invent</h4>
+    <p>At AWS re:Invent (Las Vegas, Nov 30–Dec 4), Amazon unveiled Ergo, an open-weight model aimed at coding and multi-step "agentic" work. It ships with downloadable weights, runs via Amazon Bedrock and on customer infrastructure, and is customizable through SageMaker AI. Announced in Matt Garman's day-one keynote.</p>
+    <div class="meta">
+      <span class="pill date">Dec 1, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/" target="_blank" rel="noopener">tbreak</a> · <a href="https://builder.aws.com/content/3MoX4km30yIhiTVcOq8uGzH5Qbf/my-favorite-launches-of-aws-reinvent-2026" target="_blank" rel="noopener">AWS Builder</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>AWS new AI chips &amp; agent-governance tooling</h4>
+    <p>AWS introduced the Trainium3SR inference chip and EC2 P7 "VeraRubin" UltraServers, plus governance previews: "AWS Greenlight" (enforces rules on AI agents externally so the agent can't alter them) and "IAM for Agents" (verifiable agent identities). Consistent across event coverage, not opened at primary source.</p>
+    <div class="meta">
+      <span class="pill date">Dec 1, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://techresearchonline.com/news/aws-reinvent-announcements/" target="_blank" rel="noopener">TechResearchOnline</a> · <a href="https://urgent.news/2026/12/02/aws-re-invent-2026-from-new-ai-models-to-custom-chips-a-look-at-key" target="_blank" rel="noopener">urgent.news</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Anthropic reportedly delays next frontier model's pre-training</h4>
+    <p>AI-newsletter coverage says Anthropic pushed the start of pre-training for its next frontier model from November to January (6+ weeks), framed as more time for safety work. No primary Anthropic post was confirmed, so treat as reported-only.</p>
+    <div class="meta">
+      <span class="pill date">~Nov 30–Dec 1, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4" target="_blank" rel="noopener">AI Daily Digest</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>OpenAI / Altman: "humans must stay in control" of superintelligence</h4>
+    <p>Multiple outlets report Sam Altman and OpenAI arguing that people must remain in control and that limits should constrain how far superintelligence exceeds human ability; critics note principles without an enforcement mechanism. Dating is inconsistent across reports and an exact post title could not be confirmed.</p>
+    <div class="meta">
+      <span class="pill date">Nov–Dec 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://www.devdiscourse.com/article/business/4001279-human-control-must-set-limits-on-superintelligence-says-openais-sam-altman" target="_blank" rel="noopener">Devdiscourse</a> · <a href="https://yourstory.com/ai-story/superintelligent-ai-human-limits-sam-altman" target="_blank" rel="noopener">YourStory</a></span>
+    </div>
+  </article>
+  <p class="note">Excluded as unverified: rumored model releases circulating only in aggregator blogs (e.g. "GPT-6.2," "Opus 5.6," a "Gemini 4" price change) — no primary confirmation.</p>
+
+  <h3 class="sub">What could help a large dental clinic (market view)</h3>
+  <div class="empty">No major new dental-AI launch fell cleanly inside the last 24–48h. Most relevant recent tools below.</div>
+  <article class="item">
+    <h4>Native phone systems with AI receptionists (Curve Voice, DI Voice)</h4>
+    <p>Curve Dental's "Curve Voice" and Dental Intelligence's "DI Voice" both embed a phone system into the practice-management platform with an AI receptionist that answers during overflow or after hours — directly relevant to a large clinic's call-center and scheduling load.</p>
+    <div class="meta">
+      <span class="pill date">Oct–Nov 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://www.prnewswire.com/news-releases/curve-dental-announces-curve-voice-bringing-a-native-dental-office-phone-system-and-ai-receptionist-to-its-all-in-one-platform-302949739.html" target="_blank" rel="noopener">Curve Voice</a> · <a href="https://avized.com/insights/dental-intelligence-launches-di-voice-native-voip" target="_blank" rel="noopener">DI Voice</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Imaging-AI vendor map: Pearl, Overjet, VideaHealth</h4>
+    <p>For diagnostics/imaging, Pearl, Overjet and VideaHealth remain the FDA-cleared leaders and are signing large DSO deals (e.g., Pearl–Smile Brands ~600 sites; Overjet–Sonrava 450+ practices). Useful as a vendor shortlist for a large clinic evaluating radiograph AI.</p>
+    <div class="meta">
+      <span class="pill date">2026 (market map)</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://www.beckersdental.com/ai-teledentistry/pearl-vs-videa-vs-overjet-what-3-ai-giants-have-accomplished-in-2026/" target="_blank" rel="noopener">Becker's Dental</a></span>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 3. TECHNOLOGY ============ -->
+<section class="cat" id="technology">
+  <div class="cat-head"><div class="badge">3</div><h2>Technology</h2><a class="back" href="#top">top ↑</a></div>
+
+  <h3 class="sub">Global — patents &amp; launches</h3>
+  <article class="item">
+    <h4>Samsung "Intelligent Eyewear" (Gemini AI glasses) — on-sale Dec 10</h4>
+    <p>Samsung confirmed its Gemini-powered AI glasses go on sale Dec 10 in the US (Warby Parker from $395; Gentle Monster $449–$489) and Korea, with China/Europe/Japan in 2027. The design is display-free and assistant-first, competing with Meta's glasses.</p>
+    <div class="meta">
+      <span class="pill date">Announced late Nov; on sale Dec 10, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world" target="_blank" rel="noopener">Samsung Newsroom</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Big-Tech patent filings — weekly roundups</h4>
+    <p>Patent trackers for mid/late November put Google ahead on new filings (~40, including a DeepMind patent), followed by Qualcomm, Microsoft, Apple and Samsung; one flagged a Samsung AR-glasses patent that anchors calendar/reminder alerts to physical locations. These are aggregator trackers, not opened at USPTO.</p>
+    <div class="meta">
+      <span class="pill date">Weeks of Nov 16 &amp; Nov 26, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://patentlyze.com/big-tech-fifteen-most-interesting-patents-november-16-2026/" target="_blank" rel="noopener">Patentlyze</a> · <a href="https://resources.nicheoverview.com/2026/11/weekly-update-on-new-patent-applications-2026-11-26/" target="_blank" rel="noopener">NicheOverview</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Qualcomm–Apple patent license renewed into 2027</h4>
+    <p>Qualcomm reported renewing its global patent licensing agreement with Apple, extending the relationship into 2027 (effective ~April 2027). Single aggregator source.</p>
+    <div class="meta">
+      <span class="pill date">Late Nov 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://stocktwits.com/news-articles/markets/equity/qualcomm-renews-global-apple-patent-license-extends-key-licensing-relationship-into-2027/cZMJP0WRB9i" target="_blank" rel="noopener">Stocktwits</a></span>
+    </div>
+  </article>
+
+  <h3 class="sub">Romania — patents &amp; launches</h3>
+  <div class="empty">No Romanian product launch or OSIM patent confirmed strictly within the last 24–48h. Freshest Romania-linked items below (dates flagged).</div>
+  <article class="item">
+    <h4>Outcome1.AI (Bucharest) raises €1M pre-seed</h4>
+    <p>Bucharest startup Outcome1.AI, which builds AI agents for businesses, raised a €1M pre-seed led by Catalyst Romania as part of a ~€2.05M oversubscribed round, to fund platform development and European expansion.</p>
+    <div class="meta">
+      <span class="pill date">Nov 25, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.vestbee.com/insights/articles/outcome1-raises-1-m" target="_blank" rel="noopener">Vestbee</a> · <a href="https://touchmagazine.ro/en_us/outcome1-ai-1-million-euro-pre-seed-catalyst-romania/" target="_blank" rel="noopener">Touch Magazine</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Bitdefender launches "Web Sage" AI browser security advisor</h4>
+    <p>Romanian cybersecurity firm Bitdefender launched Web Sage, an AI browser extension (evolving its TrafficLight tool) that detects scams and fraud while browsing, with a premium AI security advisor, web-fraud and financial protection, bundled into Total/Premium Security.</p>
+    <div class="meta">
+      <span class="pill date">Nov 10, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.bitdefender.com/en-gb/news/bitdefender-launches-web-sage-an-ai-powered-browser-security-advisor-to-counter-evolving-scams-and-fraud" target="_blank" rel="noopener">Bitdefender</a></span>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 4. PSYCHOLOGY ============ -->
+<section class="cat" id="psychology">
+  <div class="cat-head"><div class="badge">4</div><h2>Psychology</h2><a class="back" href="#top">top ↑</a></div>
+
+  <h3 class="sub">Adults — science-backed, DSM-5-related</h3>
+  <article class="item">
+    <h4>AbbVie advances psychedelic "bretisilocin" to Phase 3 for major depression</h4>
+    <p>AbbVie reported topline Phase 2 results for bretisilocin, a short-acting psychedelic for DSM-5 major depressive disorder. A high-dose monotherapy cohort showed a 15.5-point MADRS drop at 24 hours and 17.9 points by Day 14, with no new safety signals, prompting a Phase 3 program. Caveats: company-reported, not peer-reviewed, no placebo arm, with durability questions flagged.</p>
+    <div class="meta">
+      <span class="pill date">Dec 1, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://news.abbvie.com/2026-12-01-AbbVie-Plans-to-Advance-Bretisilocin-to-Phase-3-Development-in-Major-Depressive-Disorder-Following-Results-from-Phase-2-Study" target="_blank" rel="noopener">AbbVie</a> · <a href="https://www.psychiatrictimes.com/view/bretisilocin-for-major-depressive-disorder-phase-2-results-encourage-phase-3-development" target="_blank" rel="noopener">Psychiatric Times</a></span>
+    </div>
+  </article>
+  <p class="note">A pure (non-industry) adult psychology study dated strictly within 24h: Nothing relevant in last 24h. Supporting context: a 2017–2024 US analysis found anxiety incidence rose post-pandemic while depression incidence fell.</p>
+
+  <h3 class="sub">Children — the ~6-year-old brain (for a boy born 2020)</h3>
+  <article class="item">
+    <h4>What develops at age 6, and what to watch over the next year</h4>
+    <p>Around age 6 the prefrontal cortex and its networks grow rapidly, driving executive function (attention, working memory, impulse control), consolidation of "theory of mind," and the move into reading and early math. Socially, real friendships, self-conscious emotions and rule-based play emerge; first molars erupt and fine-motor control sharpens. Over the next year, watch for reading fluency, sustained focus on school tasks, following multi-step instructions, managing frustration/turn-taking, simple addition, and telling a coherent story understood by strangers. "Act early / talk to your doctor" flags: losing skills, inability to follow 2-step instructions, extreme separation or emotional dysregulation, no interest in other children, or persistent attention/speech-clarity trouble.</p>
+    <div class="meta">
+      <span class="pill date">Developmental norms (current)</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.columbiadoctors.org/health-library/article/milestones-6-year-olds/" target="_blank" rel="noopener">ColumbiaDoctors</a> · <a href="https://www.healthychildren.org" target="_blank" rel="noopener">AAP HealthyChildren</a> · <a href="https://sesameworkshop.org/resources/milestones-your-six-year-old/" target="_blank" rel="noopener">Sesame Workshop</a></span>
+    </div>
+    <p class="note">Note: CDC standardized milestone checklists end at age 5, so age-6 norms come from AAP/pediatric health libraries rather than a CDC "6-year" checklist.</p>
+  </article>
+</section>
+
+<!-- ============ 5. EDUCATION ============ -->
+<section class="cat" id="education">
+  <div class="cat-head"><div class="badge">5</div><h2>Education</h2><a class="back" href="#top">top ↑</a></div>
+
+  <h3 class="sub">The next ~20 years vs classical schooling</h3>
+  <article class="item">
+    <h4>AI, teacher shortages, and the slow unbundling of the classroom</h4>
+    <p>Recent 2026 reports converge on a shift from uniform classroom instruction toward AI-assisted, personalized, competency-based learning that augments rather than replaces teachers. The WEF's "Shaping the Future of Learning 2026" projects a ~44M global teacher shortage by 2030 and argues AI should absorb administrative load so teachers can mentor; HolonIQ expects a move from AI experimentation to "governed" deployment; micro-credentials may increasingly supplement degrees. Forecasts are projections, not proven outcomes.</p>
+    <div class="meta">
+      <span class="pill date">2026 reports</span>
+      <span class="conf partial">Partial (forecast)</span>
+      <span class="src"><a href="https://reports.weforum.org/docs/WEF_Shaping_the_Future_of_Learning_2026.pdf" target="_blank" rel="noopener">WEF</a> · <a href="https://www.holoniq.com/notes/2026-global-education-outlook" target="_blank" rel="noopener">HolonIQ</a></span>
+    </div>
+  </article>
+
+  <h3 class="sub">How to educate a ~6-year-old (born 2020)</h3>
+  <article class="item">
+    <h4>Play, daily reading, routine, and "quality over quantity" screens</h4>
+    <p>Evidence-based AAP guidance centers on protecting sleep, physical activity, free play and family time, plus reading together daily to build language and literacy. For a 6-year-old: a Family Media Plan with consistent limits, high-quality content, autoplay/infinite-scroll off, co-viewing, and screen-free bedrooms and meals (no screens ~1h before bed), since overuse is linked to worse sleep, attention and school performance. Pair with warm routines and hands-on, play-based learning rather than drilling.</p>
+    <div class="meta">
+      <span class="pill date">AAP guidance (current)</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx" target="_blank" rel="noopener">AAP: Digital World</a> · <a href="https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx" target="_blank" rel="noopener">Family Media Plan</a></span>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 6. MEDICINE ============ -->
+<section class="cat" id="medicine">
+  <div class="cat-head"><div class="badge">6</div><h2>Medicine</h2><a class="back" href="#top">top ↑</a></div>
+  <article class="item">
+    <h4>FDA approves Abbott's Amulet 360 to cut stroke risk in atrial fibrillation</h4>
+    <p>The FDA approved Abbott's next-generation Amulet 360 left atrial appendage occluder to reduce stroke risk in non-valvular atrial fibrillation, offering an alternative to long-term blood thinners. Approval rested mainly on the VERITAS study (450+ patients across 30+ sites), reporting ~96.3% complete LAA closure at one year; first US procedures expected within weeks.</p>
+    <div class="meta">
+      <span class="pill date">Dec 1, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://abbott.mediaroom.com/2026-12-01-Abbott-receives-FDA-approval-for-next-generation-Amulet-TM-360-device-to-treat-people-with-atrial-fibrillation-at-risk-of-stroke" target="_blank" rel="noopener">Abbott</a> · <a href="https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib" target="_blank" rel="noopener">HCPLive</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Baxdrostat lowers stubborn blood pressure and kidney-damage marker in CKD</h4>
+    <p>A 26-week Phase 2 trial in the <em>Journal of the American Society of Nephrology</em> found the aldosterone-synthase inhibitor baxdrostat cut systolic blood pressure by ~8.1 mmHg beyond placebo and urine albumin by ~55% in CKD patients with uncontrolled hypertension. The main drawback was hyperkalemia (potassium &gt;5.5 in ~41% vs 5% placebo); larger Phase 3 trials are ongoing.</p>
+    <div class="meta">
+      <span class="pill date">Nov 30, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://journals.lww.com/jasn/fulltext/10.1681/asn.0000000849~efficacy-and-safety-of-baxdrostat-in-participants-with-ckd" target="_blank" rel="noopener">JASN</a> · <a href="https://www.renalandurologynews.com/news/hypertension-baxdrostat-lower-blood-pressure-chronic-kidney-disease-ckd/" target="_blank" rel="noopener">Renal &amp; Urology News</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Pritelivir — first novel-mechanism HSV antiviral in ~30 years</h4>
+    <p>Drug-update reporting describes FDA approval of pritelivir, an oral herpes-simplex antiviral and the first with a new mechanism of action in nearly three decades, backed by the Phase 3 PRIOH-1 trial (63% complete lesion healing by Day 28 vs 34% with investigator's choice). Secondary roundup source; exact approval date not pinned down.</p>
+    <div class="meta">
+      <span class="pill date">Nov–Dec 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://www.skintherapyletter.com/drug-updates/nov-dec-2026/" target="_blank" rel="noopener">Skin Therapy Letter</a></span>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 7. ECONOMY ============ -->
+<section class="cat" id="economy">
+  <div class="cat-head"><div class="badge">7</div><h2>Economy</h2><a class="back" href="#top">top ↑</a></div>
+  <h3 class="sub">Major M&amp;A (EU &gt;€100M · US/China &gt;$100M · RO &gt;€1M)</h3>
+  <article class="item">
+    <h4>Targa Resources to acquire Kinetik for ~$13.3B</h4>
+    <p>Targa Resources agreed to buy Permian midstream operator Kinetik Holdings in a cash-and-stock deal valued at about $13.3B including ~$4.1B of net debt. Targa calls it immediately accretive, folding Kinetik's ~2.8 Bcf/d gathering and processing assets into its Permian Delaware system.</p>
+    <div class="meta">
+      <span class="pill date">Nov 30, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001389170/000119312526481017/d77030dex991.htm" target="_blank" rel="noopener">SEC 8-K</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Clariant to acquire Ashland for ~$4.7B (all-cash)</h4>
+    <p>Swiss specialty-chemicals group Clariant agreed to buy US rival Ashland at $74.00/share, an enterprise value of ~$4.7B and a ~29% premium. Ashland's board approved unanimously after a strategic review prompted earlier by activist Ancora.</p>
+    <div class="meta">
+      <span class="pill date">Nov 30, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm" target="_blank" rel="noopener">SEC 8-K</a> · <a href="https://the-european.eu/story-70059/swiss-chemicals-giant-clariant-agrees-4-7bn-takeover-of-us-rival-ashland.html" target="_blank" rel="noopener">The European</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Advance (Condé Nast owner) to take Lindblad Expeditions private for ~$3.2B</h4>
+    <p>Lindblad Expeditions agreed to be acquired by Advance, the Newhouse family company behind Condé Nast, at $41.00/share in cash — a ~26% premium and ~$3.2B enterprise value. Lindblad keeps its eight expedition-travel brands; close expected Spring 2027.</p>
+    <div class="meta">
+      <span class="pill date">Nov 30, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001512499/000110465926132610/tm2630824d1_ex99-1.htm" target="_blank" rel="noopener">SEC 8-K</a></span>
+    </div>
+  </article>
+  <article class="item">
+    <h4>Texas Pacific Land to acquire EagleRock Land (~$3B, all-stock)</h4>
+    <p>Texas Pacific Land agreed to acquire EagleRock Land in an all-stock deal with an implied equity value of roughly $3B, part of the same late-November deal wave. Details beyond the headline value were not confirmed against a primary filing.</p>
+    <div class="meta">
+      <span class="pill date">Nov 30, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://que.com/musks-3-4-trillion-merger-leads-a-monday-deal-rush-worth-more-than-200-billion/" target="_blank" rel="noopener">que.com (aggregator)</a></span>
+    </div>
+  </article>
+  <p class="note">Romania (&gt;€1M), strict 24–48h window: Nothing relevant in last 24h. Context: PPC (Greece) agreed ~€93–100M for four Romanian companies (reported ~5 days ago, expected close Q1 2027).</p>
+</section>
+
+<!-- ============ 8. POLITICS ============ -->
+<section class="cat" id="politics">
+  <div class="cat-head"><div class="badge">8</div><h2>Politics</h2><a class="back" href="#top">top ↑</a></div>
+
+  <h3 class="sub">New leadership appointments (EU · Romania · USA)</h3>
+  <article class="item">
+    <h4>US Senate confirms Kyle Reardon as federal district judge (Alaska)</h4>
+    <p>The US Senate confirmed Kyle Reardon to a long-vacant third federal district judgeship in Alaska, reported as the 62nd lifetime judicial confirmation of Trump's second term. Around nine to ten Senate Democrats crossed over to join Republicans (sources differ on the exact count).</p>
+    <div class="meta">
+      <span class="pill date">Dec 1, 2026</span>
+      <span class="conf verified">Verified</span>
+      <span class="src"><a href="https://alaskabeacon.com/2026/12/01/u-s-senate-confirms-kyle-reardon-to-fill-long-vacant-third-federal-judge-seat/" target="_blank" rel="noopener">Alaska Beacon</a> · <a href="https://www.commondreams.org/news/democrats-help-confirm-trump-judge" target="_blank" rel="noopener">Common Dreams</a></span>
+    </div>
+  </article>
+  <div class="empty"><strong>EU:</strong> Nothing relevant in last 24h. (Context: EP elected Tilly Metz Vice-President on Nov 12; Commission named three new directors Nov 18.)</div>
+  <div class="empty"><strong>Romania:</strong> Nothing relevant in last 24h. (Context: the Luca Niculescu government was appointed by President Nicușor Dan via Decree 818/2026 on Oct 20.)</div>
+
+  <h3 class="sub">New laws adopted that will apply (RO · EU · USA)</h3>
+  <article class="item">
+    <h4>US permitting-reform bill clears Congress, awaits signature</h4>
+    <p>On Dec 1 the House passed a bipartisan permitting/energy-and-infrastructure reform bill (reported as the "Bipartisan American Affordability and Jobs Act of 2026") 249–176, sending it to President Trump after Senate passage in November. It is expected to be signed but, as of Dec 2, is not yet enacted law — so it does not yet apply. The formal short title was not confirmed against a primary Congress.gov record.</p>
+    <div class="meta">
+      <span class="pill date">House passage Dec 1, 2026</span>
+      <span class="conf partial">Partial</span>
+      <span class="src"><a href="https://www.malaymail.com/news/world/2026/12/02/trump-gets-his-permitting-bill-as-house-passes-it-249-176-and-splits-democrats/245571" target="_blank" rel="noopener">Malay Mail</a> · <a href="https://townhall.com/news/frank-camp/2026/12/01/huge-legacy-piece-for-trump-house-passes-energy-and-infrastructure-bill-with-bipartisan-support-n2687345" target="_blank" rel="noopener">Townhall</a></span>
+    </div>
+  </article>
+  <div class="empty"><strong>Romania (Monitorul Oficial):</strong> Nothing relevant in last 24h. A legal tracker reports no new acts dated Dec 1; latest Partea I issue indexed was nr. 992 of Nov 27.</div>
+  <div class="empty"><strong>EU (EUR-Lex):</strong> Nothing clearly within last 48h. Closest: Regulation (EU) 2026/2593 amending Annex XVII of REACH (done Nov 25, OJ Nov 26; applies from Dec 16, 2027). <a style="color:var(--accent)" href="https://eur-lex.europa.eu/eli/reg/2026/2593/oj" target="_blank" rel="noopener">EUR-Lex</a></div>
+</section>
+
+<footer id="bottom">
+  <p>Compiled automatically on December 2, 2026. Confidence labels reflect source corroboration, not editorial endorsement. Always check primary sources before acting on any item; "Partial" and "Unverified" entries in particular warrant a direct read.</p>
+  <a class="arch-link" href="arhiva/index.html">📁 Archive — past editions</a>
+</footer>
+
+</div>
+</body>
+</html>
