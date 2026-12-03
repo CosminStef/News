@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — 3 December 2026</title>
+<style>
+  :root{
+    --bg:#0f172a; --bg2:#1e293b; --card:#1e293b; --border:#334155;
+    --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --accent2:#818cf8;
+    --ok:#34d399; --partial:#fbbf24; --unver:#f87171;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; font-size:17px; padding:0 16px 64px;
+  }
+  .wrap{max-width:820px; margin:0 auto}
+  header{padding:32px 0 20px; border-bottom:1px solid var(--border); margin-bottom:8px}
+  .kicker{color:var(--accent); font-size:13px; letter-spacing:.14em; text-transform:uppercase; font-weight:700}
+  h1{font-size:30px; line-height:1.2; margin:8px 0 6px; font-family:Georgia,"Times New Roman",serif}
+  .date{color:var(--muted); font-size:15px; margin:0}
+  .intro{color:var(--muted); font-size:14px; margin:14px 0 0}
+  nav.toc{
+    background:var(--bg2); border:1px solid var(--border); border-radius:14px;
+    padding:16px 18px; margin:24px 0;
+  }
+  nav.toc h2{font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin:0 0 10px}
+  nav.toc ol{margin:0; padding-left:22px; columns:2; column-gap:24px}
+  @media(max-width:520px){nav.toc ol{columns:1}}
+  nav.toc li{margin:4px 0}
+  nav.toc a{color:var(--accent); text-decoration:none}
+  nav.toc a:hover{text-decoration:underline}
+  section{margin:40px 0 0; scroll-margin-top:16px}
+  .cat-head{display:flex; align-items:baseline; gap:10px; border-bottom:2px solid var(--accent); padding-bottom:8px; margin-bottom:4px}
+  .cat-num{color:var(--accent); font-weight:700; font-size:15px}
+  h2.cat{font-size:23px; margin:0; font-family:Georgia,serif}
+  h3.sub{font-size:16px; color:var(--accent2); margin:26px 0 10px; font-weight:700}
+  .item{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin:12px 0}
+  .item h4{margin:0 0 6px; font-size:17px; line-height:1.35}
+  .item p{margin:0 0 10px; font-size:15.5px; color:#cbd5e1}
+  .meta{display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; font-size:13px}
+  .badge{display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:700; letter-spacing:.02em}
+  .b-ok{background:rgba(52,211,153,.15); color:var(--ok); border:1px solid rgba(52,211,153,.35)}
+  .b-partial{background:rgba(251,191,36,.13); color:var(--partial); border:1px solid rgba(251,191,36,.35)}
+  .b-unver{background:rgba(248,113,113,.13); color:var(--unver); border:1px solid rgba(248,113,113,.35)}
+  .date-tag{color:var(--muted)}
+  .src a{color:var(--accent); text-decoration:none; word-break:break-word}
+  .src a:hover{text-decoration:underline}
+  .src{color:var(--muted)}
+  .none{color:var(--muted); font-style:italic; padding:10px 0 2px; font-size:15px}
+  .ctx{font-size:13.5px; color:var(--muted); border-left:2px solid var(--border); padding:4px 0 4px 12px; margin:10px 0}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px}
+  footer a{color:var(--accent); text-decoration:none}
+  .toplink{display:inline-block; margin-top:10px; font-size:12px; color:var(--muted); text-decoration:none}
+  .legend{display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 0; font-size:12px; color:var(--muted)}
+  .arch-link{display:inline-block; margin-top:6px; background:var(--bg2); border:1px solid var(--border); color:var(--accent); padding:7px 14px; border-radius:999px; text-decoration:none; font-size:14px; font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Personal News Briefing</div>
+  <h1>Daily Briefing</h1>
+  <p class="date">Thursday, 3 December 2026 · Coverage window ≈ 30 Nov – 3 Dec 2026</p>
+  <p class="intro">Curated across dental, AI, technology, psychology, education, medicine, economy and politics. Every item is paraphrased; confidence levels reflect source cross-checking. "Partial" = relevant but single-source, edge-of-window, or pre-announced; "Unverified" items are excluded from the briefing.</p>
+  <div class="legend">
+    <span class="badge b-ok">Verified</span> 2+ independent sources
+    <span class="badge b-partial">Partial</span> single/edge source
+  </div>
+  <div><a class="arch-link" href="arhiva/">🗂 Archive</a></div>
+</header>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">AI</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psychology">Psychology</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#medicine">Medicine</a></li>
+    <li><a href="#economy">Economy</a></li>
+    <li><a href="#politics">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ============ 1. DENTAL ============ -->
+<section id="dental">
+  <div class="cat-head"><span class="cat-num">01</span><h2 class="cat">Dental</h2></div>
+
+  <h3 class="sub">Medical / scientific discoveries</h3>
+  <p class="none">Nothing relevant in the last 24h.</p>
+  <p class="ctx">Re-circulating but not new: the Nottingham "enamel-regrowing gel" is a November 2025 study, not a December 2026 paper. A $1.2M NIH-funded dentine-regrowth project at the University of Illinois Chicago was reported 3 Nov 2026 (~1 month old).</p>
+
+  <h3 class="sub">New technologies (implants, scanners, software, launches)</h3>
+  <div class="item">
+    <h4>Dentsply Sirona outlines 2027–2028 product roadmap</h4>
+    <p>At a 1 Dec investor conference, Dentsply Sirona said it finished four endodontic launches during 2026 and flagged implantology equipment, software and consumables for 2027–2028, with continued investment in its DS Core software, CEREC and imaging lines. This is a turnaround/roadmap signal rather than a shipping product.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date-tag">1 Dec 2026</span><span class="src"><a href="https://www.investing.com/news/transcripts/dentsply-sirona-at-piper-sandler-conference-turnaround-gains-ground-93CH-5059420">Investing.com transcript</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Smartee showcases aligner & AI orthodontic tools at COS 2026</h4>
+    <p>Smartee presented proprietary clear-aligner technology plus AI-powered digital case-management tools at the Chinese Orthodontic Society meeting. It is a trade-show showcase of its platform rather than a discrete new product launch.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date-tag">30 Nov 2026</span><span class="src"><a href="https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/smartee-showcases-proprietary-orthodontic-technologies-and-digital-solutions-at-cos-2026/2479767">Manila Times / PR Newswire</a></span></div>
+  </div>
+  <p class="ctx">Just outside the window: Vatech EzScan Air EU launch (10 Nov) and SprintRay's wireless scanner (first US shipments, Nov 2026).</p>
+
+  <h3 class="sub">New clinic processes (call center, patient care, SOP)</h3>
+  <p class="none">Nothing relevant in the last 24h.</p>
+
+  <h3 class="sub">Clinic sales / acquisitions (Romania + global)</h3>
+  <div class="item">
+    <h4>HuFriedyGroup completes acquisition of Mectron's dental business</h4>
+    <p>HuFriedyGroup closed its purchase of Italy's Mectron S.p.A. dental arm, adding piezosurgery and surgical/preventive equipment to its portfolio. The deal spans Mectron's Italian dental operations, the dental part of its German distribution unit, and Piezosurgery Inc.'s dental activities; Mectron keeps its Carasco plant producing the range under a multi-year supply deal and retains its medical business. Deal value was not disclosed (signed 27 Oct, completed 1 Dec).</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">1 Dec 2026</span><span class="src"><a href="https://www.hufriedygroup.com/en/news/hufriedygroup-mectron-dental-business-acquisition">HuFriedyGroup</a> · <a href="https://www.securities.io/hufriedygroup-closes-mectron-dental-deal-and-adds-surgical-technology/">Securities.io</a></span></div>
+  </div>
+  <p><strong>Romania:</strong> <span class="none">Nothing relevant in the last 24h.</span></p>
+  <p class="ctx">Pre-window context: Dental Holding (Abris Capital) agreed in Jan 2026 to buy Greek distributor Memodent (value undisclosed); Dental Elite (Bucharest/Brașov) took €2M growth capital from ACP Credit. Global DSO deals just before the window: Park Dental Partners / Village Family Dental; Heartland Dental / Foundation Dental Partners.</p>
+
+  <h3 class="sub">New lab processes and technologies</h3>
+  <p class="none">Nothing relevant in the last 24h.</p>
+  <p class="ctx">A 3D Systems ~$9M SLA 825 printer order (30 Nov) was aerospace/defense, not dental. A claimed 3D Systems × BioSummer Dental European partnership could not be sourced and is excluded as unverified.</p>
+
+  <h3 class="sub">Key-people migrations (leadership / doctors)</h3>
+  <div class="item">
+    <h4>Indraneel Kanaglekar named CEO of 3Shape</h4>
+    <p>Scanner maker 3Shape appointed Indraneel Kanaglekar as CEO, succeeding Jacob Vishof Paulsen. He was most recently interim CEO of ZimVie and previously led ZimVie's global dental business; the board cited the need for international and dental-industry leadership. Effective 6 Nov; re-reported within the window on 1 Dec. LinkedIn could not be checked directly this session (confirmed via the 3Shape newsroom).</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">eff. 6 Nov 2026</span><span class="src"><a href="https://www.3shape.com/en/news-and-press/2026/3shape-appoints-new-ceo-to-accelerate-global-growth">3Shape</a> · <a href="https://www.thekeyexecutives.com/2026/12/01/3shape-appoints-former-zimvie-executive-indraneel-kanaglekar-as-ceo-to-drive-global-growth/">The Key Executives</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Jennifer L. Davis to become CEO of Align Technology (Invisalign)</h4>
+    <p>Align's board named Jennifer L. Davis, former CEO of P&G's Global Healthcare business, as successor to long-time chief Joseph M. Hogan. She joined as CEO-elect on 2 Nov and takes over as President & CEO on 31 Dec 2026; Hogan retires from the board after the June 2027 strategy meeting. Included because the transition takes effect within the window.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">eff. 31 Dec 2026</span><span class="src"><a href="https://www.morningstar.com/news/business-wire/20261028506947/align-technology-announces-ceo-succession-plan">Morningstar / Business Wire</a></span></div>
+  </div>
+
+  <h3 class="sub">Courses: KOLs, platforms & the English-language online market</h3>
+  <div class="item">
+    <h4>Market read: which English-language dental courses sell</h4>
+    <p>By marketplace prominence (promotion, not audited sales), implantology leads — All-on-X / full-arch / "Zero Bone Loss" programs, with KOLs such as Giovanni Zucchelli and Implant Ninja. Clear aligners are a strong second (~12-month programs; the Koline Institute lists €13k–15k/yr tuition), followed by endodontics (Arnaldo Castellucci), digital dentistry and practice management.</p>
+    <div class="meta"><span class="badge b-partial">Partial · market data</span><span class="src"><a href="https://meducination.com/7-top-online-dental-courses-every-dentist-should-know/">Meducination</a> · <a href="https://kolineinstitute.com/en/">Koline Institute</a></span></div>
+  </div>
+  <div class="item">
+    <h4>How courses are sold cross-border</h4>
+    <p>Global CE platforms sell subscription / CE-hour and long-program models internationally — e.g. World Dental Academy ("20+ countries") and the London Dental Institute (12-month online diploma, open to any dentist with a recognized BDS/DDS and English proficiency). New entrant context: India's CLIRNET launched "DentalNet," a digital CDE platform (reported Jan 2026).</p>
+    <div class="meta"><span class="badge b-partial">Partial · market data</span><span class="src"><a href="https://londondentalinstitute.com/online-dental-courses/">London Dental Institute</a> · <a href="https://www.worlddentalacademy.com/">World Dental Academy</a></span></div>
+  </div>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ============ 2. AI ============ -->
+<section id="ai">
+  <div class="cat-head"><span class="cat-num">02</span><h2 class="cat">Artificial Intelligence</h2></div>
+
+  <h3 class="sub">Notable AI news (any domain)</h3>
+  <div class="item">
+    <h4>Amazon launches "Ergo" open-weight AI model at re:Invent</h4>
+    <p>Amazon unveiled Ergo, its first internally developed open-weight model, aimed at software engineering and agentic coding. It is reported at 1.1 trillion parameters (55B active/token) with a 1M-token context, available on Bedrock and Hugging Face at roughly $1/M input and $3/M output tokens. Amazon's throughput claim of up to 2,200 tokens/sec on new Trainium3SR chips is vendor-reported and not independently verified.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="badge b-partial">benchmarks Partial</span><span class="date-tag">1 Dec 2026</span><span class="src"><a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">CNBC</a> · <a href="https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips">VentureBeat</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Anthropic publishes lattice-cryptography research surfaced by its own model</h4>
+    <p>On 30 Nov, Anthropic released four papers (plus a ~541-page Lean 4 formalization) describing a theoretical quantum algorithm against the lattice math behind NIST post-quantum standards (ML-KEM, ML-DSA). The result carries impractical resource requirements, so no deployed key is at risk; Anthropic and external reviewers still advise continuing the post-quantum migration. The work was pre-shared with outside cryptographers and the US government.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">30 Nov 2026</span><span class="src"><a href="https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security">Tenable</a> · <a href="https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/">BetaNews</a></span></div>
+  </div>
+  <div class="item">
+    <h4>AWS re:Invent: a wave of agent infrastructure</h4>
+    <p>Beyond Ergo, AWS announced IAM for Agents (verifiable agent identities), AWS Greenlight (automated-reasoning guardrails), a Bedrock Gateway for per-user dollar budgets, and Claude Managed Agents that run inside a customer's own AWS environment, with AWS Context going generally available. AWS also said OpenAI's GPT-6 cyber-security model is coming to Bedrock for approved customers (naming varies across outlets).</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">1–2 Dec 2026</span><span class="src"><a href="https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote">ITPro</a> · <a href="https://devops.com/aws-reinvent-2026-at-midweek-agents-you-can-trust-afford-and-secure">DevOps.com</a></span></div>
+  </div>
+
+  <h3 class="sub">Relevant for a large dental clinic (market view)</h3>
+  <div class="item">
+    <h4>No fresh dental-AI launch — but cheaper agents help the back office</h4>
+    <p>No dental-specific AI launch, funding round or clearance landed within the last 24–72h. The nearest actionable signal is indirect: the AWS Ergo / agent launches plus Claude and OpenAI availability on Bedrock lower the cost of the agentic documentation and scheduling tools that underpin clinic back-office automation. For reference, the live market leaders in dental imaging AI remain Pearl, Overjet and Videa (caries/bone-loss overlays for diagnosis and patient communication), with conversational AI receptionists and revenue-cycle agents as the growth edge.</p>
+    <div class="meta"><span class="badge b-partial">Partial · market context</span><span class="src"><a href="https://www.beckersdental.com/ai-teledentistry/pearl-vs-videa-vs-overjet-what-3-ai-giants-have-accomplished-in-2026/">Becker's Dental</a></span></div>
+  </div>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ============ 3. TECHNOLOGY ============ -->
+<section id="tech">
+  <div class="cat-head"><span class="cat-num">03</span><h2 class="cat">Technology — patents & launches</h2></div>
+
+  <h3 class="sub">Global</h3>
+  <div class="item">
+    <h4>Amazon Ergo + Trainium3SR — the window's headline launch</h4>
+    <p>The biggest global tech launch of the window was Amazon's Ergo open-weight model, generally available on Bedrock and Hugging Face from 1 Dec, alongside the new Trainium3SR inference chip and a suite of agent services. See the AI section above for detail and sources.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">1–2 Dec 2026</span><span class="src"><a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">CNBC</a></span></div>
+  </div>
+
+  <h3 class="sub">Romania</h3>
+  <div class="item">
+    <h4>National EUDI Wallet ("RO Wallet") launch schedule set</h4>
+    <p>Romania set a limited beta of its national EU Digital Identity Wallet for 22 Dec 2026, with a first-stage public release (iOS + Android) on 14 Jan 2027, reportedly built on Germany's EUDI Wallet infrastructure. It is a government software rollout rather than a patented commercial product.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">Nov 2026</span><span class="src"><a href="https://www.biometricupdate.com/202611/romania-sets-january-14-launch-for-national-eudi-wallet">Biometric Update</a> · <a href="https://www.byteseu.com/2520146/">Bytes Europe</a></span></div>
+  </div>
+  <div class="item">
+    <h4>OSIM patent bulletin No. 4/2026</h4>
+    <p>Romania's State Office for Inventions and Trademarks (OSIM) published bulletin No. 4/2026, listing inventions including a resistive trimethylamine sensor and a smart plug-contact device. These are patent publications, not product launches, and were not independently corroborated beyond the official PDF.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="src"><a href="https://osim.ro/images/Publicatii/Inventii/2026/inv_04_2026.pdf">OSIM bulletin (PDF)</a></span></div>
+  </div>
+  <p><strong>New patented Romanian product in the window:</strong> <span class="none">Nothing relevant in the last 24h.</span></p>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ============ 4. PSYCHOLOGY ============ -->
+<section id="psychology">
+  <div class="cat-head"><span class="cat-num">04</span><h2 class="cat">Psychology</h2></div>
+
+  <h3 class="sub">Adults — one scientifically grounded finding (DSM-5 lens)</h3>
+  <div class="item">
+    <h4>Cutting back on social media eases depression & anxiety symptoms</h4>
+    <p>A new cohort study found that high-risk young adults who reduced social media use to once a day or less were more likely to shed internalizing symptoms over the following year: 57% of those who cut back no longer reported all four symptoms at two years, vs. 49% who kept using it frequently, with ~10% fewer total symptoms. The data are observational, so this shows association, not proven causation. <em>DSM-5 link:</em> maps to internalizing disorders — Major Depressive Disorder and Generalized Anxiety Disorder.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">16 Nov 2026 · JAMA Pediatrics</span><span class="src"><a href="https://www.healthday.com/health-news/mental-health/cutting-back-on-social-media-could-ease-depression-anxiety-in-young-adults-study-finds">HealthDay</a> · <a href="https://alert.psychnews.org/reduced-social-media-use-improves-well-being-in-high-risk-young-adults">APA Psychiatric News</a> · DOI 10.1001/jamapediatrics.2026.5373</span></div>
+  </div>
+
+  <h3 class="sub">Children — Andrei (b. 2020, ~6): the 6-year-old brain & what to watch</h3>
+  <div class="item">
+    <h4>Into concrete, logical thinking — and a year of self-regulation</h4>
+    <p>Around age six, children move out of preschool "magical thinking" into more logical, concrete reasoning: they grasp cause-and-effect, start to understand time, count and do early arithmetic, and speak in mostly correct sentences — Piaget's concrete-operational transition, driven by rapid prefrontal-cortex maturation that improves attention, impulse control and working memory. Socially, peers and admired teachers matter more and friendships become more rule-governed. <strong>Watch this coming year</strong> (the first-grade transition): emerging self-regulation and rule-following, early reading/number fluency, confident separation and sustained classroom focus, peer-relationship quality, and whether earlier fears persist. Milestones are flexible ranges — notable lags in language, attention, social reciprocity or motor skills warrant a pediatric screen.</p>
+    <div class="meta"><span class="badge b-partial">Established science</span><span class="src"><a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.milestones-for-6-year-olds.ue5723">Kaiser Permanente / Healthwise</a> · <a href="https://www.aap.org/en/patient-care/developmental-surveillance-and-screening-patient-care/developmental-milestones/">AAP milestones framework</a></span></div>
+  </div>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ============ 5. EDUCATION ============ -->
+<section id="education">
+  <div class="cat-head"><span class="cat-num">05</span><h2 class="cat">Education</h2></div>
+
+  <h3 class="sub">The next ~20 years vs. the classical school</h3>
+  <div class="item">
+    <h4>OECD's four scenarios for schooling to ~2040</h4>
+    <p>The OECD's "Back to the Future of Education: Four Scenarios for Schooling" remains the standard 15–20-year framework (target ~2040) — explicitly planning scenarios, not predictions. It sketches four futures: (1) Schooling Extended — traditional schools persist and digitize; (2) Education Outsourced — learning fragments across private and community providers; (3) Schools as Learning Hubs — schools stay but open up as flexible community nodes; (4) Learn-as-you-go — formal schooling largely dissolves into AI-driven, on-demand learning. The 2025 "Trends Shaping Education" update extends this toward more personalized, technology-mediated and diversified provision.</p>
+    <div class="meta"><span class="badge b-ok">Verified · OECD primary</span><span class="src"><a href="https://read.oecd.org/10.1787/178ef527-en?format=pdf">Back to the Future of Education (OECD)</a> · <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/01/trends-shaping-education-2025_3069cbd2/ee6587fd-en.pdf">Trends Shaping Education 2025</a></span></div>
+  </div>
+
+  <h3 class="sub">Educating a ~6-year-old (Andrei, b. 2020)</h3>
+  <div class="item">
+    <h4>Guided play beats pure direct instruction for early maths & self-control</h4>
+    <p>The strongest evidence supports <strong>guided play</strong> — play with an adult-set learning goal where the child is gently steered — over pure direct instruction. A systematic review and meta-analysis (17 studies, ages ~3–8) found a small-to-medium advantage for guided play specifically in early maths, shape knowledge and task-switching (an executive-function measure), with no significant difference for literacy or broader outcomes. Practical reading: blend guided, playful, goal-directed activities (especially for early numeracy and self-regulation) with explicit instruction where it adds value, such as phonics.</p>
+    <div class="meta"><span class="badge b-ok">Verified · peer-reviewed</span><span class="src"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9545698/">Skene et al., meta-analysis (PMC)</a> · <a href="https://hechingerreport.org/kids-can-learn-more-from-guided-play-than-from-direct-instruction-report-finds/">Hechinger Report</a></span></div>
+  </div>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ============ 6. MEDICINE ============ -->
+<section id="medicine">
+  <div class="cat-head"><span class="cat-num">06</span><h2 class="cat">Medicine</h2></div>
+
+  <h3 class="sub">Discoveries & firsts</h3>
+  <div class="item">
+    <h4>FDA approves Abbott's Amulet 360 stroke-prevention device</h4>
+    <p>The US FDA approved Abbott's Amulet 360, a next-generation device that seals off the left atrial appendage to lower stroke risk in people with non-valvular atrial fibrillation. Approval rested on the single-arm VERITAS study (450+ patients across 30+ centers), which showed 96.3% complete appendage closure at one year. It adds a more conformable lobe and an outer sealing disc over the 2021-era Amplatzer Amulet, with US procedures expected within weeks.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">1 Dec 2026</span><span class="src"><a href="https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib">HCPLive</a> · <a href="https://www.medicaldevice-network.com/news/abbotts-amulet-360-occluder-fda-approval-afib/">Medical Device Network</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Phase 3 PIVOT-006: cretostimogene cuts bladder-cancer recurrence</h4>
+    <p>Detailed results from CG Oncology's registrational Phase 3 PIVOT-006 trial of cretostimogene grenadenorepvec (an oncolytic immunotherapy) were presented at the Society of Urologic Oncology meeting on 2 Dec. In intermediate-risk and high-grade Ta non-muscle-invasive bladder cancer, the drug cut recurrence risk by 68% versus surveillance (HR 0.32; p<0.0001) at ~17 months, with no Grade 3+ treatment-related adverse events. A second BLA submission is planned for Q2 2027 (topline first announced 16 Nov).</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">presented 2 Dec 2026</span><span class="src"><a href="https://ir.cgoncology.com/news-releases/news-release-details/pivot-006-phase-3-registrational-trial-demonstrates">CG Oncology</a> · <a href="https://www.onclive.com/view/pivot-006-and-sunrise-1-updates-in-nmibc-set-the-stage-for-key-presentations-at-suo-2026">OncLive</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Oral edaravone (FNP122) fails Phase 3 ADORE in ALS</h4>
+    <p>Full results of the international Phase 3 ADORE trial of once-daily oral edaravone (Ferrer's FNP122) were published in The Lancet Neurology. In a broad ALS population (~302 participants, 12 countries), the drug did not significantly slow functional decline at week 48 versus placebo, though it was well tolerated with no treatment-related deaths. This is the detailed write-up of a negative readout first disclosed in 2024. (Online publication ~18–24 Nov, just before the window; December print issue.)</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">Dec 2026 issue</span><span class="src"><a href="https://www.neurologylive.com/view/fnp122-fails-significantly-slow-functional-als-decline-phase-3-adore-trial">NeurologyLive</a> · <a href="https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00399-6/abstract">The Lancet Neurology</a></span></div>
+  </div>
+  <p class="ctx">No brand-new positive peer-reviewed "first" was published strictly within 30 Nov–3 Dec; the clearest in-window hard event is the Abbott device approval. Several FDA drug decisions (PDUFA dates) fall later in December but are not yet decided.</p>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ============ 7. ECONOMY ============ -->
+<section id="economy">
+  <div class="cat-head"><span class="cat-num">07</span><h2 class="cat">Economy — M&A</h2></div>
+
+  <h3 class="sub">Deals above threshold (EU &gt;€100M · US/China &gt;$100M · RO &gt;€1M)</h3>
+  <div class="item">
+    <h4>Advance to take Lindblad Expeditions private — ~$3.2B</h4>
+    <p>The Newhouse family's Advance (owner of Condé Nast) agreed to take expedition-cruise operator Lindblad Expeditions private at $41/share in cash — an enterprise value of about $3.2B including debt, a ~26% premium. The board approved unanimously; closing is expected in spring 2027, subject to a shareholder vote and regulatory approval.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">30 Nov 2026 · USA</span><span class="src"><a href="https://www.benzinga.com/m-a/26/11/63697352/lindblad-shares-soar-as-conde-nast-owner-announces-3-2-billion-takeover">Benzinga</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001512499/000110465926132610/tm2630824d1_ex99-1.htm">SEC 8-K</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Shionogi to acquire F2G — up to ~$1.55B</h4>
+    <p>Japan's Shionogi agreed to buy UK biotech F2G, developer of the antifungal olorofim, for $800M upfront plus up to ~$750M in milestones (including $150M on first US FDA approval and up to $600M sales-based). The deal gives Shionogi global rights to the drug; closing is expected in Q1 2027.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">1 Dec 2026 · Japan/UK</span><span class="src"><a href="https://www.biospace.com/business/shionogi-buys-antifungal-partner-for-up-to-1-6b-expanding-infectious-disease-portfolio">BioSpace</a> · <a href="https://f2g.com/press-release/f2g-to-be-acquired-by-shionogi/">F2G</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Patria completes purchase of UnitedHealth's Chile & Colombia assets — ~$1B</h4>
+    <p>Brazil's Patria Investments closed its acquisition of UnitedHealth's South American health operations (the Banmédica group: insurers plus hospitals), marking UnitedHealth's exit from South America and Patria's largest PE deal to date. The price was reported at roughly $1B; Patria did not officially disclose terms.</p>
+    <div class="meta"><span class="badge b-ok">Verified · price Partial</span><span class="date-tag">2 Dec 2026 · Brazil/US</span><span class="src"><a href="https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal">Bloomberg</a> · <a href="https://whtc.com/2026/12/02/brazils-patria-completes-acquisition-of-unitedhealth-assets-in-chile-colombia/">Reuters/WHTC</a></span></div>
+  </div>
+  <div class="item">
+    <h4>THEON completes acquisition of France's HGH — ~€300M</h4>
+    <p>Greek defense-optics firm THEON closed its purchase of French infrared/ISR specialist HGH Systèmes Infrarouges, financed via an Alpha Bank-coordinated syndicated loan. The final price was not disclosed at completion; the June 2026 agreement set enterprise value around €300M (HGH ~€40M revenue, >40% EBITDA margin).</p>
+    <div class="meta"><span class="badge b-ok">Verified · value Partial</span><span class="date-tag">2 Dec 2026 · EU (Greece/France)</span><span class="src"><a href="https://www.globenewswire.com/news-release/2026/12/02/3414180/0/en/theon-completes-hgh-acquisition.html">GlobeNewswire</a></span></div>
+  </div>
+  <div class="item">
+    <h4>Romania: framework deals in motion, none newly closed above €1M</h4>
+    <p>No new Romania deal above the €1M threshold was freshly announced in the window. Two time-relevant items touch Romania: CPI Property Group and CPI Europe signed a framework agreement (30 Nov) to combine commercial properties across 8 countries including Romania into a ~€3.7B holding (completion estimated end-December); and the sale of the Froo stores to Alimentation Couche-Tard cleared all approvals, with closing set for 7 Dec.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date-tag">30 Nov 2026</span><span class="src"><a href="https://www.profit.ro/povesti-cu-profit/retail/ultima-ora-vanzarea-magazinelor-froo-din-romania-couche-tard-a-obtinut-toate-avizele-si-va-inchide-tranzactia-pe-7-decembrie-22994824">Profit.ro</a></span></div>
+  </div>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<!-- ============ 8. POLITICS ============ -->
+<section id="politics">
+  <div class="cat-head"><span class="cat-num">08</span><h2 class="cat">Politics</h2></div>
+
+  <h3 class="sub">New appointments — EU / Romania / USA</h3>
+  <div class="item">
+    <h4>EU: Pablo Hernández de Cos put forward for ECB President</h4>
+    <p>The European Council recommended Pablo Hernández de Cos — former Bank of Spain governor, now BIS General Manager — as the next ECB President, with Laurence Boone and Markus Brunnermeier proposed for the Executive Board. He would succeed Christine Lagarde (departing 7 Feb 2027). This is a recommendation/nomination (dated 26 Nov); the formal decision is still pending consultation with Parliament and the ECB Governing Council.</p>
+    <div class="meta"><span class="badge b-ok">Verified · nomination</span><span class="date-tag">26 Nov 2026</span><span class="src"><a href="https://consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank">European Council</a> · <a href="https://edition.cnn.com/2026/11/26/business/ecb-president-pablo-hernandez-de-cos-intl">CNN</a></span></div>
+  </div>
+  <div class="item">
+    <h4>USA: Senate pushes through judicial confirmations</h4>
+    <p>Republicans advanced lifetime judicial confirmations ahead of a January deadline. On 2 Dec the Senate confirmed the 300th judge nominated by Trump across his two terms; on 1 Dec, ten Democratic-caucus senators joined Republicans to confirm a federal district nominee in Alaska, and the Senate also confirmed Robert E. Long Jr. to the Eastern District of Kentucky (52–46). Exact second-term totals vary by source.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date-tag">1–2 Dec 2026</span><span class="src"><a href="https://www.washingtontimes.com/news/2026/dec/2/senate-confirms-300th-trump-nominated-judge-gop-races-fill-lifetime/">Washington Times</a> · <a href="https://www.commondreams.org/news/democrats-help-confirm-trump-judge">Common Dreams</a></span></div>
+  </div>
+  <p><strong>Romania:</strong> <span class="none">Nothing relevant in the last 24h</span> — no new minister appointment, confirmation or dismissal within the window (the current Luca Niculescu government was appointed 20 Oct 2026).</p>
+
+  <h3 class="sub">New laws adopted / taking effect</h3>
+  <div class="item">
+    <h4>EU: two REACH chemical restrictions take effect now</h4>
+    <p>Two Commission regulations published just before the window take effect within it: Regulation (EU) 2026/2530 restricting lead in gunshot (in force 7 Dec), and Regulation (EU) 2026/2593 restricting creosote (effective 16 Dec, with application a year later). Both are confirmed against the primary EUR-Lex texts.</p>
+    <div class="meta"><span class="badge b-ok">Verified · EUR-Lex primary</span><span class="src"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202602530">Reg. 2026/2530 (lead)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2026/2593/oj">Reg. 2026/2593 (creosote)</a></span></div>
+  </div>
+  <div class="item">
+    <h4>USA: two major bills clear Congress, await signature</h4>
+    <p>The bipartisan American Affordability and Jobs Act of 2026 — a permitting overhaul easing approvals for power plants, transmission, pipelines and data centers (critics say it weakens NEPA/Clean Water Act/ESA) — cleared the House 249–176 on 1 Dec after Senate passage on 19 Nov, and was sent to President Trump, who has said he will sign it. Separately, the Epstein Files Transparency Act II passed the Senate by unanimous consent on 2 Dec. Neither was signed into law as of 3 Dec.</p>
+    <div class="meta"><span class="badge b-ok">Verified · passage</span><span class="date-tag">1–2 Dec 2026</span><span class="src"><a href="https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247">NBC News</a> · <a href="https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja">NPR</a></span></div>
+  </div>
+  <p><strong>Romania (Monitorul Oficial):</strong> <span class="none">Nothing relevant in the last 24h</span> — a legal tracker reported no new laws, ordinances or government decisions in the 1–2 Dec issues of Partea I (direct gazette access was restricted this session).</p>
+  <a class="toplink" href="#top">↑ Back to top</a>
+</section>
+
+<footer>
+  <p>Compiled automatically on 3 December 2026. Summaries are paraphrased; follow the source links for full detail. Confidence reflects cross-checking at research time, not an editorial endorsement. "Nothing relevant in the last 24h" means no sourced item met the bar for that sub-topic — not that nothing happened.</p>
+  <p><a href="arhiva/">🗂 Browse the archive</a></p>
+</footer>
+</div>
+<a id="top"></a>
+</body>
+</html>
