@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Briefing">
+  <meta name="theme-color" content="#0f1115">
+  <title>Briefing — Archive</title>
+  <style>
+    :root{--bg:#0f1115;--surface:#171a21;--border:#2a2f3a;--text:#e7eaf0;--muted:#9aa3b2;--accent:#4da3ff}
+    @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f5f6f8;--surface:#fff;--border:#e2e5ea;--text:#1a1d24;--muted:#5b6270;--accent:#1f6feb}}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;font-size:17px}
+    .wrap{max-width:720px;margin:0 auto;padding:30px 16px 60px}
+    .kicker{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;margin:0 0 6px}
+    h1{font-size:1.6rem;margin:0 0 4px}
+    p.lead{color:var(--muted);margin:0 0 24px;font-size:.95rem}
+    a.back{color:var(--accent);text-decoration:none;font-size:.85rem}
+    ul{list-style:none;margin:20px 0 0;padding:0}
+    li a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:8px 0;text-decoration:none;color:var(--text)}
+    li a:hover{border-color:var(--accent)}
+    li a .arrow{color:var(--accent)}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Daily Briefing</p>
+  <h1>Archive</h1>
+  <p class="lead">Past editions. <a class="back" href="../">← Latest edition</a></p>
+  <ul>
+    <li><a href="2026-12-05.html"><span>Friday, December 5, 2026</span><span class="arrow">→</span></a></li>
+  </ul>
+</div>
+</body>
+</html>

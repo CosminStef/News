@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Briefing">
+  <meta name="theme-color" content="#0f1115">
+  <meta name="description" content="Daily personal briefing — dental, AI, tech, psychology, education, medicine, economy, politics.">
+  <link rel="manifest" href="manifest.json">
+  <title>Daily Briefing — December 5, 2026</title>
+  <style>
+    :root{
+      --bg:#0f1115; --surface:#171a21; --surface-2:#1e222b; --border:#2a2f3a;
+      --text:#e7eaf0; --muted:#9aa3b2; --accent:#4da3ff; --accent-soft:#1a3350;
+      --ok:#34d399; --ok-bg:#0f2e24; --partial:#fbbf24; --partial-bg:#332611;
+      --unver:#f87171; --unver-bg:#331a1a;
+      --radius:14px;
+    }
+    @media (prefers-color-scheme: light){
+      :root:not([data-theme="dark"]){
+        --bg:#f5f6f8; --surface:#ffffff; --surface-2:#f0f2f5; --border:#e2e5ea;
+        --text:#1a1d24; --muted:#5b6270; --accent:#1f6feb; --accent-soft:#e3edfd;
+        --ok:#0f8a5f; --ok-bg:#e4f7ee; --partial:#9a6a00; --partial-bg:#fdf3dc;
+        --unver:#c23a3a; --unver-bg:#fbe6e6;
+      }
+    }
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{
+      margin:0; background:var(--bg); color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      line-height:1.6; font-size:17px; -webkit-font-smoothing:antialiased;
+    }
+    .wrap{max-width:820px; margin:0 auto; padding:0 16px 72px}
+    header.top{
+      padding:30px 0 18px; border-bottom:1px solid var(--border); margin-bottom:22px;
+    }
+    .kicker{color:var(--accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.72rem; margin:0 0 6px}
+    h1{font-size:1.75rem; line-height:1.2; margin:0 0 6px}
+    .date{color:var(--muted); font-size:.95rem; margin:0}
+    .intro{color:var(--muted); font-size:.9rem; margin:14px 0 0}
+    .intro a{color:var(--accent)}
+
+    nav.toc{
+      background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+      padding:16px 18px; margin:22px 0 10px;
+    }
+    nav.toc h2{font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 10px}
+    nav.toc ol{margin:0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px 18px}
+    nav.toc a{color:var(--text); text-decoration:none; display:flex; gap:8px; align-items:baseline; font-size:.95rem; padding:3px 0}
+    nav.toc a .n{color:var(--accent); font-weight:700; min-width:20px}
+    nav.toc a:hover{color:var(--accent)}
+    @media(max-width:520px){ nav.toc ol{grid-template-columns:1fr} }
+
+    section.cat{margin:34px 0 0; scroll-margin-top:16px}
+    .cat-head{display:flex; align-items:center; gap:12px; border-bottom:2px solid var(--accent-soft); padding-bottom:8px; margin-bottom:4px}
+    .cat-head .num{
+      background:var(--accent-soft); color:var(--accent); font-weight:800; font-size:.95rem;
+      width:30px; height:30px; border-radius:8px; display:flex; align-items:center; justify-content:center; flex:0 0 auto;
+    }
+    .cat-head h2{font-size:1.3rem; margin:0}
+    .sub{font-size:1rem; font-weight:700; color:var(--text); margin:22px 0 6px; display:flex; align-items:center; gap:8px}
+    .sub::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); flex:0 0 auto}
+
+    .item{
+      background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+      padding:14px 16px; margin:10px 0;
+    }
+    .item h3{font-size:1.02rem; margin:0 0 7px; line-height:1.35}
+    .item p{margin:0 0 10px; font-size:.95rem}
+    .meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:.8rem}
+    .badge{font-weight:700; font-size:.72rem; padding:2px 9px; border-radius:999px; letter-spacing:.02em; white-space:nowrap}
+    .b-ok{background:var(--ok-bg); color:var(--ok)}
+    .b-partial{background:var(--partial-bg); color:var(--partial)}
+    .b-unver{background:var(--unver-bg); color:var(--unver)}
+    .when{color:var(--muted)}
+    .src{display:flex; flex-wrap:wrap; gap:4px 10px; margin-top:8px; font-size:.78rem}
+    .src a{color:var(--accent); text-decoration:none; word-break:break-word}
+    .src a:hover{text-decoration:underline}
+    .src .lbl{color:var(--muted)}
+
+    .empty{color:var(--muted); font-style:italic; background:var(--surface-2); border:1px dashed var(--border);
+      border-radius:10px; padding:10px 14px; margin:8px 0; font-size:.92rem}
+    .note{font-size:.84rem; color:var(--muted); background:var(--surface-2); border-left:3px solid var(--accent);
+      border-radius:8px; padding:10px 14px; margin:12px 0}
+
+    .toplink{display:inline-block; margin-top:12px; font-size:.8rem; color:var(--muted); text-decoration:none}
+    .toplink:hover{color:var(--accent)}
+
+    footer{margin-top:50px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:.82rem}
+    footer a{color:var(--accent); text-decoration:none}
+    .disc{background:var(--surface-2); border:1px solid var(--border); border-radius:10px; padding:12px 14px; margin:18px 0 0}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top" id="top">
+    <p class="kicker">Personal Daily Briefing</p>
+    <h1>Morning Briefing</h1>
+    <p class="date">Friday, December 5, 2026 · covering the last 24–48 hours</p>
+    <p class="intro">Each item carries a confidence tag —
+      <strong style="color:var(--ok)">Verified</strong> (2+ independent sources),
+      <strong style="color:var(--partial)">Partial</strong> (one strong source or some detail unconfirmed), or
+      <strong style="color:var(--unver)">Unverified</strong> (single source). Summaries are paraphrased. ·
+      <a href="arhiva/">Archive</a>
+    </p>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#dental"><span class="n">1</span><span>Dental</span></a></li>
+      <li><a href="#ai"><span class="n">2</span><span>AI</span></a></li>
+      <li><a href="#tech"><span class="n">3</span><span>Technology</span></a></li>
+      <li><a href="#psych"><span class="n">4</span><span>Psychology</span></a></li>
+      <li><a href="#education"><span class="n">5</span><span>Education</span></a></li>
+      <li><a href="#medicine"><span class="n">6</span><span>Medicine</span></a></li>
+      <li><a href="#economy"><span class="n">7</span><span>Economy</span></a></li>
+      <li><a href="#politics"><span class="n">8</span><span>Politics</span></a></li>
+    </ol>
+  </nav>
+
+  <p class="note">Verification note: several primary-source domains (FDA, EUR-Lex, SEC EDGAR, Federal Register, Monitorul Oficial, company press wires) were not reachable from this session's network. Where a primary document could not be opened directly, items were confirmed by cross-checking two or more independent secondary outlets; single-source items are tagged Unverified.</p>
+
+  <!-- 1. DENTAL -->
+  <section class="cat" id="dental">
+    <div class="cat-head"><span class="num">1</span><h2>Dental</h2></div>
+
+    <div class="sub">Medical discoveries</div>
+    <div class="empty">Nothing relevant in the last 24h. (Recent-but-older items — implant-surface infection risk, plaque signalling, oral nanomedicine — are all more than a week old and excluded. The "enamel-regrowth gel" circulating on some 2026-dated pages is a November 2025 story.)</div>
+
+    <div class="sub">New technologies (implants, scanners, software)</div>
+    <div class="item">
+      <h3>Pac-Dent absorbs DeltaMed's 3D-printing resin technology</h3>
+      <p>Pac-Dent, maker of the Rodin 3D-printing resins, folded German materials maker DeltaMed into its Rodin line and RodinWorks platform, emphasising AI-assisted design, workflow automation and an "open-system" approach of validated material/equipment pairings. It is the one genuinely fresh dental-technology item in the window; other scanner/implant launches circulating this week (DEXIS Imprevo, Neoss NeoScan 2000, Pearl Second Opinion 3D) predate it.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://3druck.com/en/industry-2/dental-3d-printing-pac-dent-acquires-german-materials-manufacturer-deltamed-40166675/">3Druck</a>
+        <a href="https://live.euronext.com/en/products/equities/company-news/2026-12-03-prodways-group-completes-sale-its-materials-business-pac">Euronext / Prodways</a>
+      </div>
+    </div>
+
+    <div class="sub">New clinic processes (call center, patient care, SOP)</div>
+    <div class="empty">Nothing relevant in the last 24h. Only undated vendor marketing (AI receptionists / after-hours call capture) was found; no dated news item or verifiable figures.</div>
+
+    <div class="sub">Clinic sales &amp; acquisitions (Romania + global)</div>
+    <div class="item">
+      <h3>Pac-Dent buys DeltaMed GmbH from Prodways Group — €10.25M</h3>
+      <p>US firm Pac-Dent acquired 100% of German dental-materials manufacturer DeltaMed (Friedberg) from France's Prodways Group for €10.25 million. DeltaMed becomes Pac-Dent's European development and manufacturing centre, retaining its brands, its ISO 13485 / EU MDR certifications and its Friedberg operations. Signed Oct 28; approved by Prodways shareholders Dec 2; closed Dec 3.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Closed Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://live.euronext.com/en/products/equities/company-news/2026-12-03-prodways-group-completes-sale-its-materials-business-pac">Euronext / Prodways</a>
+        <a href="https://dealroom.co/news/178903-pac-dent-buys-germany-s-deltamed-from-prodways-for-10-25m/">Dealroom</a>
+        <a href="https://3druck.com/en/industry-2/dental-3d-printing-pac-dent-acquires-german-materials-manufacturer-deltamed-40166675/">3Druck</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Synergy Dental Partners acquires Unified Smiles (GPO consolidation)</h3>
+      <p>Two US dental group-purchasing organisations are reported to be combining under one umbrella while keeping separate brands and teams, forming a network of 6,500+ independent practices (Synergy ~5,500, Unified Smiles ~1,500). No deal value was disclosed, and only one outlet carried it.</p>
+      <div class="meta"><span class="badge b-unver">Unverified</span><span class="when">~Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://www.dentistrytoday.com/synergy-dental-partners-acquires-unified-smiles/">Dentistry Today</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Peak Dental Services names first Chief Medical Officer</h3>
+      <p>Peak Dental Services reportedly appointed oral-and-maxillofacial surgeon Michael Woodbeck, DMD/MD, as its first Chief Medical Officer (effective October). A key-person move rather than a transaction; carried by a single outlet and not independently confirmed.</p>
+      <div class="meta"><span class="badge b-unver">Unverified</span><span class="when">~Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://www.dentistrytoday.com/peak-dental-services-names-first-chief-medical-officer/">Dentistry Today</a>
+      </div>
+    </div>
+    <div class="empty"><strong>Romania:</strong> Nothing relevant in the last 24h. No Romanian clinic transaction was dated to the window (recent-but-older context: Dental Holding–Memodent, Regina Maria–Dr. Leahu, Dr. Leahu–Corident Pro).</div>
+
+    <div class="sub">New lab processes &amp; technologies</div>
+    <div class="item">
+      <h3>DeltaMed's Friedberg site becomes Pac-Dent's European materials hub</h3>
+      <p>The same Dec 3 deal is the one fresh lab-side development: DeltaMed's photopolymer/resin formulation and manufacturing become Pac-Dent's European R&amp;D and production centre, integrated with the Rodin resin line and the RodinWorks digital/AI workflow for labs and chairside. No other dated lab-process or CAD/CAM news surfaced in the window.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://dealroom.co/news/178903-pac-dent-buys-germany-s-deltamed-from-prodways-for-10-25m/">Dealroom</a>
+        <a href="https://3druck.com/en/industry-2/dental-3d-printing-pac-dent-acquires-german-materials-manufacturer-deltamed-40166675/">3Druck</a>
+      </div>
+    </div>
+
+    <div class="sub">Courses &amp; the online English-language CE market</div>
+    <div class="item">
+      <h3>Market read: where English-language online dental CE actually sells</h3>
+      <p>No single new course launched in the window; this is a market assessment. Across providers, the best-monetising topics are procedure-driven, high-ROI clinical skills — implantology, clear aligners/ortho, CBCT/imaging certification — plus compliance-mandated subjects (opioids, infection control) that dentists must buy for licensure. The dominant commercial model is subscription/all-access membership with ADA CERP accreditation as the trust signal and a common no-refund norm. 2026 moves include Spear Education's new "All-Access" tier and Keystone Dental's implant-focused "Keystone Dental Campus." One vendor estimate sizes the dental-education market at ~$2.95B (2025), ~7% CAGR to ~$5.4B by 2034, with CE the fastest-growing segment.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Evergreen / 2026 market data</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.dentaltown.com/blog/post/25592/the-ce-topics-dentists-are-quietly-asking-for-but-providers-arent-making">Dentaltown (opinion)</a>
+        <a href="https://www.ada.org/en/education/continuing-education">ADA CE</a>
+        <a href="https://www.htfmarketintelligence.com/report/global-dental-education-market">HTF Market Intelligence</a>
+      </div>
+    </div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <!-- 2. AI -->
+  <section class="cat" id="ai">
+    <div class="cat-head"><span class="num">2</span><h2>Artificial Intelligence</h2></div>
+
+    <div class="sub">General news</div>
+    <div class="item">
+      <h3>Bill Gates renews push for mandatory US AI safeguards</h3>
+      <p>Coverage on Dec 4 reported a renewed Gates agenda urging federal AI legislation — pre-release safety assessments for frontier models, a cross-agency coordination body, and baseline rules for AI "companion" chatbots used by minors. It extends his September call and arrives amid a broader Democratic regulatory push.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.dailyherald.com/2026/12/04/democrats-artificial-intelligence-safety/">Daily Herald</a>
+        <a href="https://www.tokenpost.com/news/regulation/68393">TokenPost</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Congressional Democrats signal a 2027 AI-regulation drive</h3>
+      <p>After recent congressional questioning of Nvidia CEO Jensen Huang, Democrats (including Sen. Warren) publicly pressed for federal rules targeting AI's "worst harms." A key open question is whether federal rules would preempt state AI laws.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.dailyherald.com/2026/12/04/democrats-artificial-intelligence-safety/">Daily Herald</a>
+        <a href="https://www.news4jax.com/business/2026/12/04/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/">News4Jax</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Cognition (maker of Devin) reportedly raises ~$3B at ~$78B valuation</h3>
+      <p>Several outlets reported the AI-coding-agent company raised more than $3 billion, led by Founders Fund with General Catalyst, Lightspeed, Khosla and Avenir — continuing a steep 2026 climb ($26B in May, $48B in September). Sources disagree on pre- vs. post-money and the primary release could not be opened.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Dec 3–4, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round">The Star</a>
+        <a href="https://www.cxodigitalpulse.com/cognition-raises-more-than-3-billion-at-78-billion-valuation/">CXO Digital Pulse</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>F5 reported to acquire AI-agent-security startup Zenity</h3>
+      <p>Reported as an agreed deal (~$700M, possibly higher with retention equity), though late-November reporting framed it as ~$1B "talks." No official F5/Zenity confirmation was located and figures/status conflict across sources.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Nov 30 – Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal">SecurityWeek</a>
+        <a href="https://calcalistech.com/ctechnews/article/p8fg4zedh">Calcalist</a>
+      </div>
+    </div>
+    <div class="note">Caution: a wave of "new model" headlines this cycle (Qwen4, MedGemma 2, GPT-6.2 Astra, Gemini 4 Live, DeepSeek V4.1) appears only on AI-news aggregators, conflicts with the real product lineup, and could not be confirmed against any primary source — excluded as fact.</div>
+
+    <div class="sub">What could help a large dental clinic</div>
+    <div class="item">
+      <h3>Pearl launches "Clean Claims" to cut dental insurance denials</h3>
+      <p>Dental-AI firm Pearl announced Clean Claims, an addition to its Pearl RCM suite that helps billing teams assemble stronger insurance claims — including auto-selecting and attaching the most clinically relevant AI-annotated images — to reduce denials and downcoding. Directly relevant to revenue-cycle operations in a multi-location clinic.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://globenewswire.com/news-release/2026/12/03/3414942/0/en/pearl-s-new-clean-claims-uses-ai-to-help-dental-practices-reduce-insurance-denials.html">GlobeNewswire</a>
+        <a href="https://www.beckersdental.com/ai-teledentistry/pearl-launches-ai-program-to-automate-dental-insurance-claims">Becker's Dental</a>
+      </div>
+    </div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <!-- 3. TECH -->
+  <section class="cat" id="tech">
+    <div class="cat-head"><span class="num">3</span><h2>Technology</h2></div>
+
+    <div class="sub">Patents &amp; launches (global)</div>
+    <div class="item">
+      <h3>Jumptuit says USPTO granted it a "non-synthetic data generation" patent</h3>
+      <p>A company press release says the USPTO issued U.S. Patent No. 12,817,922 ("System and Method of Correlating Multiple Data Points to Create a New Single Data Point") on Dec 1, pitched as a way to address AI training-data scarcity. Only the company's own announcement was found — no independent confirmation.</p>
+      <div class="meta"><span class="badge b-unver">Unverified</span><span class="when">Grant Dec 1 / PR Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://www.prnewswire.com/news-releases/as-ai-runs-short-of-data-jumptuit-granted-patent-for-non-synthetic-new-data-generation-engine-by-the-us-patent-and-trademark-office-uspto-302957952.html">PR Newswire</a>
+      </div>
+    </div>
+    <div class="empty">No major global consumer-hardware launch could be verified specifically in the Dec 3–5 window (Apple's annual (RED) collection tracks World AIDS Day, ~Dec 1).</div>
+
+    <div class="sub">Patents &amp; launches (Romania)</div>
+    <div class="empty">Nothing relevant in the last 24h. OSIM shows no new patent grant or product launch in the window; its new online patent-filing system is still in development. (A Dec 2–4 OSIM/AGEPI trademark-expertise mission in Moldova is administrative cooperation, not a patent or launch.)</div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <!-- 4. PSYCHOLOGY -->
+  <section class="cat" id="psych">
+    <div class="cat-head"><span class="num">4</span><h2>Psychology</h2></div>
+
+    <div class="sub">Adults — recent findings (DSM-5-relevant)</div>
+    <div class="note">Honest framing: no blockbuster, peer-reviewed, DSM-5-anchored finding was <em>newly published</em> strictly within 24–48h. The items below are the strongest recent candidates, dated accurately; the most DSM-5-relevant is #1.</div>
+    <div class="item">
+      <h3>PTSD and major depression leave distinct molecular marks in the brain</h3>
+      <p>A study of 302 postmortem brains (101 PTSD, 101 MDD, 100 controls — both DSM-5 disorders) found different DNA-methylation patterns in the prefrontal cortex for PTSD vs. depression, pointing to partly distinct biology rather than one shared stress signature. Being postmortem, it cannot establish cause versus consequence. The underlying paper (Cell Reports) is ~2 weeks old; Dec 2–3 is news coverage.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Coverage Dec 2–3, 2026 (paper ~Nov 20)</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.psypost.org/scientists-examined-302-human-brains-to-answer-a-basic-question-about-ptsd-and-depression/">PsyPost</a>
+        <a href="https://home.mcleanhospital.org/news/researchers-unveil-shared-and-unique-brain-molecular-dysregulations-ptsd-and-depression">McLean Hospital (prior work)</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>A two-week break from AI chatbots modestly reduces loneliness</h3>
+      <p>A Stanford/Oxford/Carnegie Mellon experiment randomised 625 US ChatGPT users to a 14-day vs. 1-day break; the longer break produced a small drop in loneliness (~0.1 SD) and more in-person contact, persisting two weeks later. The source is a non-peer-reviewed preprint and OpenAI part-funded participant compensation — not "proven."</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Coverage Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/">PsyPost</a>
+        <a href="https://arxiv.org/abs/2503.17473">arXiv preprint</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>US midlife adults lagging peers abroad on memory, loneliness, mood</h3>
+      <p>A 2026 synthesis (Current Directions in Psychological Science, ASU) reports Americans born in the 1960s–early 1970s show poorer episodic memory, higher loneliness and more depressive symptoms than earlier cohorts and than peers in other high-income countries, despite rising education. Causal claims (inequality, family policy) are the authors' interpretation.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Coverage Dec 2–3, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/">PsyPost</a>
+      </div>
+    </div>
+
+    <div class="sub">Children — the brain of a ~6-year-old (Andrei, b. 2020)</div>
+    <div class="item">
+      <h3>Near-adult size, but the "control centre" is still a work in progress</h3>
+      <p>By age 6 the brain reaches ~90–95% of adult volume, yet the prefrontal cortex — impulse control, planning, emotional regulation — remains immature and keeps developing into early adulthood. Expect improving but still-inconsistent self-regulation this year. In parallel, intensified synaptic pruning and myelination sharpen processing speed and coordination — the neural basis for first-grade learning gains.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Developmental-science reference</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=755">Baylor Lifespan Development</a>
+        <a href="https://www.jneurosci.org/content/44/26/e0373242024.abstract">J Neurosci (2024)</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>What to watch over the coming year</h3>
+      <p>A typical 6-year-old speaks in 5–7-word sentences, begins sounding out unfamiliar words, and can focus on a school task for roughly 15 minutes — so watch for emerging reading readiness and growing but still-limited sustained attention. Peer friendships and cooperative play strengthen, while some preschool-era fears (the dark, monsters, large animals) can linger. Milestones arrive at different rates; persistent concerns warrant early pediatric screening.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Developmental-science reference</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.healthlinkbc.ca/healthwise/milestones-6-year-olds">HealthLink BC</a>
+        <a href="https://www.aap.org/en/patient-care/developmental-surveillance-and-screening-patient-care/developmental-milestones/">AAP</a>
+      </div>
+    </div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <!-- 5. EDUCATION -->
+  <section class="cat" id="education">
+    <div class="cat-head"><span class="num">5</span><h2>Education</h2></div>
+
+    <div class="sub">Education over the next ~20 years vs. classical schooling</div>
+    <div class="item">
+      <h3>OECD: plural futures, not one trajectory</h3>
+      <p>The OECD's "Back to the Future(s) of Education" lays out four 20-year scenarios — from "schooling extended" (schools persist, modernised by tech but still standardised) to schools being replaced by learning networks/AI. Its 2025 "Trends Shaping Education" tracks AI, climate, geopolitics and shifting labour markets as the structural pressures, ending each chapter with alternative scenarios rather than a single forecast.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">OECD reports</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.oecd.org/education/back-to-the-future-s-of-education_178ef527-en">OECD — Back to the Future(s)</a>
+        <a href="https://www.oecd.org/en/publications/trends-shaping-education-2025_ee6587fd-en/full-report">OECD — Trends 2025</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>AI gains can be fragile; teachers aren't being replaced</h3>
+      <p>The OECD Digital Education Outlook 2026 notes real AI uptake (37% of lower-secondary teachers using AI by 2024) but warns that student-quality gains from general-purpose generative AI often fade or reverse once the tool is removed — a caution against assuming AI replaces classical instruction. UNESCO argues schools should be "safeguarded," and the WEF frames AI as a complement to teachers (personalised tutoring, admin automation), stating technology "will never replace human teachers."</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">OECD / UNESCO / WEF</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://digital-skills-jobs.europa.eu/en/latest/news/oecd-digital-education-outlook-2026-how-generative-ai-can-support-learning-when-used">OECD DEO 2026</a>
+        <a href="https://news.un.org/en/node/1105492">UNESCO</a>
+        <a href="https://www.weforum.org/stories/education-and-skills/ways-ai-can-benefit-education/">WEF</a>
+      </div>
+    </div>
+
+    <div class="sub">Educating a ~6-year-old (Andrei, b. 2020)</div>
+    <div class="item">
+      <h3>Evidence-based essentials for the first-grade year</h3>
+      <p>The strongest-evidence guidance converges on a few habits: positive communication with consistent structure and clear, calm, consistent consequences (CDC); praising good behaviour — especially during shared reading and play — and treating long talks as a reward, not a punishment (AAFP); and, where more support is needed, structured skills-coaching programmes such as Triple P or The Incredible Years (Canadian Paediatric Society). Match expectations to the still-maturing prefrontal cortex: scaffold emotional regulation, keep tasks to ~15 minutes, keep routines predictable, and read aloud daily.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">CDC / AAFP / CPS reference</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.cdc.gov/parenting-toddlers">CDC Essentials for Parenting</a>
+        <a href="https://www.aafp.org/pubs/afp/issues/2018/0515/p642.html">AAFP</a>
+        <a href="https://cps.ca/documents/position/positive-parenting">Canadian Paediatric Society</a>
+      </div>
+    </div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <!-- 6. MEDICINE -->
+  <section class="cat" id="medicine">
+    <div class="cat-head"><span class="num">6</span><h2>Medicine</h2></div>
+
+    <div class="sub">Discoveries &amp; firsts (scientifically proven)</div>
+    <div class="item">
+      <h3>FDA approves tirabrutinib (Velexbru) — a first for primary CNS lymphoma</h3>
+      <p>The FDA granted accelerated approval to tirabrutinib, an oral BTK inhibitor, for adults with relapsed/refractory primary CNS lymphoma after at least one prior line — the first FDA-approved drug specific to this rare brain cancer. Approval rests on the PROSPECT study (47 patients, 68% response rate, 9.3-month median duration), with a confirmatory trial required. Sponsor: Deciphera (Ono group); the decision came ~2 weeks ahead of the Dec 18 PDUFA date.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.cancernetwork.com/view/fda-grants-accelerated-approval-to-tirabrutinib-for-primary-cns-lymphoma">CancerNetwork</a>
+        <a href="https://www.mskcc.org/news/fda-approves-tirabrutinib-for-primary-central-nervous-system-lymphoma">MSK</a>
+        <a href="https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/">Endpoints</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Biogen's litifilimab: Phase 3 win in cutaneous lupus, miss in systemic lupus</h3>
+      <p>Biogen reported mixed topline results. The AMETHYST trial in cutaneous lupus (CLE) met its primary endpoint (CLASI-70 at week 24) and all key secondaries — described as the first positive registrational Phase 3 in cutaneous lupus, with regulatory discussions planned. The TOPAZ-1 and TOPAZ-2 trials in systemic lupus (SLE) missed the SRI-4 primary at week 52, partly attributed to a high placebo response. No new safety signals.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.biopharminternational.com/view/biogen-s-litifilimab-hits-phase-3-goal-in-cutaneous-lupus-misses-in-systemic-lupus">BioPharm Int'l</a>
+        <a href="https://www.lupusresearch.org/lupus-research-alliance-statement-on-biogens-phase-3-topline-results-for-litifilimab-in-cutaneous-and-systemic-lupus/">Lupus Research Alliance</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Bexicaserin (Lundbeck) hits Phase 3 goal across developmental epilepsies</h3>
+      <p>Lundbeck reported positive topline results from the Phase 3 DEEp OCEAN trial: a significantly greater reduction in monthly motor seizures versus placebo across a broad developmental and epileptic encephalopathy (DEE) population. With 367 patients and 80+ genetic DEEs, it is the largest dataset studied in this population; the drug holds Breakthrough Therapy designation (FDA and China), with a US filing expected around mid-2027. Exact reduction figures vary between outlets.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">~Dec 1, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.neurologylive.com/view/bexicaserin-cuts-motor-seizures-across-numerous-developmental-encephalopathies-phase-3-trial">NeurologyLive</a>
+        <a href="https://pharmatimes.com/news/bexicaserin-succeeds-in-broad-dee-trial/">PharmaTimes</a>
+      </div>
+    </div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <!-- 7. ECONOMY -->
+  <section class="cat" id="economy">
+    <div class="cat-head"><span class="num">7</span><h2>Economy</h2></div>
+
+    <div class="sub">Acquisitions &amp; sales (EU &gt;€100M · US/China &gt;$100M · RO &gt;€1M)</div>
+    <div class="item">
+      <h3>Core &amp; Main to acquire Harrington Process Solutions — $2.05B</h3>
+      <p>US water/wastewater distributor Core &amp; Main signed a definitive agreement to buy specialty flow-control distributor Harrington Process Solutions from Bain Capital for $2.05 billion in cash. Harrington runs ~90 locations and ~1,100 staff; financing combines a $1.25B incremental term loan and a $750M convertible preferred from CD&amp;R. The deal needs HSR antitrust clearance.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.inddist.com/mergers-acquisitions/news/22872390/harrington-process-solutions-acquired-by-bain-capital">Industrial Distribution</a>
+        <a href="https://www.mdm.com/news/mergers-acquisitions/harrington-process-solutions-acquired-by-bain-capital/">MDM</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Shionogi to acquire F2G — up to $1.55B</h3>
+      <p>Japan's Shionogi agreed to buy UK antifungal developer F2G for ~$800M upfront plus up to ~$750M in milestones, converting an existing partnership into full ownership of the oral antifungal olorofim. Announced Dec 1, so just outside the strict 48h window but well-sourced and significant.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 1, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate">Fierce Biotech</a>
+        <a href="https://pharmaphorum.com/news/uks-f2g-be-bought-shionogi-155bn">Pharmaphorum</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Authentic Brands in exclusive talks for True Religion — under $1B</h3>
+      <p>A Dec 4 deals roundup reports Authentic Brands Group is in exclusive talks to acquire denim brand True Religion for under $1 billion. These are talks, not a signed agreement, and the item appears in a single aggregated source.</p>
+      <div class="meta"><span class="badge b-unver">Unverified</span><span class="when">~Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://www.contractpharma.com/video/the-friday-brief-for-december-4-2026-december-deals/">Contract Pharma</a>
+      </div>
+    </div>
+    <div class="empty"><strong>Romania:</strong> No Romanian M&amp;A deal above €1M with a Dec 3–5 announcement date was confirmed. (A reported Norway sovereign-fund purchase of UK shopping centres for ~£0.9B could not be corroborated and is excluded.)</div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <!-- 8. POLITICS -->
+  <section class="cat" id="politics">
+    <div class="cat-head"><span class="num">8</span><h2>Politics</h2></div>
+
+    <div class="sub">New leadership appointments (EU · Romania · USA)</div>
+    <div class="item">
+      <h3>Romania: new head of the national anti-drug agency</h3>
+      <p>Government Decision 511/2026 (published Dec 2) appointed Thomas-Răzvan Moldovan, with secretary-of-state rank, as president of the National Agency for Drug Policy and Coordination (ANPCDDA), replacing Alina Mirela Bocai.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 2, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://juridice.ro/873853/noul-presedinte-al-anpcdda.html">Juridice.ro</a>
+        <a href="https://www.cotidianul.ro/cine-este-noul-sef-al-agentiei-antidrog-traseul-unui-fost-luptator-in-fortele-speciale-sustinut-de-psd/">Cotidianul</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Romania: batch of PM appointment decisions (Monitorul Oficial nr. 1000)</h3>
+      <p>Appointments dated Dec 4 include Radu-Mihai Popa as secretary of state at the Energy Ministry, Elena Tudor as president of the child-rights and adoption authority (ANPDCA), and Dorin-Valeriu Bădulescu as president of the National Citizenship Authority; Decision 525 relieved Raluca Rogoz as head of the public-procurement agency (ANAP). Drawn from a single Monitorul-Oficial-derived summary.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://juridice.ro/873853/noul-presedinte-al-anpcdda.html">Juridice.ro</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>USA: Senate confirms 300th Trump-nominated judge</h3>
+      <p>The Senate confirmed the 300th federal judge nominated by Trump across his two terms (including Peter Mansfield to the Eastern District of Louisiana), as Republicans move to fill lifetime posts before a Senate majority change in January.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 2, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://www.washingtontimes.com/news/2026/dec/2/senate-confirms-300th-trump-nominated-judge-gop-races-fill-lifetime/">Washington Times</a>
+        <a href="https://www.law360.com/pulse/courts/articles/2561941">Law360</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>EU: Gerassimos Thomas reportedly to head new DG MENA</h3>
+      <p>The European Commission reportedly announced that Gerassimos Thomas (currently DG TAXUD chief) will lead its new Middle East/North Africa/Gulf directorate. Only one source was found and the Commission's own pages could not be reached to confirm.</p>
+      <div class="meta"><span class="badge b-unver">Unverified</span><span class="when">~Dec 2, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://wisevoter.com/world/2026/12/03/eu-appoints-gerassimos-thomas-middle-east-directorate">Wisevoter</a>
+      </div>
+    </div>
+
+    <div class="sub">New laws adopted / entering into application</div>
+    <div class="item">
+      <h3>EU: Pharmaceutical Package published in the Official Journal</h3>
+      <p>The EU's largest pharma-law reform in two decades — Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 — was reportedly published in the Official Journal on Dec 3, entering into force ~20 days later (around Dec 23), with general application phased toward ~2028. Final adoption completed at Parliament's second reading on Nov 25; the exact OJ date could not be locked by opening EUR-Lex directly.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Published ~Dec 3, 2026</span></div>
+      <div class="src"><span class="lbl">Sources:</span>
+        <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202602648">EUR-Lex</a>
+        <a href="https://www.gmp-compliance.org/gmp-news/eu-pharma-package-final-texts-officially-published">GMP Compliance</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>USA: Federal Register rules effective Dec 4</h3>
+      <p>At least two federal rules took effect Dec 4: an NCUA "Statutory Lien" final rule (12 CFR part 701) and a Department of the Interior "Priorities and Allocation System" interim final rule (43 CFR parts 52/53). Sourced via Federal Register aggregators; the primary government text could not be opened.</p>
+      <div class="meta"><span class="badge b-partial">Partial</span><span class="when">Effective Dec 4, 2026</span></div>
+      <div class="src"><span class="lbl">Source:</span>
+        <a href="https://www.govinfo.gov/bulkdata/FR/2026/12/FR-2026-12-03.xml">GovInfo (Federal Register)</a>
+      </div>
+    </div>
+    <div class="empty"><strong>Romania:</strong> Monitorul Oficial of Dec 1–4 contained no new law, ordinance or emergency ordinance. The notable normative act flagged was HG 1.003/2026, a ~€60M support scheme offsetting farmers' fertilizer costs (not independently confirmed).</div>
+    <a class="toplink" href="#top">↑ Back to contents</a>
+  </section>
+
+  <footer>
+    <div class="disc">
+      <strong>Editorial standards.</strong> Items are grouped into the eight requested categories and tagged by confidence. Summaries are paraphrased, not copied. Where a subtopic had no qualifying news in the window, that is stated plainly rather than filled with older material. Figures and attributions should be re-checked against the linked primary documents before acting on them.
+    </div>
+    <p>Daily Briefing · December 5, 2026 · <a href="arhiva/">Archive</a> · <a href="#top">Top</a></p>
+  </footer>
+</div>
+</body>
+</html>
