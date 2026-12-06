@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Daily curated, source-verified news briefing — December 6, 2026.">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — December 6, 2026</title>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel-2:#1d212b; --line:#2a2f3a;
+    --text:#e8eaed; --muted:#9aa3b2; --accent:#5aa9ff; --accent-2:#7bd389;
+    --ok:#2f8f4e; --ok-bg:#17351f; --partial:#8a6d1a; --partial-bg:#332a10;
+    --unver:#8a3b3b; --unver-bg:#331616;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; font-size:17px; padding:0 16px; padding-bottom:64px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px; margin:0 auto}
+  header{padding:28px 0 14px; border-bottom:1px solid var(--line); margin-bottom:8px}
+  h1{font-size:1.55rem; line-height:1.2; margin:0 0 6px}
+  .sub{color:var(--muted); font-size:.95rem; margin:0}
+  .legend{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 4px; font-size:.78rem}
+  .legend span{display:inline-flex; align-items:center; gap:6px; color:var(--muted)}
+  .dot{width:10px; height:10px; border-radius:50%; display:inline-block}
+  .dot.ok{background:var(--ok)} .dot.partial{background:var(--partial)} .dot.unver{background:var(--unver)}
+  .note{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:16px 0; font-size:.9rem; color:var(--muted)}
+  nav.toc{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin:18px 0 26px}
+  nav.toc h2{font-size:.82rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:0 0 10px}
+  nav.toc ol{margin:0; padding-left:20px}
+  nav.toc li{margin:5px 0}
+  nav.toc a{color:var(--accent); text-decoration:none}
+  nav.toc a:active{opacity:.7}
+  section{margin:34px 0; scroll-margin-top:12px}
+  .cat-h{display:flex; align-items:baseline; gap:10px; border-bottom:2px solid var(--accent); padding-bottom:8px; margin-bottom:8px}
+  .cat-num{color:var(--accent); font-weight:700; font-size:1.05rem}
+  .cat-h h2{font-size:1.25rem; margin:0}
+  h3.sub-h{font-size:1rem; color:var(--accent-2); margin:22px 0 6px; font-weight:600}
+  .item{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 15px; margin:12px 0}
+  .item h4{margin:0 0 7px; font-size:1.02rem; line-height:1.3}
+  .item p{margin:0 0 9px; font-size:.95rem}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:.78rem}
+  .badge{border-radius:999px; padding:2px 9px; font-weight:600; white-space:nowrap}
+  .b-ok{background:var(--ok-bg); color:#8be0a1; border:1px solid #2f8f4e55}
+  .b-partial{background:var(--partial-bg); color:#e7c868; border:1px solid #8a6d1a55}
+  .b-unver{background:var(--unver-bg); color:#f0a0a0; border:1px solid #8a3b3b55}
+  .date{color:var(--muted)}
+  .src{display:flex; flex-wrap:wrap; gap:6px 12px; margin-top:4px; font-size:.78rem}
+  .src a{color:var(--accent); text-decoration:none; word-break:break-word}
+  .empty{color:var(--muted); font-style:italic; padding:10px 0; font-size:.92rem}
+  footer{border-top:1px solid var(--line); margin-top:40px; padding:18px 0 8px; color:var(--muted); font-size:.82rem}
+  footer a{color:var(--accent); text-decoration:none}
+  .backtop{display:inline-block; margin-top:10px; font-size:.8rem; color:var(--muted); text-decoration:none}
+  @media (max-width:480px){ body{font-size:16px} h1{font-size:1.35rem} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Daily Briefing</h1>
+  <p class="sub">Saturday, December 6, 2026 · Source-verified morning digest · Research window: last 24–48h (Dec 4–6), with the freshest significant items from Dec 1–3 clearly dated where the strict window was thin.</p>
+  <div class="legend">
+    <span><i class="dot ok"></i>Verified — 2+ independent sources</span>
+    <span><i class="dot partial"></i>Partial — limited corroboration</span>
+    <span><i class="dot unver"></i>Unverified — single source</span>
+  </div>
+</header>
+
+<div class="note">
+  <strong>Editor's note.</strong> Every item is dated and rated. Summaries are written in-house (no source text copied). Where no credible item met the bar for a sub-topic, it reads "Nothing relevant in the last 24h." Several major stories this week landed on Dec 3; they are included as the freshest significant news with their real dates shown, not passed off as same-day.
+</div>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">Artificial Intelligence</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psych">Psychology</a></li>
+    <li><a href="#edu">Education</a></li>
+    <li><a href="#med">Medicine</a></li>
+    <li><a href="#econ">Economy</a></li>
+    <li><a href="#pol">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ============ 1 DENTAL ============ -->
+<section id="dental">
+  <div class="cat-h"><span class="cat-num">1</span><h2>Dental</h2></div>
+
+  <h3 class="sub-h">Medical & research discoveries</h3>
+  <div class="item">
+    <h4>Root resorption in baby teeth without a permanent successor</h4>
+    <p>A large retrospective study of roughly 18,500 pediatric patients in Japan examined how primary teeth resorb when the permanent tooth beneath them is congenitally missing. Pulp-treated teeth showed no clear age-related difference in resorption, offering guidance on how long such teeth may be retained.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date">2026-12-04</span></div>
+    <div class="src"><a href="https://www.nature.com/articles/s41598-026-68306-y">Scientific Reports</a></div>
+  </div>
+  <div class="item">
+    <h4>GLP-1 drugs and oral/craniofacial adverse-event signals</h4>
+    <p>An analysis of ~364,000 GLP-1 adverse-event reports found about 8.6% involved oral, craniofacial or dental manifestations. The authors stress these are pharmacovigilance <em>signals</em>, not proven causation or incidence — relevant background as more patients present on these drugs.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date">2026-12-01 · just outside 48h</span></div>
+    <div class="src"><a href="https://www.iadr.org/jdrctr">JDR Clinical &amp; Translational Research (via aggregation)</a></div>
+  </div>
+
+  <h3 class="sub-h">New technologies (implants, scanners, software, launches)</h3>
+  <p class="empty">Nothing relevant in the last 24h. The notable recent launches all predate the window (SprintRay ScanOS, Vatech EzScan Air, Pearl Practice Intelligence in Canada, 3DDX AI planning — all Oct–Nov 2026). A Dec 2 analyst report projecting the "AI dental workflow platforms" market at ~$600M by 2030 is industry PR, not a product launch.</p>
+
+  <h3 class="sub-h">Clinic processes (call center, patient care, SOP)</h3>
+  <div class="item">
+    <h4>Practices pushing back on payer back-office tactics</h4>
+    <p>A trade report describes dental practices resisting two payer practices that erode revenue: virtual-credit-card payouts that carry processing fees, and slow prior-authorizations. California has passed a law barring fee-bearing card payments as an insurer's default — a cue to audit your own remittance and pre-auth SOPs.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date">2026-12-04</span></div>
+    <div class="src"><a href="https://www.beckersdental.com/">Becker's Dental Review</a> <a href="https://tdmr.org/the-ongoing-administrative-battle-dentists-are-dealing-with-from-payers">TDMR (repost)</a></div>
+  </div>
+  <p class="empty">No new, dated call-center or patient-care SOP proposals appeared inside the window — vendor material found (Peerlogic, VoiceStack) was undated marketing.</p>
+
+  <h3 class="sub-h">Clinic sales &amp; acquisitions (Romania + global)</h3>
+  <div class="item">
+    <h4>Standard Dental Labs completes Sheen Dental acquisition (US)</h4>
+    <p>Standard Dental Labs (OTCQB: TUTH) closed its purchase of Sheen Dental Laboratories' assets (labs in Dunedin and St. Petersburg, Florida), a deal first struck effective Oct 2, 2026. Financial terms were not disclosed; the October framing put it at roughly $800K in added annualized revenue, nearly doubling the company's revenue base. Work Sheen had outsourced to China was moved into the firm's Sarasota facility.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03</span></div>
+    <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/03/3414888/0/en/standard-dental-labs-completes-sheen-dental-acquisition-launches-bridge-dental-network-application-and-appoints-dr-william-balanoff-to-board-of-advisors.html">GlobeNewswire</a> <a href="https://www.stocktitan.net/news/TUTH/">StockTitan</a> <a href="https://www.citybiz.co/article/941513/">citybiz</a></div>
+  </div>
+  <p class="empty">Romania: Nothing relevant in the last 24h. The Dental Elite chain (Bucharest/Brașov) continues an expansion push — 8 clinics, &gt;€2.6M invested, targeting 12 by early 2027 — but no transaction carries a specific Dec 4–6 date.</p>
+
+  <h3 class="sub-h">Key-people migrations (leadership / doctors)</h3>
+  <div class="item">
+    <h4>Dr. William L. Balanoff joins Standard Dental Labs' Board of Advisors</h4>
+    <p>Announced in the same Dec 3 release as the Sheen acquisition. No dated LinkedIn executive move within the strict window was confirmed; other recent DSO leadership changes (Parkview, Lightwave, Max Surgical) are all from Oct–Nov 2026.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03</span></div>
+    <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/03/3414888/0/en/standard-dental-labs-completes-sheen-dental-acquisition-launches-bridge-dental-network-application-and-appoints-dr-william-balanoff-to-board-of-advisors.html">GlobeNewswire</a></div>
+  </div>
+
+  <h3 class="sub-h">Lab processes &amp; technologies</h3>
+  <div class="item">
+    <h4>"Bridge DNA" network software + China-to-Florida reshoring</h4>
+    <p>Standard Dental Labs launched Bridge DNA (Bridge Dental Network Application), which monitors connected platforms for new cases and auto-imports case data into one production environment, offered free to its practice clients. Alongside it, the firm reshored lab work previously outsourced to China into its Florida facility — a concrete process change.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03</span></div>
+    <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/03/3414888/0/en/standard-dental-labs-completes-sheen-dental-acquisition-launches-bridge-dental-network-application-and-appoints-dr-william-balanoff-to-board-of-advisors.html">GlobeNewswire</a></div>
+  </div>
+
+  <h3 class="sub-h">Courses / CE (thought leaders, platforms, English-CE market abroad)</h3>
+  <p class="empty">Nothing relevant in the last 24h — no CE launch, platform announcement or market study carried a Dec 4–6 date. Background worth knowing: ADA's CERP accreditation standards tightened (ACCME-based independence rules, effective mid-2026), and online/hybrid now dominates CE catalogs — but <em>hard</em> market-size and country-by-country English-CE sales data are not publicly available, so treat any such figure as unverified. Evidence still favors hands-on/multi-method formats over passive video for actual skill change.</p>
+</section>
+
+<!-- ============ 2 AI ============ -->
+<section id="ai">
+  <div class="cat-h"><span class="cat-num">2</span><h2>Artificial Intelligence</h2></div>
+
+  <h3 class="sub-h">General news</h3>
+  <div class="item">
+    <h4>Anthropic and OpenAI jointly flag cryptography weaknesses</h4>
+    <p>The two labs said their internal, unreleased models independently surfaced weaknesses in cryptography underpinning internet security. Both stressed the flaws are not an immediate threat and said they are pulling forward their own post-quantum migration into H1 2027; a broad industry group separately backed a government push toward post-quantum standards.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-05</span></div>
+    <div class="src"><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch</a> <a href="https://www.rte.ie/news/2026/1206/1601844-ai-cryptography/">RTÉ</a> <a href="https://bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet">BleepingComputer</a></div>
+  </div>
+  <div class="item">
+    <h4>Context — the week's bigger launches (Dec 1–3, just outside window)</h4>
+    <p>Three stories that a reader will likely hear about: <strong>Amazon Ergo</strong>, an open-weight 1.1T-parameter MoE agentic coding model on Bedrock and Hugging Face (re:Invent, Dec 1); <strong>Google MedGemma 2</strong>, Google's most capable open healthcare model with native tool-calling and FHIR queries (GA Dec 3); and <strong>Cognition (Devin)</strong> raising $3B+ at a $78B valuation (Dec 3).</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-01 → 2026-12-03</span></div>
+    <div class="src"><a href="https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks">ITPro (Ergo)</a> <a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Google (MedGemma 2)</a> <a href="https://cognition.com/blog/cognition-at-78b">Cognition</a></div>
+  </div>
+
+  <h3 class="sub-h">What could help a large dental clinic (market view)</h3>
+  <p class="empty">Nothing dental-specific and verifiably dated inside the window. The closest adjacent signal is <strong>Google MedGemma 2</strong> (Dec 3): an open healthcare model that can call tools and query FHIR patient records — relevant to a large clinic's future record automation and clinical documentation, though it is a developer model, not a turnkey dental product. Dental-AI vendor news (Pearl Second Opinion 3D, Overjet, Videa at Aspen Dental) is all from Sep–Nov 2026, not this week.</p>
+</section>
+
+<!-- ============ 3 TECH ============ -->
+<section id="tech">
+  <div class="cat-h"><span class="cat-num">3</span><h2>Technology</h2></div>
+
+  <h3 class="sub-h">New patents (global + Romania)</h3>
+  <p class="empty">Global: Nothing relevant in the last 24h. US patents are granted on Tuesdays — the last batch was Dec 1 (outside the window), the next falls ~Dec 8. Dec 1 press-release grants (electroCore vagal-nerve stimulation; a Bank of America "decision intelligence" patent) sit just outside the window.<br><br>Romania (OSIM): Nothing relevant in the last 24h — no OSIM bulletin or Romanian patent announcement dated Dec 4–6 was found.</p>
+
+  <h3 class="sub-h">New product launches (global + Romania)</h3>
+  <div class="item">
+    <h4>Romania: RO-ALERT tested over EU Galileo satellites</h4>
+    <p>Emergency authority IGSU reportedly tested a satellite-based (Galileo) delivery path for Romania's RO-ALERT population-warning system, with the underlying validation done Nov 26–27 and reported Dec 5. A second independent confirmation of the Galileo/RO-ALERT link was not found.</p>
+    <div class="meta"><span class="badge b-unver">Unverified</span><span class="date">2026-12-05</span></div>
+    <div class="src"><a href="https://www.idevice.ro/2026/12/05/igsu-testeaza-ro-alert-satelitii-galileo-ue-673844/">iDevice.ro</a></div>
+  </div>
+  <p class="empty">Global: only weakly-sourced items in the window (a Dec 5 product digest listing MAI Transcribe 2.5 and similar dev tools, single-source). Treated as unverified and not elevated.</p>
+</section>
+
+<!-- ============ 4 PSYCHOLOGY ============ -->
+<section id="psych">
+  <div class="cat-h"><span class="cat-num">4</span><h2>Psychology</h2></div>
+
+  <h3 class="sub-h">Adults (DSM-5–related)</h3>
+  <div class="item">
+    <h4>~1 in 5 parents of autistic children screen positive for PTSD</h4>
+    <p>A new systematic review and meta-analysis (7 studies, ~3,600 participants) estimates a pooled ~20% prevalence of probable PTSD among parents of autistic children. Framed in explicit DSM-5 terms, it argues chronic caregiving stress warrants routine screening of these parents.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">published 2026 · media pickup 2026-12-06</span></div>
+    <div class="src"><a href="https://link.springer.com/article/10.1007/s10826-026-03366-2">J. Child &amp; Family Studies</a> <a href="https://scienmag.com/meta-analysis-estimates-20-probable-ptsd-among-parents-of-autistic-children/">Scienmag</a></div>
+  </div>
+  <div class="item">
+    <h4>AbbVie advances bretisilocin to Phase 3 for major depression</h4>
+    <p>After mixed Phase 2 data, AbbVie said it will start a Phase 3 program for bretisilocin — a serotonergic/psychedelic agent — in acute major depressive disorder by year-end, measuring antidepressant effect 24h after a single dose. The rapid effect replicated across both monotherapy cohorts, but the high- vs low-dose comparison missed significance and there was no placebo arm. DSM-5-relevant (MDD); holds FDA Breakthrough Therapy status.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-01 · just outside window</span></div>
+    <div class="src"><a href="https://news.abbvie.com/2026-12-01-AbbVie-Plans-to-Advance-Bretisilocin-to-Phase-3-Development-in-Major-Depressive-Disorder-Following-Results-from-Phase-2-Study">AbbVie</a> <a href="https://www.hcplive.com/view/bretisilocin-major-depressive-disorder">HCPLive</a></div>
+  </div>
+
+  <h3 class="sub-h">Children — the brain of a ~6-year-old (Andrei, b. 2020)</h3>
+  <div class="item">
+    <h4>What develops around age 6</h4>
+    <p>Cognitively, cause-and-effect reasoning emerges while preschool "magical thinking" fades; an early grasp of time appears, along with beginning reading and simple arithmetic, and attention span lengthens. Socially-emotionally, friendships become more selective and rule-based, the wish to be seen as capable grows, and moral rules start to be internalized. Timing varies widely — several months either way can be perfectly normal.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">established developmental science</span></div>
+    <div class="src"><a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.milestones-for-6-year-olds.ue5723">Kaiser Permanente</a> <a href="https://publications.aap.org/DocumentLibrary/Solutions/Toolkits/BFTK-IR/Bright%20Futures%20Milestones%20and%20Anticipatory%20Guidance.pdf">AAP Bright Futures</a></div>
+  </div>
+  <div class="item">
+    <h4>What to watch for in the coming year (6 → 7)</h4>
+    <p>Reasons to raise a concern with the pediatrician: losing previously-mastered skills (regression is the clearest reason to call promptly), trouble following simple instructions or speaking clearly, persistent difficulty making friends, no emerging reading/number skills, or ongoing balance / fine-motor trouble (writing, scissors). One flag alone is not a diagnosis, and early intervention can be requested on a developmental concern alone. Note: AAP's age-6 guidance is a discussion tool with the pediatrician, not a validated screening test.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date">established science · consensus guidance</span></div>
+    <div class="src"><a href="https://www.cdc.gov/ncbddd/actearly/index.html">CDC "Act Early"</a> <a href="https://www.healthychildren.org/">AAP HealthyChildren</a></div>
+  </div>
+</section>
+
+<!-- ============ 5 EDUCATION ============ -->
+<section id="edu">
+  <div class="cat-h"><span class="cat-num">5</span><h2>Education</h2></div>
+
+  <h3 class="sub-h">Forecasts: the next ~20 years vs. classical schooling</h3>
+  <div class="item">
+    <h4>OECD's four scenarios for schooling around 2040</h4>
+    <p>The OECD framework sketches four futures: <em>Schooling Extended</em> (today's structures persist, digitally updated); <em>Education Outsourced</em> (schooling becomes one player in a wider market); <em>Schools as Learning Hubs</em> (flexible, learn anywhere/anytime); and <em>Learn-as-you-go</em> (school as a distinct institution dissolves into informal/community learning). These are strategic thinking tools, not predictions.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">OECD report · 2040 horizon</span></div>
+    <div class="src"><a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/09/back-to-the-future-of-education_4fa8c90a/178ef527-en.pdf">OECD — Back to the Future of Education</a></div>
+  </div>
+  <div class="item">
+    <h4>WEF: education "readiness for the age of AI"</h4>
+    <p>The World Economic Forum's 2026 report treats AI-driven personalized learning as already partly real and foresees a shift from reactive to predictive management of education — analytics that spot learning gaps and forecast performance — with teachers refocusing on critical thinking and socio-emotional development. A direction-of-travel forecast rather than a quantified 20-year prediction.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date">2026</span></div>
+    <div class="src"><a href="https://reports.weforum.org/docs/WEF_Shaping_the_Future_of_Learning_2026.pdf">WEF — Shaping the Future of Learning</a></div>
+  </div>
+
+  <h3 class="sub-h">Educating a child of Andrei's age (~6)</h3>
+  <div class="item">
+    <h4>What the evidence supports</h4>
+    <p>Read together daily — the AAP recommends reading to children from infancy, and <em>dialogic</em> reading (discussing the story, prompting the child) is the evidence-backed technique. Protect time for active play and face-to-face social interaction. On screens, the guidance at age 6+ has moved away from a single daily cap toward consistent limits that keep screens from displacing sleep, physical activity and in-person interaction.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date">established science</span></div>
+    <div class="src"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12538403/">Review of screen-time recommendations (PMC)</a> <a href="https://www.healthychildren.org/English/family-life/Media/Pages/default.aspx">AAP Media guidance</a></div>
+  </div>
+</section>
+
+<!-- ============ 6 MEDICINE ============ -->
+<section id="med">
+  <div class="cat-h"><span class="cat-num">6</span><h2>Medicine</h2></div>
+
+  <div class="item">
+    <h4>How exercise protects the brain: irisin carried in vesicles</h4>
+    <p>Researchers report that exercise-stimulated extracellular vesicles carrying FNDC5/irisin rescued memory deficits and raised brain BDNF in Alzheimer's mouse models — pinpointing <em>how</em> irisin is transported, not just that it rises. A small human arm (14 young adults, 6 weeks of interval training) showed vesicle-bound irisin rising with serum BDNF. Evidence is preclinical/mechanistic; no human memory testing yet.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-04 · Nature Aging</span></div>
+    <div class="src"><a href="https://www.brightsurf.com/news/1ZZPXZ71/exercise-benefits-the-brain-not-only-through-irisin-but-also-through-how-it-is-transported-study-finds.html">Brightsurf</a> <a href="https://gsmglobalnews.com/article/d20261205-sub10307-irisin1.html">GSM Global News</a></div>
+  </div>
+  <div class="item">
+    <h4>First-ever FDA approval for primary CNS lymphoma</h4>
+    <p>The FDA granted accelerated approval to tirabrutinib (VELEXBRU), an oral BTK inhibitor, for adults with primary central nervous system lymphoma who have had at least one prior line of therapy — reported as the first treatment ever approved specifically for this rare cancer. Based on the Phase 2 PROSPECT trial: 68% overall response, 45% complete response.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03</span></div>
+    <div class="src"><a href="https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/">Endpoints News</a> <a href="https://rarecancernews.com/news/fda-grants-first-approval-treatment-primary-cns-lymphoma/">RareCancerNews</a></div>
+  </div>
+  <div class="item">
+    <h4>Tongue-coating metabolites linked to gastric cancer</h4>
+    <p>Coverage indicates a team identified tongue-coating metabolite signatures associated with gastric cancer across multiple cohorts, and that cultured oral bacteria produce D-pantothenic acid, which promoted tumor growth in cell and mouse models — hinting at a non-invasive screening route. Single-source; the primary paper and date were not independently confirmed.</p>
+    <div class="meta"><span class="badge b-unver">Unverified</span><span class="date">2026-12-04 (reported)</span></div>
+    <div class="src"><a href="https://www.cell.com/cell-reports-medicine/newarticles">Cell Reports Medicine (new articles)</a></div>
+  </div>
+</section>
+
+<!-- ============ 7 ECONOMY ============ -->
+<section id="econ">
+  <div class="cat-h"><span class="cat-num">7</span><h2>Economy</h2></div>
+  <h3 class="sub-h">Acquisitions &amp; sales above threshold</h3>
+
+  <div class="item">
+    <h4>Norway's sovereign fund buys £900M UK shopping-centre portfolio</h4>
+    <p>Norges Bank Investment Management agreed to take a 97% stake in a three-mall UK portfolio (Lakeside, Victoria Centre, Harlequin; ~3.5m sq ft), with retail specialist Pradera holding the remaining 3%. The debt-free portfolio is valued at about £1bn; the seller is SGS UK Retail, and completion was expected around Dec 8.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-04 · ~£900M</span></div>
+    <div class="src"><a href="https://realassets.ipe.com/news/norges-bank-acquires-majority-stake-in-1bn-uk-shopping-centre-portfolio/10139671.article">IPE Real Assets</a> <a href="https://www.propertyweek.com/news/pradera-and-norge-seal-blockbuster-1bn-sgs-shopping-centre-portfolio-acquisition">Property Week</a></div>
+  </div>
+  <div class="item">
+    <h4>Hershey to buy protein-bar maker BUILT Brands for $2.8B</h4>
+    <p>Hershey (NYSE: HSY) agreed to acquire Utah-based BUILT Brands, described as the #2 US protein-bar brand, for $2.8bn cash plus up to $400m in earnout, funded by cash and short-term borrowings. Closing is expected in Q1 2027.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03 · $2.8B (up to $3.2B)</span></div>
+    <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm">Hershey 8-K</a> <a href="https://www.cspdailynews.com/snacks-candy/hershey-agrees-buy-protein-bar-maker-built-brands-28b">CSP Daily</a></div>
+  </div>
+  <div class="item">
+    <h4>Core &amp; Main to buy Harrington Process Solutions for $2.05B</h4>
+    <p>Core &amp; Main (NYSE: CNM) agreed to acquire Harrington (≈$1bn revenue, 90 locations) from Bain Capital for $2.05bn cash, financed with cash, ~$1.25bn new debt and a $750m convertible preferred from CD&amp;R. Closing expected Q1 2027, pending antitrust clearance.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03 · $2.05B</span></div>
+    <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/0001856525/000119312526485974/d93295dex991.htm">Core &amp; Main 8-K</a> <a href="https://www.investing.com/news/company-news/core--main-to-buy-harrington-process-solutions-for-205b-93CH-5064221">Investing.com</a></div>
+  </div>
+  <div class="item">
+    <h4>Apollo + CPP Investments take Capital Power private for C$14B</h4>
+    <p>Alberta power producer Capital Power agreed to go private at C$85/share (23% premium) in a C$14bn all-cash equity deal (~C$21bn enterprise value). CPP Investments takes ~35%; Apollo invests alongside OMERS and Temasek. Closing expected H2 2027, pending approvals.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03 · C$14B</span></div>
+    <div class="src"><a href="https://www.cbc.ca/news/canada/edmonton/capital-power-cpp-investments-apollo-9.7446265">CBC</a> <a href="https://realassets.ipe.com/news/apollo-and-cpp-investments-to-acquire-capital-power-for-c14bn/10139661.article">IPE Real Assets</a></div>
+  </div>
+  <p class="empty">Romania (&gt; €1M): Nothing newly verified in the strict window. A widely-aggregated claim that STRABAG "completed" its purchase of Iași builder Daroconstruct on Dec 4 is contradicted by detailed reporting — that deal was signed in July 2026 and was awaiting Competition Council clearance — so it is excluded as an in-window transaction.</p>
+</section>
+
+<!-- ============ 8 POLITICS ============ -->
+<section id="pol">
+  <div class="cat-h"><span class="cat-num">8</span><h2>Politics</h2></div>
+
+  <h3 class="sub-h">New leadership appointments</h3>
+  <div class="item">
+    <h4>EU — Jürgen Ebner named Executive Director of Europol</h4>
+    <p>The Council of the EU appointed Jürgen Ebner to lead Europol for a term running Dec 16, 2026 to Dec 15, 2030, after the Parliament's LIBE committee gave a positive opinion in November. Ebner had been acting director since his predecessor's term ended in May 2026.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03</span></div>
+    <div class="src"><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/europol-council-appoints-jurgen-ebner-as-new-executive-director/">Council of the EU</a> <a href="https://www.europol.europa.eu/media-press/newsroom/news/council-of-eu-appoints-mr-jurgen-ebner-new-executive-director-of-europol">Europol</a></div>
+  </div>
+  <div class="item">
+    <h4>Romania — contested move at the Government's secretariat</h4>
+    <p>PM Luca Niculescu reportedly signed a decision on Dec 4 for Cătălin Oțel to temporarily perform the role of deputy secretary-general of the Government; the step is contested, with the Justice Minister invoking Administrative Code changes made by emergency ordinance. Single-source; treat with caution.</p>
+    <div class="meta"><span class="badge b-unver">Unverified</span><span class="date">2026-12-04</span></div>
+    <div class="src"><a href="https://www.gds.ro/Actualitate/2026-12-05/numirea-lui-catalin-otel-in-conducerea-guvernului-contestata-ministrul-justitiei-radu-marinescu-explica-decizia/">GdS</a></div>
+  </div>
+  <p class="empty">USA: Nothing relevant in the last 24h — no Senate confirmation dated Dec 4–6 found. (Context, outside window: the Senate confirmed the administration's 300th judicial nominee on Dec 2.)</p>
+
+  <h3 class="sub-h">New laws that will be applied</h3>
+  <div class="item">
+    <h4>Romania — Law 220/2026 amends WEEE (e-waste) rules</h4>
+    <p>Published in Monitorul Oficial, Part I, no. 999 of Dec 4, 2026 (with promulgation decree 919/2026), amending the emergency ordinance on waste electrical and electronic equipment. The same edition reportedly also carried acts on fertilizer support and private-pension rules.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-04</span></div>
+    <div class="src"><a href="https://lege5.ro/MonitorOficial/mongq3danzygiyq/monitorul-oficial-partea-i-nr-999-04-12-2026?numar=999&amp;d=04-12-2026&amp;bis=0">Lege5 (MO nr. 999)</a> <a href="https://monitoruloficial.ro/">Monitorul Oficial</a></div>
+  </div>
+  <div class="item">
+    <h4>USA — permitting-reform law signed</h4>
+    <p>The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, streamlining environmental review under NEPA, the Clean Water Act, the Endangered Species Act and historic-preservation law. It also requires data-center developers to pay for the power generation and transmission they need.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="date">2026-12-03</span></div>
+    <div class="src"><a href="https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/">White House</a> <a href="https://www.usnews.com/news/politics/articles/2026-12-03/trump-signs-energy-and-infrastructure-permitting-bill-into-law">US News</a></div>
+  </div>
+  <div class="item">
+    <h4>EU — trade-defense and animal-health acts in the Official Journal</h4>
+    <p>Acts dated Dec 3 include definitive countervailing duties on new pneumatic tyres and on lightweight thermal paper from China, plus an implementing decision on sheep/goat pox measures in Romania. Identified via the Official Journal L-series daily index; verify metadata directly on EUR-Lex.</p>
+    <div class="meta"><span class="badge b-partial">Partial</span><span class="date">2026-12-03</span></div>
+    <div class="src"><a href="https://eur-lex.europa.eu/oj/daily-view/L-series/default.html">EUR-Lex OJ daily view</a></div>
+  </div>
+</section>
+
+<footer>
+  <p><a href="arhiva/2026-12-06.html">Archive</a> · Compiled 2026-12-06. All times/dates as reported by the cited sources. Summaries are editorial paraphrase; follow the source links for full detail.</p>
+  <a class="backtop" href="#">↑ Back to top</a>
+</footer>
+</div>
+</body>
+</html>
