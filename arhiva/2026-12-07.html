@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Daily research briefing — December 7, 2026. Dental, AI, Technology, Psychology, Education, Medicine, Economy, Politics.">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — December 7, 2026</title>
+<style>
+  :root{
+    --bg:#0f1115; --surface:#171a21; --surface2:#1e222b; --border:#2a2f3a;
+    --text:#e8eaed; --muted:#9aa3b2; --accent:#4da3ff; --accent2:#7bd88f;
+    --v:#7bd88f; --v-bg:rgba(123,216,143,.12);
+    --p:#f0c060; --p-bg:rgba(240,192,96,.12);
+    --u:#f08a8a; --u-bg:rgba(240,138,138,.12);
+    --ctx:#9aa3b2; --ctx-bg:rgba(154,163,178,.12);
+  }
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --bg:#f6f7f9; --surface:#ffffff; --surface2:#f0f2f5; --border:#dfe3ea;
+      --text:#1a1d23; --muted:#5a6475; --accent:#1763c7; --accent2:#2e8b4f;
+      --v:#2e8b4f; --v-bg:rgba(46,139,79,.10);
+      --p:#b5831a; --p-bg:rgba(181,131,26,.12);
+      --u:#c0392b; --u-bg:rgba(192,57,43,.10);
+      --ctx:#5a6475; --ctx-bg:rgba(90,100,117,.10);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; font-size:17px; padding:0 16px;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:28px 0 80px}
+  header.masthead{border-bottom:2px solid var(--border); padding-bottom:18px; margin-bottom:8px}
+  .kicker{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700}
+  h1{font-size:30px; line-height:1.15; margin:8px 0 6px; font-weight:800; letter-spacing:-.01em}
+  .date{color:var(--muted); font-size:15px; margin:0}
+  .intro{color:var(--muted); font-size:14px; margin:14px 0 0; padding:12px 14px; background:var(--surface); border:1px solid var(--border); border-radius:10px}
+
+  nav.toc{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin:22px 0 30px}
+  nav.toc h2{font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin:0 0 10px}
+  nav.toc ol{margin:0; padding-left:20px}
+  nav.toc li{margin:5px 0}
+  nav.toc a{color:var(--text); text-decoration:none; font-weight:600}
+  nav.toc a:hover{color:var(--accent)}
+
+  section.cat{margin:38px 0 0; scroll-margin-top:16px}
+  section.cat > h2{
+    font-size:22px; font-weight:800; margin:0 0 4px; padding-bottom:8px;
+    border-bottom:2px solid var(--accent); display:inline-block;
+  }
+  .sub{margin:26px 0 0}
+  .sub > h3{font-size:16px; font-weight:700; color:var(--accent); margin:0 0 12px; text-transform:none}
+
+  article.item{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin:0 0 14px}
+  article.item h4{margin:0 0 8px; font-size:17px; font-weight:700; line-height:1.3}
+  article.item p{margin:0 0 10px; font-size:15.5px}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:8px}
+  .badge{font-size:11px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; padding:3px 9px; border-radius:999px; white-space:nowrap}
+  .badge.v{color:var(--v); background:var(--v-bg)}
+  .badge.p{color:var(--p); background:var(--p-bg)}
+  .badge.u{color:var(--u); background:var(--u-bg)}
+  .badge.ctx{color:var(--ctx); background:var(--ctx-bg)}
+  .when{font-size:13px; color:var(--muted); font-weight:600}
+  .sources{font-size:13px; margin-top:4px}
+  .sources a{color:var(--accent); text-decoration:none; word-break:break-word}
+  .sources a:hover{text-decoration:underline}
+  .sources .lbl{color:var(--muted); font-weight:600; margin-right:4px}
+  .none{color:var(--muted); font-style:italic; background:var(--surface2); border:1px dashed var(--border); border-radius:10px; padding:12px 14px; font-size:15px}
+  .note{font-size:13px; color:var(--muted); background:var(--surface2); border-left:3px solid var(--border); padding:8px 12px; border-radius:0 8px 8px 0; margin:0 0 14px}
+
+  footer{margin-top:50px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px}
+  a.toplink{display:inline-block; margin-top:6px; color:var(--accent); text-decoration:none; font-size:13px}
+  .archlink{color:var(--accent); text-decoration:none; font-weight:600}
+  @media (max-width:520px){
+    body{font-size:16px}
+    h1{font-size:25px}
+    section.cat > h2{font-size:20px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <div class="kicker">Personal Research Briefing</div>
+  <h1>Daily Briefing — December 7, 2026</h1>
+  <p class="date">Sunday, December 7, 2026 · News window: last 24–48 hours (Dec 5–7, 2026)</p>
+  <p class="intro">
+    Each item carries a confidence rating — <strong>Verified</strong> (2+ independent sources),
+    <strong>Partial</strong> (single credible source or an undisclosed figure), or
+    <strong>Unverified</strong> (single, uncorroborated source) — plus the item's date and source links.
+    Summaries are written in-house, not copied from sources. Where little hard news fell strictly inside the
+    24–48h window, the freshest adjacent items (Dec 2–4) are included with their exact dates; a few sections carry
+    <strong>Context</strong> items (recent background, not breaking news) so the picture stays complete.
+    <a class="archlink" href="arhiva/2026-12-07.html">Archive &rarr;</a>
+  </p>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">Artificial Intelligence</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psychology">Psychology</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#medicine">Medicine</a></li>
+    <li><a href="#economy">Economy</a></li>
+    <li><a href="#politics">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ============ 1. DENTAL ============ -->
+<section class="cat" id="dental">
+  <h2>1 · Dental</h2>
+
+  <div class="sub">
+    <h3>Medical discoveries &amp; research</h3>
+    <article class="item">
+      <h4>Oregon State maps how to improve nanosilver fluoride cavity treatment</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 6, 2026</span></div>
+      <p>Oregon State University researchers examined nanosilver fluoride (NSF), a non-invasive caries-arresting agent pitched as a lower-staining alternative to silver diamine fluoride. They found the nanoparticles change size during storage and leach silver, which raises their tendency to stain tooth-like mineral surfaces, and recommend that manufacturers publish full formulation data rather than only total silver concentration. Published in ACS Applied Nanomaterials; the authors disclose commercial funding from Elevate Oral Care and Advantage Silver Dental Arrest.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://news.oregonstate.edu/news/research-points-strategies-making-improvements-promising-new-dental-treatment">Oregon State</a> ·
+        <a href="https://www.miragenews.com/research-suggests-ways-to-improve-promising-new-1789264/">Mirage News</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>New technologies (implants, scanners, software, launches)</h3>
+    <div class="none">Nothing relevant in the last 24h (no genuinely new product launch dated Dec 5–7).</div>
+    <div class="note">Context — nearest recent launches (Oct–Nov 2026): Dentsply Sirona <strong>Smart View</strong> scan-monitoring for Primescan (EU/NA availability from Nov 17); Pac-Dent <strong>Rodin Titan 2.0</strong> 3D-print denture resins (Nov 14); Vatech <strong>EzScan Air</strong> 113 g intraoral scanner (EU launch Nov 10); exocad <strong>exoplan 3.3</strong> implant planning (Nov 11).</div>
+  </div>
+
+  <div class="sub">
+    <h3>New clinic processes (call center, patient care, SOP)</h3>
+    <article class="item">
+      <h4>DentalBase launches a dental-only operations platform with AI front desk</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Dec 3 &amp; Dec 6, 2026</span></div>
+      <p>DentalBase announced a dental-specific platform on a single patient record, bundling five products: DentiVoice (an AI receptionist answering calls/text/chat 24/7 and booking into the PMS), DentiGrowth, DentiReach, DentiVoIP and DentiMetrics. It integrates with Dentrix, Open Dental and Eaglesoft and targets US practices and DSOs. Sourcing is vendor press releases only, with no independent review.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://menafn.com/1112060461/Dentalbase-Launches-Five-Dental-Only-Products-From-An-AI-Receptionist-To-Revenue-Recovery-On-One-Patient-Record">MENAFN</a> ·
+        <a href="https://www.einnews.com/pr_news/959684208/dentalbase-enters-dental-technology-with-a-dental-only-platform-for-u-s-practices">EIN Presswire</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>US Senate passes the Action for Dental Health Act</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <p>The US Senate passed the bipartisan Action for Dental Health Act by unanimous consent, reauthorizing HRSA's State Oral Health Workforce Grant Program at $15M a year for FY2026–2031. Because of a Senate date change, the bill returns to the House for another vote. Relevant to patient-access policy rather than clinic SOPs directly.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://adanews.ada.org/ada-news/2026/december/senate-passes-action-for-dental-health-act/">ADA News</a> ·
+        <a href="https://robinkelly.house.gov/media-center/press-releases/senate-approves-congresswoman-kellys-action-dental-health-act">Rep. Kelly</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>Clinic sales &amp; acquisitions (Romania + global)</h3>
+    <div class="none">Romania: Nothing relevant in the last 24h. No December 2026 Romanian dental-clinic acquisition surfaced.</div>
+    <div class="none" style="margin-top:10px">Global: No dental-clinic deal announced strictly within Dec 5–7.</div>
+    <div class="note">Context — most recent confirmed global deal: <strong>Park Dental Partners</strong> closed its acquisition of <strong>Village Family Dental</strong> (North Carolina DSO) on Nov 6, 2026 — adds 12 locations and 47 affiliated dentists; announced in August at up to $46M, closing terms undisclosed, with part-consideration of 474,535 restricted shares per the SEC 8-K. Romania context: <strong>Dental Elite Group</strong> (8 clinics) took growth capital from ACP Credit to reach 20+ clinics; the market remains highly fragmented (top ~10 players ≈12–15% of value).
+      <div class="sources" style="margin-top:6px"><span class="lbl">Sources:</span>
+        <a href="https://www.citybiz.co/article/931280/park-dental-partners-acquires-village-family-dental-dso-expanding-into-north-carolina/">citybiz</a> ·
+        <a href="https://www.sec.gov/Archives/edgar/data/0002069604/000110465926124485/tm2629264d1_ex99-1.htm">SEC 8-K</a> ·
+        <a href="https://www.dentalelite.ro/blog/dental-elite-group-attracts-major-investment-for-romanias-dental-market/">Dental Elite</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub">
+    <h3>Key-people migrations (leadership / doctors)</h3>
+    <div class="none">Nothing in the strict Dec 5–7 window (LinkedIn could not be queried directly this session).</div>
+    <div class="note">Context — recent moves: <strong>Dr. AJ Acierno</strong> named ADSO Executive Director, succeeding Andrew Smith (announced ~Nov 4; Smith stays CEO through Dec 31) — <em>Verified</em>. <strong>Heidi Arndt</strong> → VP of Operations, ADSO (~Dec 1, Partial). <strong>Dr. Clifton Cameron</strong> → CEO, Lightwave Dental (Nov 11, Partial). <strong>Arjen Radder</strong> → CEO, Colosseum Dental (effective Oct 1).
+      <div class="sources" style="margin-top:6px"><span class="lbl">Sources:</span>
+        <a href="https://www.groupdentistrynow.com/dso-group-blog/adso-aj-acierno/">Group Dentistry Now</a> ·
+        <a href="https://www.drbicuspid.com/dental-business/industry-updates/organized-dentistry/article/15740900/adso-announces-new-executive-leadership">DrBicuspid</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub">
+    <h3>Laboratory processes &amp; technologies</h3>
+    <article class="item">
+      <h4>Reclaim Dental Milling promotes digital full-arch lab services</h4>
+      <div class="meta"><span class="badge u">Unverified</span><span class="when">Dec 6, 2026</span></div>
+      <p>Reclaim Dental Milling (Phoenix, AZ), a CAD/CAM lab focused on full-arch implant prosthetics, publicized a digital workflow: same-day All-on-X provisional design (~20 min), full-arch zirconia in ≤10 days, and titanium-bar hybrids; clients send STL files or physical impressions. The announcement is a single syndicated vendor press release with self-published, independently unverified performance claims.</p>
+      <div class="sources"><span class="lbl">Source:</span>
+        <a href="https://marketminute.com/article/marketersmedia-2026-12-6-reclaim-dental-milling-announces-digital-full-arch-lab-services">MarketMinute (vendor PR)</a>
+      </div>
+    </article>
+    <div class="note">Context — the broader shift from milling toward in-lab/in-office 3D printing continues (SprintRay reports ~15% of US practices now have a dental 3D printer; hybrid print+mill workflows for implants, telescopic crowns and RPD frameworks are expanding).</div>
+  </div>
+
+  <div class="sub">
+    <h3>Courses: thought leaders, platforms &amp; the English-language online market</h3>
+    <div class="none">Nothing new in the last 24h.</div>
+    <div class="note">Market assessment (ongoing landscape; no public sales figures, so rankings are directional from provider catalogues): best-selling topics are <strong>implants</strong> (gIDE, International Implant Institute, ITC Seminars), then <strong>clear aligners</strong> (DentalEDX, London Dental Institute), then <strong>digital/guided workflows</strong> (Institute of Digital Dentistry's ~$1,990 Digital Implantology bundle). The standard model: self-paced English-language modules bundled with live-patient training, CE credit as the hook, and "lifetime on-demand access" for retention at $1,000–$2,000 price points; free CE (ADA catalogue, Crest+Oral-B) serves as the top-of-funnel. Several US states cap online CE at ~50–75% of required hours.
+      <div class="sources" style="margin-top:6px"><span class="lbl">Sources:</span>
+        <a href="https://gidedental.com/">gIDE</a> ·
+        <a href="https://instituteofdigitaldentistry.com/bundles/digital-implantology-online-course-bundle/">Institute of Digital Dentistry</a> ·
+        <a href="https://www.ada.org/education/continuing-education">ADA CE</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. AI ============ -->
+<section class="cat" id="ai">
+  <h2>2 · Artificial Intelligence</h2>
+
+  <div class="sub">
+    <h3>Across domains (models, releases, funding, regulation)</h3>
+    <article class="item">
+      <h4>Cognition raises $3B+ at a ~$78B valuation</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 4, 2026</span></div>
+      <p>Cognition, maker of the Devin AI coding agent, confirmed a raise of more than $3 billion that roughly tripled its valuation to about $78 billion. The company said its annualized revenue run rate climbed from nearly $900M in September to over $1.4B; backers include Founders Fund, General Catalyst, Khosla Ventures and Lightspeed.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.axios.com/2026/12/04/cognition-ai-coding-valuation">Axios</a> ·
+        <a href="https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/">Crunchbase News</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>EU AI Act: new prohibitions and content-labelling obligations take effect</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">In force Dec 2, 2026</span></div>
+      <p>From December 2, the EU AI Act began applying to systems generating non-consensual intimate imagery ("nudification" apps) and CSAM, with fines up to €35M or 7% of turnover. The grace period for marking AI-generated output under Article 50(2) also ended, while high-risk-system obligations were deferred to 2027/2028 under the Digital Omnibus — the active regulatory backdrop this week.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a> ·
+        <a href="https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50">CASRAI</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Eight tech giants issue a joint post-quantum cryptography statement</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 2–3, 2026</span></div>
+      <p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a joint statement endorsing US guidance urging organizations to migrate "as soon as possible" to NIST post-quantum cryptography standards. It followed speculation — denied by Anthropic — that AI models had broken encryption; federal agencies said current AI poses no immediate widespread threat to encryption in use.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">OpenAI (primary)</a> ·
+        <a href="https://interestingengineering.com/ai-robotics/tech-giants-back-quantum-resistant-encryption">Interesting Engineering</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Baseten raises a $3B Series G</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Dec 3, 2026</span></div>
+      <p>AI inference-infrastructure company Baseten announced a $3 billion Series G. Sources differ on the resulting valuation ($26B vs $30B), so treat the exact figure as provisional; the raise amount is consistent across reports.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/">Crunchbase News</a> ·
+        <a href="https://i10x.ai/news/ai-funding-deals-this-week-cognition-baseten-discovery-loop-dec-6-2026">i10x</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>What could help a large dental clinic (market perspective)</h3>
+    <div class="none">No new dental- or clinic-specific AI launch or funding event is dated within Dec 5–7.</div>
+    <article class="item">
+      <h4>Dental-AI vendors expand into documentation, revenue cycle and insurance automation</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">2026 (no Dec 5–7 dating)</span></div>
+      <p>2026 market overviews report Pearl adding "Pearl RCM" (cleaner insurance claims) and "Pearl Voice" (clinical documentation), VideaHealth debuting an ambient AI scribe plus automated insurance verification, and Overjet rolling out insurance-operation agents — all mapping directly to a large clinic's needs around scribing, revenue cycle and FDA-cleared diagnostic imaging. These are market-overview/vendor sources with no specific launch date in the window. For a large clinic, the practical near-term wins are ambient documentation (no FDA pathway needed), revenue-cycle automation and 24/7 call-handling, with imaging AI (Pearl/Overjet) as the regulated tier.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://grind.dental/p/dental-ai-in-2026-the-funding-race-is-over-the-land-grab-has-begun">Grind.dental</a> ·
+        <a href="https://www.beckersdental.com/ai-teledentistry/the-ai-revolution-in-dentistry/">Becker's Dental</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 3. TECHNOLOGY ============ -->
+<section class="cat" id="tech">
+  <h2>3 · Technology</h2>
+
+  <div class="sub">
+    <h3>Patents (global + Romania)</h3>
+    <article class="item">
+      <h4>USPTO weekly grants: Jumptuit, Bank of America, electroCore</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 1, 2026</span></div>
+      <p>Several US patents issued on December 1: Jumptuit received patent 12,817,922 for a non-synthetic data-generation engine aimed at AI "data scarcity"; Bank of America won a resource-allocation/blockchain patent whose independent claims name the XRP Ledger; and electroCore was granted a patent expanding its non-invasive vagal-nerve-stimulation portfolio. These are grants, not product launches.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.prnewswire.com/news-releases/as-ai-runs-short-of-data-jumptuit-granted-patent-for-non-synthetic-new-data-generation-engine-by-the-us-patent-and-trademark-office-uspto-302957952.html">PR Newswire</a> ·
+        <a href="https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/electrocore-announces-issuance-of-new-us-patent-expanding-intellectual-property-portfolio/2481106">GlobeNewswire</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Samsung "heterogeneous robot" coordination patent surfaces</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Reported Dec 6, 2026</span></div>
+      <p>Korean outlet Seoul Economic Daily reported on a Samsung patent describing a centralized controller that coordinates different robot types — planning routes, preventing robots from blocking one another, and reassigning tasks as conditions change — tied to Samsung's plan for AI-driven factories by 2030. December 6 is the news report; the underlying filing dates to Feb 2025 and was published via Korea's KIPRIS database in Sept 2026 (a Korean filing, not USPTO).</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://en.sedaily.com/business/2026/12/06/samsung-patents-robot-teamwork-tech-accelerating-ai">Seoul Economic Daily</a> ·
+        <a href="https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories">Samsung Newsroom</a>
+      </div>
+    </article>
+    <div class="none" style="margin-top:4px">Romania (OSIM): Nothing relevant in the last 24h.</div>
+  </div>
+
+  <div class="sub">
+    <h3>Product launches (global + Romania)</h3>
+    <article class="item">
+      <h4>Google Gemini smart glasses go on sale Dec 10</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Launch Dec 10, 2026</span></div>
+      <p>Google's first Gemini-powered AI smart glasses — built with Samsung, Warby Parker and Gentle Monster — reach retail on December 10 in the US and South Korea, after pre-orders opened Nov 12. Nine styles span $395–$449; they feed visual input to Gemini, include a tamper-resistant recording light, and exclude facial recognition.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.analyticsinsight.net/news/google-sets-december-10-launch-for-smart-glasses-with-privacy-safeguards">Analytics Insight</a> ·
+        <a href="https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/">9to5Google</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Romania: eMAG prepares an advance-plus-installments Wallet payment</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Early Dec 2026</span></div>
+      <p>eMAG is reported to be preparing a Wallet feature letting shoppers pay a self-chosen advance by card and the remainder in installments via Wallet. Coverage comes from Romanian tech press; an exact in-window launch date is not confirmed.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.stiridinsurse.ro/tehnologie/stirile-zilei-despre-tehnologie-2-decembrie-2026/">Știri din Surse</a> ·
+        <a href="https://www.revistabiz.ro/emag-anunta-noi-instrumente-cu-ai-pentru-accelerarea-vanzarilor-deschiderea-finantarii-si-promotii-pentru-antreprenori/">Revista Biz</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 4. PSYCHOLOGY ============ -->
+<section class="cat" id="psychology">
+  <h2>4 · Psychology</h2>
+
+  <div class="sub">
+    <h3>Adults — a scientifically grounded finding, mapped to DSM-5</h3>
+    <article class="item">
+      <h4>Largest genetic study of personality links 1,000+ DNA variants to the Big Five</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">~Dec 1–3, 2026</span></div>
+      <p>A University of Tartu-led team pooled the Estonian Biobank with ~45 datasets (reaching ~1.1 million people for some traits) and identified more than 1,000 common DNA variants associated with the Big Five traits (openness, conscientiousness, extraversion, agreeableness, neuroticism). Together the variants explain only ~5–9% of variation, confirming personality is highly polygenic with tiny per-variant effects.</p>
+      <p style="color:var(--muted);font-size:14px"><strong>DSM-5 link:</strong> DSM-5/5-TR Section III's Alternative Model for Personality Disorders rates pathology on five trait domains (negative affectivity, detachment, antagonism, disinhibition, psychoticism) that map onto the Big Five — e.g., neuroticism↔negative affectivity, low agreeableness↔antagonism. A genetic architecture for the normal-range Big Five therefore bears on the biological basis of the dimensional personality-disorder model and the categorical-vs-dimensional debate.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.miragenews.com/research-links-genes-to-personality-traits-1738440/">Mirage News</a> ·
+        <a href="https://www.biorxiv.org/content/10.1101/2025.05.16.648988.full.pdf">bioRxiv preprint</a>
+      </div>
+    </article>
+    <div class="note">Honorable mention (~Nov 27, Verified): a Mount Sinai-led consortium found 77 genomic regions (59 new) linked to suicidal thoughts and behaviors in <em>Nature Genetics</em>, implicating amygdala/hippocampus pathways — directly relevant to DSM-5, where suicidal behavior is a diagnostic criterion across disorders and "Suicidal Behavior Disorder" is a Section III condition for further study. <a class="archlink" href="https://www.mountsinai.org/about/newsroom/2026/largest-genetic-study-of-suicidal-thoughts-and-behaviors-identifies-77-genomic-regions-linked-to-suicide-risk">Mount Sinai</a></div>
+  </div>
+
+  <div class="sub">
+    <h3>Children — what is developing in a ~6-year-old (Andrei, b. 2020)</h3>
+    <article class="item">
+      <h4>The brain at six: executive function accelerates</h4>
+      <div class="meta"><span class="badge ctx">Developmental science</span></div>
+      <p>Harvard's Center on the Developing Child places working memory, inhibitory (impulse) control and cognitive flexibility in the prefrontal cortex, where they "develop relatively slowly from birth through age 3 and then accelerate rapidly between ages 3 and 6." At six, Andrei is in a peak window for building these skills — but they are far from finished, since the prefrontal cortex matures into the mid-20s, so he still needs adult "co-regulation." Synaptic refinement, myelination and language growth support jumps in reasoning, sustained attention (~20+ minutes) and early logical thinking; socially, peer friendships, cooperative play and a sense of fairness strengthen, and first permanent molars arrive.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://developingchild.harvard.edu/resources/what-is-executive-function/">Harvard CDC</a> ·
+        <a href="https://www.healthychildren.org/English/ages-stages/Your-Childs-Checkups/Pages/your-checkup-checklist-6-years-old.aspx">AAP HealthyChildren</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>What to watch for over the coming year (age 6→7)</h4>
+      <div class="meta"><span class="badge ctx">Guidance</span></div>
+      <p>Expect and encourage reading readiness, basic math, following classroom rules, resolving minor conflicts with words, and growing independence and safety awareness. CDC/AAP milestone checklists formally stop at age 5, so rely on the annual well-child visit for surveillance. Flag to the pediatrician: persistent trouble with attention/impulse control or sitting for age-appropriate tasks (ADHD screen); ongoing difficulty with letters/sounds/reading beyond peers (possible dyslexia/learning disorder); marked social-communication difficulties; frequent aggression, extreme tantrums or intense anxiety/sadness that disrupt school or home; or any regression in skills.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.cdc.gov/act-early/milestones/5-years.html">CDC Milestones (5y)</a> ·
+        <a href="https://www.aap.org/en/patient-care/developmental-surveillance-and-screening-patient-care/developmental-milestones/">AAP Milestones</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 5. EDUCATION ============ -->
+<section class="cat" id="education">
+  <h2>5 · Education</h2>
+
+  <div class="sub">
+    <h3>The next ~20 years vs. classical schooling</h3>
+    <article class="item">
+      <h4>Forecasts: hybrid schools, not the end of schools</h4>
+      <div class="meta"><span class="badge ctx">Expert scenarios</span></div>
+      <p>The OECD's "Four Scenarios for Schooling" spans traditional schools that modernize, education outsourced to private/AI platforms (flagged as the most unequal path), schools as community learning hubs, and continuous "learn-as-you-go." The OECD Digital Education Outlook 2026 argues AI will <em>not</em> replace teachers or schools, shifting their role toward mentoring while warning of "cognitive dependency" on AI. UNESCO's futures-of-education work similarly cautions against hyper-standardization and Big-Tech over-reliance. The cross-source consensus: a hybrid future where classical structure survives but is heavily augmented by AI personalization, with equity gaps and cognitive dependency — not teacher replacement — as the main risks.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-digital-education-outlook-2026_940e0dd8/062a7394-en.pdf">OECD Digital Education Outlook 2026</a> ·
+        <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/evolving-ai-capabilities-and-the-school-curriculum_18a729bb/647880aa-en.pdf">OECD Working Paper 338</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>How to educate a child of Andrei's age (b. 2020)</h3>
+    <article class="item">
+      <h4>Evidence-based guidance for a six-year-old</h4>
+      <div class="meta"><span class="badge ctx">Guidance</span></div>
+      <p>Use a warm-but-firm (authoritative) approach: the CDC's Essentials for Parenting emphasizes positive communication, structure and clear routines, clear directions, and consistent discipline with logical consequences. APA-backed evidence supports positive-parenting programs, correctly used brief time-outs, and proactively structuring activities to prevent misbehavior — while rejecting physical punishment. Build executive function through everyday routines, games with rules, pretend play and "scaffolding" (support gradually withdrawn), and support first-grade readiness with consistent sleep, daily shared reading, and room to practice independent problem-solving.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://developingchild.harvard.edu/key-concepts/positive-parenting/">Harvard CDC</a> ·
+        <a href="https://www.apa.org/monitor/2019/10/child-discipline">APA</a> ·
+        <a href="https://www.cdc.gov/parenting-toddlers/about">CDC Essentials</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 6. MEDICINE ============ -->
+<section class="cat" id="medicine">
+  <h2>6 · Medicine</h2>
+  <div class="sub">
+    <h3>New discoveries &amp; firsts</h3>
+    <div class="note">No large primary journal paper published strictly on Dec 5–7 could be independently double-verified this session; the strongest genuinely recent findings (late Nov–Dec 3) are below with date caveats. Several "December" items circulating online proved to be reposts of earlier-2026 studies and were excluded.</div>
+    <article class="item">
+      <h4>A "backup" energy system in the heart protects against stress-induced failure</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">~late Oct / Dec 1, 2026</span></div>
+      <p>University of Utah Health researchers describe a metabolic backup that lets heart muscle burn glucose and lactate simultaneously via the transporter MCT1. The pathway is largely dispensable day-to-day but becomes crucial under cardiac stress; blocking lactate entry to mitochondria leads to stress-induced heart failure — a potential new therapeutic target. Published in <em>Nature</em>; the original publication date appears to be late October with early-December re-coverage.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.news-medical.net/news/20261028/University-of-Utah-researchers-discover-backup-energy-system-in-the-heart.aspx">News-Medical</a> ·
+        <a href="https://www.sciencedaily.com/releases/2026/12/261201005907.htm">ScienceDaily</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Nighttime aldosterone surges point to a missed, curable cause of hypertension</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">~Dec 3, 2026</span></div>
+      <p>Continuous monitoring of ~60 primary-aldosteronism patients across four European cities found recurrent nocturnal aldosterone bursts even when daytime levels looked normal — meaning a single daytime blood test can miss the diagnosis, with surges strongest in single-gland disease. Reported in <em>Science Translational Medicine</em>; the authors stress larger studies are needed before clinical use, and the exact publication date is uncertain.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.sciencedaily.com/releases/2026/12/261203012630.htm">ScienceDaily</a> ·
+        <a href="https://topics.consensus.app/news/observational-study-finds-nocturnal-hormone-bursts-may-affect-aldosterone-levels-in-hypertension-evidence-review">Consensus evidence review</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>A new basal-ganglia brain cell type is a hotspot for schizophrenia risk genes</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">~late Nov 2026</span></div>
+      <p>An Allen Institute-led team built a cross-species cellular atlas of the basal ganglia (~25.5 million cells from humans, macaques and marmosets) and identified a rare striatal neuron (~1% of the region's main neurons) carrying both dopamine receptors — the target of most antipsychotics — and a serotonin receptor, in which schizophrenia and bipolar risk is significantly enriched. The link is statistical, not causal. Published in <em>Cell</em>.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.nationalgeographic.com/science/article/brain-cell-map-basal-ganglia-neuron-schizophrenia">National Geographic</a> ·
+        <a href="https://stemcell.ucsf.edu/news/scientists-create-landmark-cellular-atlas-of-one-of-the-brains-most-important-regions">UCSF</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 7. ECONOMY ============ -->
+<section class="cat" id="economy">
+  <h2>7 · Economy</h2>
+  <div class="sub">
+    <h3>M&amp;A — EU &gt; €100M · US/China &gt; $100M · Romania &gt; €1M</h3>
+    <article class="item">
+      <h4>Hershey to acquire BUILT Brands for $2.8B (US)</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <p>The Hershey Company agreed to buy Utah-based protein-bar maker BUILT Brands for $2.8 billion in cash, plus up to $400 million in performance-linked payments. The deal roughly quintuples Hershey's US protein-bar share (from ~2.3% to ~11.7%); closing is expected in Q1 2027 subject to regulatory approval.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.sec.gov/Archives/edgar/data/0000047111/000162828026076897/exhibit991-wonkapressrelea.htm">SEC (Hershey)</a> ·
+        <a href="https://www.utahbusiness.com/industry/2026/12/03/hershey-to-buy-utahs-built-brands-in-28-billion-deal/">Utah Business</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Core &amp; Main to buy Harrington Process Solutions for $2.05B (US)</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 3, 2026</span></div>
+      <p>Water-infrastructure distributor Core &amp; Main signed a definitive agreement to acquire Harrington Process Solutions from Bain Capital for $2.05 billion in cash, funded by cash on hand, ~$1.25B new debt and a $750M convertible preferred investment from CD&amp;R. Closing is expected in Q1 2027 pending antitrust clearance.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.sec.gov/Archives/edgar/data/0001856525/000119312526485974/d93295dex991.htm">SEC (Core &amp; Main)</a> ·
+        <a href="https://www.rttnews.com/3720253/core-main-to-acquire-harrington-process-solutions-for-2-05-bln-stock-up.aspx">RTT News</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>F5 to acquire Zenity for ~$700M (US / Israel)</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Signed Dec 3, disclosed Dec 4, 2026</span></div>
+      <p>Networking and security firm F5 entered a share purchase agreement to buy Israel-based AI-agent security company Zenity for roughly $700 million (plus retention equity). The agreement was signed Dec 3 and disclosed in an 8-K filed Dec 4; the deal is pending close.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://convergedigest.com/f5-to-acquire-zenity-for-700-million-ai-agent-security/">Converge Digest</a> ·
+        <a href="https://kalkine.com/news/announcements/f5-agrees-to-acquire-zenity-for-700-million">Kalkine</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>MatHolding to acquire 70% of Netafim for $1.2B (EU buyer)</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Dec 4, 2026</span></div>
+      <p>Spain-based MatHolding signed a definitive agreement to acquire a 70% stake in irrigation company Netafim from Mexico's Orbia, valuing the business at $1.2 billion. Closing is expected mid-2027, subject to regulatory approvals. Single primary trade source located, not yet cross-verified.</p>
+      <div class="sources"><span class="lbl">Source:</span>
+        <a href="https://www.growingproduce.com/production/irrigation/matholding-makes-deal-to-acquire-major-stake-in-netafim/">Growing Produce</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Apollo + CPP Investments to acquire Capital Power (~US$14.7B)</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Dec 6, 2026</span></div>
+      <p>A consortium led by Apollo Funds and CPP Investments agreed to buy Canadian power producer Capital Power in an all-cash deal valued at ~C$21 billion (US$14.7B) including debt. Target is Canadian; included because the lead buyer is US. One primary trade source located; headline figures not yet cross-checked against the company release.</p>
+      <div class="sources"><span class="lbl">Source:</span>
+        <a href="https://thetechcapital.com/apollo-and-cpp-investments-to-acquire-capital-power-in-15-billion-deal/">The Tech Capital</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>Romania: One United Properties buys Lake Tei land for One Tei Waterfront</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Dec 4–5, 2026</span></div>
+      <p>Bucharest-listed developer One United Properties agreed to buy a ~2.3-hectare (23,149 sqm) plot on Petricani 5A, Sector 2, by Lake Tei, for a planned residential project. This is a land/asset purchase rather than a corporate acquisition, and the transaction value was not disclosed.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.revistabiz.ro/one-united-properties-achizitioneaza-un-teren-de-23-hectare-pentru-dezvoltarea-one-tei-waterfront/">Revista Biz</a> ·
+        <a href="https://www.bursa.ro/piata-de-capital">Bursa</a>
+      </div>
+    </article>
+    <div class="none" style="margin-top:4px">China (&gt; $100M buyer/target): Nothing relevant in the last 24h.</div>
+    <div class="note">Also this week — regulatory clearances of previously announced deals (not new): Intesa Sanpaolo / Banca Monte dei Paschi (Italian clearance Dec 2); JD.com / CECONOMY €2.2B (EU conditional clearance); Sun Pharma / Organon $11.75B (EU approval).</div>
+  </div>
+</section>
+
+<!-- ============ 8. POLITICS ============ -->
+<section class="cat" id="politics">
+  <h2>8 · Politics</h2>
+
+  <div class="sub">
+    <h3>New appointments (EU, Romania, USA)</h3>
+    <article class="item">
+      <h4>Romania: Energy Minister Chisăliță resigns; PM Niculescu takes interim</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Dec 6, 2026</span></div>
+      <p>Energy Minister Dumitru Chisăliță resigned on December 6 — the first departure from the Luca Niculescu government (invested Oct 20). Prime Minister Niculescu will run the Energy Ministry on an interim basis until a successor is named; no replacement had been named as of reporting. The exit followed his recent proposal to cut electricity VAT from 21% to 11%.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.gds.ro/politica/2026-12-06/ministrul-energiei-si-a-dat-demisia/">GdS</a> ·
+        <a href="https://jurnalul.ro/stiri/observator/dumitru-chisalita-demisie-ministrul-energiei-luca-niculescu-interimat-1051375.html">Jurnalul</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>USA: Trump names Mike Waltz White House Press Secretary</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Announced Dec 4 (confirmed Dec 5), 2026</span></div>
+      <p>President Trump announced that UN Ambassador Mike Waltz will become White House Press Secretary, effective January 1, 2027. The post had been vacant since mid-October; Waltz leaves a Cabinet-level UN role, and no UN successor was named.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/">CBS News</a> ·
+        <a href="https://nbcpalmsprings.com/ca-us-and-world/2026/12/05/trump-names-mike-waltz-as-next-white-house-press-secretary">NBC Palm Springs</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>EU: ECB succession advancing (appointment pending)</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Decision pending Dec 17–18, 2026</span></div>
+      <p>EU ambassadors agreed a Council text recommending Pablo Hernández de Cos as next ECB President, with Laurence Boone and Markus Brunnermeier for the Executive Board, after Christine Lagarde said she will step down on Feb 7, 2027. The European Council is expected to make the formal appointment at its Dec 17–18 summit — so no appointment has yet been finalized.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://en.lb.ua/news/2026/11/26/51606_eu_ambassadors_agree_new_ecb.html">LB.ua</a> ·
+        <a href="https://www.marketscreener.com/news/eu-leaders-aim-to-appoint-new-ecb-chief-in-december-official-says-ce785fdfdc8ef420">MarketScreener</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="sub">
+    <h3>New laws adopted (Romania, EU, USA)</h3>
+    <article class="item">
+      <h4>USA: Trump signs the Bipartisan American Affordability and Jobs Act (H.R. 2347)</h4>
+      <div class="meta"><span class="badge v">Verified</span><span class="when">Signed Dec 3, 2026</span></div>
+      <p>President Trump signed a federal permitting-reform law streamlining requirements under NEPA, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act. It passed the Senate on Nov 19 and the House on Dec 1; one outlet dates the signing to Dec 4.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/">White House</a> ·
+        <a href="https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/">Energy-Storage.news</a>
+      </div>
+    </article>
+    <article class="item">
+      <h4>EU: definitive countervailing duty on certain Chinese tyres</h4>
+      <div class="meta"><span class="badge p">Partial</span><span class="when">Dated Dec 3, 2026</span></div>
+      <p>Commission Implementing Regulation (EU) 2026/2650 imposes a definitive countervailing duty on certain tyres imported from China, listed in the EUR-Lex L-series daily view. Also this week, Council Implementing Regulation (EU) 2026/2665 (dated Dec 1) concerns restrictive measures on serious human-rights violations.</p>
+      <div class="sources"><span class="lbl">Sources:</span>
+        <a href="https://eur-lex.europa.eu/oj/daily-view/L-series/default.html">EUR-Lex (L-series)</a> ·
+        <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2665">EUR-Lex 2026/2665</a>
+      </div>
+    </article>
+    <div class="none" style="margin-top:4px">Romania (Monitorul Oficial): Nothing relevant in the last 24h (no law published Dec 5–7 confirmed; news coverage can lag the Monitorul Oficial).</div>
+  </div>
+
+  <a class="toplink" href="#">↑ Back to top</a>
+</section>
+
+<footer>
+  <p><strong>Method &amp; caveats.</strong> Items marked <em>Verified</em> rest on two or more independent sources; <em>Partial</em> on a single credible source or an undisclosed figure; <em>Unverified</em> on a single, uncorroborated source. Some primary-source pages (e.g. certain journals and LinkedIn) could not be opened directly this session, so a number of science and personnel items were corroborated across independent secondary reports rather than the primary page, and are rated accordingly. Nothing here is fabricated: where no qualifying news existed in the window, the section says so.</p>
+  <p>Generated automatically on December 7, 2026 · <a class="archlink" href="arhiva/2026-12-07.html">This edition in the archive</a></p>
+</footer>
+
+</div>
+</body>
+</html>
