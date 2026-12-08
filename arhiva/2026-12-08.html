@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Personal daily news briefing for December 8, 2026 â dental, AI, technology, psychology, education, medicine, economy, politics.">
+<meta name="theme-color" content="#0f1419">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2238%22%20fill%3D%22%230f1419%22%2F%3E%3Ctext%20x%3D%2296%22%20y%3D%22130%22%20font-size%3D%22110%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%234a9eff%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<title>Daily Briefing â December 8, 2026</title>
+<style>
+  :root {
+    --bg: #0f1419;
+    --surface: #171f29;
+    --surface-2: #1e2834;
+    --border: #2a3744;
+    --text: #e4e9ef;
+    --muted: #9aa7b4;
+    --accent: #4a9eff;
+    --accent-dim: #2d5a8c;
+    --green: #3ecf8e;
+    --amber: #f0a84a;
+    --red: #e86b6b;
+    --maxw: 820px;
+  }
+  :root:not([data-theme="dark"]) {
+    @media (prefers-color-scheme: light) {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-2: #eef2f6;
+      --border: #d9e0e7;
+      --text: #1a2129;
+      --muted: #5c6b7a;
+      --accent: #1f6fd1;
+      --accent-dim: #9cc3ef;
+      --green: #1a8f5c;
+      --amber: #b5751a;
+      --red: #c23b3b;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #f4f6f8;
+    --surface: #ffffff;
+    --surface-2: #eef2f6;
+    --border: #d9e0e7;
+    --text: #1a2129;
+    --muted: #5c6b7a;
+    --accent: #1f6fd1;
+    --accent-dim: #9cc3ef;
+    --green: #1a8f5c;
+    --amber: #b5751a;
+    --red: #c23b3b;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 16px 64px; }
+  header.top {
+    padding: 36px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 8px;
+  }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 12px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2rem; line-height: 1.15; margin: .3em 0 .15em; }
+  .dateline { color: var(--muted); font-size: .95rem; }
+  .note {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--amber);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 20px 0;
+    font-size: .9rem;
+    color: var(--muted);
+  }
+  .note strong { color: var(--text); }
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin: 24px 0 8px;
+  }
+  nav.toc h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 0 0 12px; }
+  nav.toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; columns: 2; column-gap: 28px; }
+  nav.toc li { counter-increment: toc; margin: 6px 0; break-inside: avoid; }
+  nav.toc a { color: var(--text); text-decoration: none; display: inline-flex; align-items: baseline; gap: 8px; }
+  nav.toc a::before { content: counter(toc); color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; min-width: 1.2em; }
+  nav.toc a:hover { color: var(--accent); }
+  section.cat { margin-top: 40px; scroll-margin-top: 12px; }
+  section.cat > h2 {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--accent-dim);
+    padding-bottom: 8px;
+    margin-bottom: 4px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  section.cat > h2 .num { color: var(--accent); font-size: 1.1rem; font-weight: 700; }
+  h3.sub {
+    font-size: 1.02rem;
+    color: var(--accent);
+    margin: 26px 0 10px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+  article {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 12px 0;
+  }
+  article h4 { margin: 0 0 6px; font-size: 1.08rem; line-height: 1.3; }
+  article p { margin: 0 0 10px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: .82rem; }
+  .badge {
+    display: inline-block; padding: 2px 10px; border-radius: 999px;
+    font-weight: 700; font-size: .72rem; letter-spacing: .03em; text-transform: uppercase;
+    border: 1px solid;
+  }
+  .b-verified { color: var(--green); border-color: var(--green); background: color-mix(in srgb, var(--green) 12%, transparent); }
+  .b-partial { color: var(--amber); border-color: var(--amber); background: color-mix(in srgb, var(--amber) 12%, transparent); }
+  .b-unverified { color: var(--red); border-color: var(--red); background: color-mix(in srgb, var(--red) 12%, transparent); }
+  .date-tag { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .sources { margin-top: 2px; }
+  .sources a { color: var(--accent); text-decoration: none; word-break: break-word; margin-right: 12px; font-size: .82rem; }
+  .sources a:hover { text-decoration: underline; }
+  .empty { color: var(--muted); font-style: italic; padding: 10px 2px; }
+  .context { border-left: 3px solid var(--border); }
+  .context h4::after { content: " Â· context"; color: var(--muted); font-weight: 400; font-style: italic; font-size: .8rem; }
+  footer {
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: .85rem;
+  }
+  footer a { color: var(--accent); }
+  .toplink { display: inline-block; margin-top: 8px; font-size: .8rem; color: var(--muted); text-decoration: none; }
+  .toplink:hover { color: var(--accent); }
+  .controls { position: sticky; top: 0; z-index: 10; display: flex; justify-content: flex-end; gap: 8px; padding: 8px 0; background: linear-gradient(var(--bg) 70%, transparent); }
+  .controls button, .controls a.btn {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 5px 12px; font-size: .8rem; cursor: pointer; text-decoration: none;
+  }
+  .controls button:hover, .controls a.btn:hover { border-color: var(--accent); color: var(--accent); }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.6rem; }
+    nav.toc ol { columns: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="controls">
+    <a class="btn" href="../index.html">← Latest edition</a>
+    <button id="themeBtn" type="button" aria-label="Toggle theme">â Theme</button>
+  </div>
+
+  <header class="top" id="top">
+    <div class="kicker">Personal Daily Briefing</div>
+    <h1>Morning Briefing</h1>
+    <div class="dateline">Tuesday, December 8, 2026 Â· News verified from the last 24â48 hours</div>
+  </header>
+
+  <div class="note">
+    <strong>Editorial note.</strong> Every item is dated and carries a confidence level
+    (<span class="badge b-verified">Verified</span> = 2+ independent sources or a primary filing;
+    <span class="badge b-partial">Partial</span> = corroborated but with a gap;
+    <span class="badge b-unverified">Unverified</span> = single source).
+    Where nothing genuinely new appeared in the window, the section says so plainly rather than padding.
+    A few items of strong, closely-recent news (dated within the past week but just outside the strict 48-hour window) are included and clearly marked as <em>context</em>.
+    Note on sourcing: some dental trade sites and LinkedIn could not be opened directly this cycle due to network restrictions, so personnel-move dates could not be LinkedIn-confirmed.
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#dental">Dental</a></li>
+      <li><a href="#ai">Artificial Intelligence</a></li>
+      <li><a href="#tech">Technology</a></li>
+      <li><a href="#psych">Psychology</a></li>
+      <li><a href="#edu">Education</a></li>
+      <li><a href="#med">Medicine</a></li>
+      <li><a href="#econ">Economy</a></li>
+      <li><a href="#pol">Politics</a></li>
+    </ol>
+  </nav>
+
+  <!-- ================= 1. DENTAL ================= -->
+  <section class="cat" id="dental">
+    <h2><span class="num">01</span> Dental</h2>
+
+    <h3 class="sub">Medical discoveries</h3>
+    <p class="empty">Nothing relevant in the last 24h â no dentistry study dated Dec 6â8 surfaced.</p>
+    <article class="context">
+      <h4>Enamel-producing organoids move regrown-tooth research forward</h4>
+      <p>Research groups continue to report progress guiding human stem cells to form enamel-like mineralised tissue, and separately on growing tooth organoids in gelatine-based hydrogels. This is ongoing laboratory work, not a clinical breakthrough, and the exact late-2026 publication dates could not be confirmed this cycle.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">Late 2026 (date unconfirmed)</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.dentistrytoday.com/scientists-advance-efforts-to-regrow-teeth-with-enamel-producing-cells/">Dentistry Today</a>
+        <a href="https://www.eurekalert.org/news-releases/1152290">EurekAlert</a>
+        <a href="https://uk.dental-tribune.com/news/new-study-offers-advances-in-laboratory-grown-teeth/">Dental Tribune</a>
+      </div>
+    </article>
+
+    <h3 class="sub">New technologies (implants Â· scanners Â· software)</h3>
+    <p class="empty">Nothing relevant in the last 24h â no implant, scanner or software launch dated Dec 6â8 found. Recent context: SprintRay's "Foundation" wireless intraoral scanner (shipments cited Nov 2026) and Medit's "Real-Time Intelligence" scanner software remain the most recent notable items, both predating the window.</p>
+
+    <h3 class="sub">Clinic processes (call center Â· patient care Â· SOP)</h3>
+    <article>
+      <h4>Whistleblower suit against Aspen Dental alleges profit pressure endangered patients</h4>
+      <p>Dieter Burr, DMD, a former senior clinical director, filed a whistleblower lawsuit alleging that financial-performance pressure led to overbooking, unlicensed staff influencing treatment, and pushing implants and surgeries, and that he faced retaliation. Aspen Dental moved the case to federal court in Orlando, says it does not comment on pending litigation, and states it does not tolerate retaliation. The suit is a useful cautionary data-point on DSO clinical-governance and SOP design.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Dec 7, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://drbicuspid.com/dental-practice/legal-issues/article/16579793/dentist-sues-dso-over-alleged-questionable-practices">DrBicuspid</a>
+        <a href="https://www.beckersdental.com/dso-dpms/ex-aspen-dental-clinical-director-files-whistleblower-lawsuit/">Becker's Dental</a>
+      </div>
+    </article>
+    <p class="empty">On processes specifically, nothing new dated in-window. The active theme remains AI front-desk automation â AI voice receptionists and automated recall/follow-up for unscheduled treatment and overdue hygiene (e.g. Kairos Health, ~Nov 19) â but no such item is dated Dec 6â8.</p>
+
+    <h3 class="sub">Clinic sales &amp; acquisitions (Romania + global)</h3>
+    <article>
+      <h4>Aria Care Partners acquires SenovaCare's dental division</h4>
+      <p>Aria Care Partners acquired the dental division of SenovaCare, which provides mobile dentistry to long-term-care facilities. Financial terms were not disclosed. The item rests on a single trade outlet with no independent second source and no deal value, so treat it as provisional.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">Recent (exact date unconfirmed)</span>
+      </div>
+      <div class="sources">
+        <a href="https://beckersdental.com/dentists/aria-care-partners-acquires-senovacares-dental-division">Becker's Dental</a>
+      </div>
+    </article>
+    <article class="context">
+      <h4>2026 DSO deal backdrop</h4>
+      <p>For context, larger 2026 transactions (all predating this window) include Guardian Dentistry Partners' majority acquisition of Select Dental Management (+38 locations), Park Dental Partners' deal for Village Family Dental (up to $46M), a $170M recapitalisation of Lone Peak Dental Group, and Dental Care Alliance's >$1.1B debt reduction plus $95M new capital.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">Through Nov 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.beckersdental.com/dso-dpms/the-biggest-dso-acquisitions-in-2026/">Becker's Dental</a>
+        <a href="https://www.beneschlaw.com/wp-content/uploads/2026/11/DSO_OctoberNovember-2026-v2.pdf">Benesch DSO report</a>
+      </div>
+    </article>
+    <p class="empty"><strong>Romania:</strong> Nothing relevant in the last 24h â no Romanian dental-clinic M&amp;A found (only public equipment tenders, which are not acquisitions).</p>
+
+    <h3 class="sub">Key-people moves (leadership / doctors)</h3>
+    <p class="empty">Nothing relevant in the last 24h, and LinkedIn could not be checked this cycle to verify any move or its date. The most recent named move is the ADA's promotion of David Waldschmidt to Senior Vice President (~Nov 20, single-source, outside the window).</p>
+
+    <h3 class="sub">Lab processes &amp; technologies</h3>
+    <p class="empty">Nothing relevant in the last 24h â no dental-lab sector news dated Dec 6â8 surfaced.</p>
+
+    <h3 class="sub">Courses &amp; the English-language online market</h3>
+    <article class="context">
+      <h4>Market read: what English-language dental courses actually sell on</h4>
+      <p>No course <em>news</em> in the last 24h (catalogs are evergreen). The market read: English-language online dental CE sells primarily on clinical skill-gap topics with immediate chairside ROI â implantology (treatment planning, single-tooth placement, grafting, complications) and clear-aligner therapy lead, followed by CAD/CAM. The purchase driver is CE-credit accreditation. Dominant sales models are subscription / on-demand libraries (ADA model, 500+ hours) and free-funnel-to-paid module series (Dentsply Sirona Campus); paid certificates (University of Alberta ~$1,495, Harvard HSDM 1-year) anchor the premium tier.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">Evergreen market snapshot</span>
+      </div>
+      <div class="sources">
+        <a href="https://campus.dentsplysirona.com/en/p/course-series">Dentsply Sirona Campus</a>
+        <a href="https://www.ualberta.ca/en/school-of-dentistry/continuing-dental-education/orthodontics/clear-aligners.html">U. Alberta CDE</a>
+        <a href="https://www.ada.org/en/education-careers/continuing-education">ADA CE</a>
+      </div>
+    </article>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <!-- ================= 2. AI ================= -->
+  <section class="cat" id="ai">
+    <h2><span class="num">02</span> Artificial Intelligence</h2>
+
+    <h3 class="sub">News across domains</h3>
+    <article>
+      <h4>Eight tech giants back accelerated post-quantum cryptography migration</h4>
+      <p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed US-government guidance to adopt NIST post-quantum encryption standards and migrate as soon as possible. It accompanied a joint ONCD/NSA/CISA advisory saying recent AI-driven cryptographic findings pose no immediate, widespread threat. The statement set no binding deadline, though several signatories reportedly target 2029.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Dec 2, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.neowin.net/news/tech-giants-back-us-push-to-speed-up-post-quantum-encryption-switch/">Neowin</a>
+        <a href="https://www.govinfosecurity.com/tech-giants-unite-behind-us-post-quantum-push-a-33594">GovInfoSecurity</a>
+        <a href="https://aa.com.tr/en/americas/major-us-tech-firms-back-government-push-for-post-quantum-encryption/4146103">Anadolu Agency</a>
+      </div>
+    </article>
+    <article>
+      <h4>Nothing teases a screenless, AI-native device</h4>
+      <p>Carl Pei's Nothing is launching its first AI-native hardware â a standalone, screenless device described in teasers as an ambient/voice tool with a large "Talk" button. Several December roundups point to a December 8 unveiling, but name, price and specs remain unconfirmed and the exact date is reported rather than officially fixed.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">Unveiling slated Dec 8, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.indiatvnews.com/technology/news/nothing-confirms-december-8-launch-for-its-first-ai-native-device-what-to-expect-2026-11-20-1059961">India TV</a>
+        <a href="https://www.androidcentral.com/phones/nothing-phones/nothing-has-a-screenless-ai-device-its-ceo-teases-with-a-first-look">Android Central</a>
+      </div>
+    </article>
+    <article class="context">
+      <h4>Amazon launches "Ergo," its first open-weight model</h4>
+      <p>At AWS re:Invent, Amazon released Ergo, an open-weight mixture-of-experts model aimed at coding and agents, available on Amazon Bedrock and as a free download on Hugging Face, alongside a new Trainium3SR inference system. Performance claims are Amazon's own benchmarks. Dated Dec 1, just outside the window.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Dec 1, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system">GeekWire</a>
+        <a href="https://www.constellationr.com/insights/news/aws-enters-open-model-game-launch-ergo">Constellation Research</a>
+      </div>
+    </article>
+
+    <h3 class="sub">What could help a large dental clinic</h3>
+    <p class="empty">Nothing relevant in the last 24h on dental-specific AI. Market context (older): "AI-native" practice-management is the emerging operational pattern â AI agents running back-office tasks (Dion Health), clinical-AI suites built into the PMS (Curve Care+), and ambient voice capture for documentation. The practical near-term levers for a large clinic are front-office automation (scheduling, recall, patient messaging) and ambient clinical note-taking.</p>
+    <div class="sources" style="margin-top:0">
+      <a href="https://www.dionhealth.com/ai-dental-practice-operations">Dion Health</a>
+      <a href="https://venturebeat.com/business/how-ai-is-quietly-fixing-a-productivity-problem-in-dentistry">VentureBeat</a>
+    </div>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <!-- ================= 3. TECHNOLOGY ================= -->
+  <section class="cat" id="tech">
+    <h2><span class="num">03</span> Technology</h2>
+
+    <h3 class="sub">New patents &amp; product launches (global + Romania)</h3>
+    <article>
+      <h4>Romania: OSIM to roll out electronic patent filing</h4>
+      <p>Romania's State Office for Inventions and Trademarks (OSIM) announced a gradual roll-out of a web application for electronic filing of national invention patents, European patent applications, utility models and supplementary protection certificates, with login via the ROeID digital identity. OSIM's site lists online invention filing as due for implementation in December 2026; a firm go-live date was not given.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">~Dec 4, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://juridice.ro/874921/osim-implementeaza-aplicatia-pentru-depunerea-electronica-a-cererilor-in-domeniul-brevetelor-de-inventie.html">Juridice.ro</a>
+        <a href="https://www.osim.ro/">OSIM</a>
+      </div>
+    </article>
+    <article>
+      <h4>Global launch to watch: Nothing's AI-native hardware</h4>
+      <p>The week's headline consumer-hardware launch is Nothing's screenless AI device (see AI section), slated for December 8. Details remain officially unconfirmed.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">Dec 8, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.androidcentral.com/phones/nothing-phones/nothing-has-a-screenless-ai-device-its-ceo-teases-with-a-first-look">Android Central</a>
+        <a href="https://www.indiatvnews.com/technology/news/nothing-confirms-december-8-launch-for-its-first-ai-native-device-what-to-expect-2026-11-20-1059961">India TV</a>
+      </div>
+    </article>
+    <p class="empty">A weekly "most interesting new tech patents" roundup (Blue Origin, OpenAI, Meta, Google, Samsung, Sony, Toyota filings) circulated for the week of Dec 6, but the source page could not be opened and had no independent corroboration, so it is omitted as Unverified. No Romania-specific consumer tech product launch surfaced in-window.</p>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <!-- ================= 4. PSYCHOLOGY ================= -->
+  <section class="cat" id="psych">
+    <h2><span class="num">04</span> Psychology</h2>
+
+    <h3 class="sub">Adults â a finding related to DSM-5</h3>
+    <article>
+      <h4>A shared brain pattern underlies five DSM-5 disorders</h4>
+      <p>A brain-imaging study (Communications Biology, Li et al.) analysing scans from over 3,000 people reported a common disruption in how grey and white matter interact to process information, shared across five DSM-5 conditions â ADHD, autism spectrum disorder, bipolar disorder, major depression and schizophrenia spectrum. The pattern accounted for roughly a third of the variation in brain abnormalities across the five. It is a biological observation, not a diagnostic tool; the paper's primary text could not be opened directly, and a suggested astrocyte link is speculative.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">~Dec 1, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.sciencealert.com/five-different-psychiatric-disorders-share-one-hidden-brain-glitch-scans-reveal">ScienceAlert</a>
+        <a href="https://wisevoter.com/world/2026/12/01/shared-brain-pattern-five-psychiatric-disorders">Wisevoter</a>
+      </div>
+    </article>
+    <article class="context">
+      <h4>Largest genetic study of suicidal thoughts and behaviours</h4>
+      <p>A Mount Sinaiâled team (Psychiatric Genomics Consortium), publishing in Nature Genetics, pooled 54 cohorts and identified 77 genomic regions (59 new) linked to suicide risk, implicating emotion-regulation, stress-response and impulsivity pathways. Authors stress it does not change clinical care today. Related to DSM-5's Section III proposed "Suicidal Behavior Disorder." Dated Nov 27, outside the window.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Nov 27, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.mountsinai.org/about/newsroom/2026/largest-genetic-study-of-suicidal-thoughts-and-behaviors-identifies-77-genomic-regions-linked-to-suicide-risk">Mount Sinai</a>
+        <a href="https://www.eurekalert.org/news-releases/1153875">EurekAlert</a>
+      </div>
+    </article>
+
+    <h3 class="sub">Children â Andrei (b. 2020, ~6 y): the brain this year</h3>
+    <article>
+      <h4>What develops at six, and what to watch for</h4>
+      <p>Age six sits in early middle childhood, where the biggest gains are in social-emotional skills and higher-order reasoning rather than physical size. Children typically shift from magical toward more logical thinking: following multi-step rules, cooperating in play with a few peers for 20+ minutes, and beginning to self-regulate emotions â while often still carrying preschool fears (monsters, large animals). Over the coming year, watch for independent self-calming without screens, sustained attention for school tasks, early reading and number skills, peer friendships, and resilience around new fears; raise any concern at the well-child visit. (Official CDC/AAP milestone checklists stop at age 5, so age-6 guidance draws on pediatric health organisations.)</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Evergreen guidance</span>
+      </div>
+      <div class="sources">
+        <a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.ue5723">Kaiser Permanente</a>
+        <a href="https://sesameworkshop.org/resources/milestones-your-six-year-old/">Sesame Workshop</a>
+        <a href="https://www.healthychildren.org/English/family-life/Health-Management/Pages/Milestones-Matter.aspx">AAP HealthyChildren</a>
+      </div>
+    </article>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <!-- ================= 5. EDUCATION ================= -->
+  <section class="cat" id="edu">
+    <h2><span class="num">05</span> Education</h2>
+
+    <h3 class="sub">The next ~20 years vs. classical schooling</h3>
+    <article>
+      <h4>AI personalisation as a complement to â not a replacement for â classical schooling</h4>
+      <p>The most rigorous long-range framing is the OECD "Future of Education and Skills 2030" project (now moving toward "Education 2040"), whose Learning Compass argues the future centres on students building competencies and learning to navigate unfamiliar contexts, rather than on content delivery; its "Four Scenarios for the Future of Schooling" range from extended traditional schooling to deschooling. Near-term edtech forecasts predict mainstream adaptive learning and AI tutors, with credible voices framing AI as a complement to teachers. Specific vendor timelines and outcome percentages ("+30% outcomes," "AI replaces testing by 2030") are unsourced and should be read as speculation.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">OECD framework + 2026 forecasts</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.oecd.org/en/about/projects/future-of-education-and-skills-2030.html">OECD Education 2030</a>
+        <a href="https://www.oecd.org/en/topics/policy-issues/future-of-education-and-skills.html">OECD four scenarios</a>
+      </div>
+    </article>
+
+    <h3 class="sub">Educating a child of Andrei's age (~6 y)</h3>
+    <article>
+      <h4>Evidence-based guidance</h4>
+      <p>Converging guidance from pediatric and literacy bodies: prioritise print-based, interactive shared reading (generally better comprehension than passive screen viewing) and protect a dedicated reading time with books the child chooses; favour real-life hands-on play; and build independent self-regulation without relying on screens to soothe, which correlational research links to weaker emotional regulation later. On screen time, the AAP (ages 6â12) emphasises protecting sleep, movement, play and family time, favouring quality educational content with autoplay disabled, and applying the "what does this displace?" test â with common guidance capping non-educational screen use around two hours a day.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Evergreen guidance</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.readingrockets.org/topics/ed-tech-and-digital-media/articles/school-aged-children-and-screen-time-tips-parents">Reading Rockets</a>
+        <a href="https://www.childrenandscreens.org/learn-explore/research/the-children-and-screens-guide-for-child-development-and-media-use-middle-childhood-ages-6-11">Children &amp; Screens</a>
+        <a href="https://medicine.yale.edu/childstudy/news-article/screen-time-and-social-media-how-can-parents-help-kids-thrive-in-a-digital-world/">Yale Child Study</a>
+      </div>
+    </article>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <!-- ================= 6. MEDICINE ================= -->
+  <section class="cat" id="med">
+    <h2><span class="num">06</span> Medicine</h2>
+
+    <h3 class="sub">New discoveries &amp; firsts</h3>
+    <p class="empty">No strictly new (Dec 6â8) peer-reviewed first was verified this cycle. The strongest recent, well-sourced items from the prior ~two weeks follow, clearly dated.</p>
+    <article>
+      <h4>A brain "brake" on movement in ageing identified (in mice)</h4>
+      <p>University of Aberdeen researchers identified a brain circuit driving the age-related drop in physical activity: serotonin neurons in the dorsal raphe become overactive with age and suppress the dopamine signalling that creates the urge to move. Blocking this pathway restored youthful activity in old mice â more movement, more lean mass and grip strength, less fat. Mouse-only; relevance to humans is unproven.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Published in Metabolism, ~Nov 23, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.abdn.ac.uk/news/26562/">U. Aberdeen</a>
+        <a href="https://neurosciencenews.com/serotonin-aging-movement-32432/">Neuroscience News</a>
+        <a href="https://newatlas.com/fitness/neurological-brake-hampering-ability-to-exercise/">New Atlas</a>
+      </div>
+    </article>
+    <article>
+      <h4>FDA "breakthrough device" designation for xDRIVE pediatric cancer platform</h4>
+      <p>The FDA granted breakthrough-device designation to xDRIVE, which pairs genomic profiling with functional testing of 150+ approved drugs directly on a child's own cancer cells to guide treatment. Early results from roughly 100 children are described as promising; full outcomes are not yet published. Single-source so far â treat as provisional.</p>
+      <div class="meta">
+        <span class="badge b-unverified">Unverified</span>
+        <span class="date-tag">~Dec 5, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html">Medical Xpress</a>
+      </div>
+    </article>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <!-- ================= 7. ECONOMY ================= -->
+  <section class="cat" id="econ">
+    <h2><span class="num">07</span> Economy</h2>
+
+    <h3 class="sub">Acquisitions &amp; sales (&gt;â¬100M EU Â· &gt;$100M US/China Â· &gt;â¬1M Romania)</h3>
+    <article>
+      <h4>Ovintiv to acquire CSV Midstream Solutions â C$1.7B (~US$1.2B)</h4>
+      <p>Canadian producer Ovintiv agreed an all-cash deal to buy CSV Midstream Solutions from Northleaf Capital Partners-managed infrastructure funds, at a base price of C$1.7 billion (about US$1.2B). CSV operates natural-gas processing assets including the Resthaven facility, expanding Ovintiv's Montney and midstream position. Confirmed by Ovintiv's SEC Form 8-K.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Dec 7, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.sec.gov/Archives/edgar/data/0001792580/000095014226003215/eh260864030_8k.htm">SEC 8-K</a>
+        <a href="https://boereport.com/2026/12/07/boe-report-daily-wrap-ovintivs-1-7-billion-csv-midstream-acquisition-avenrock-expands-in-the-duvernay-and-major-u-s-shale-deal/">BOE Report</a>
+      </div>
+    </article>
+    <article>
+      <h4>BKV to acquire SM Energy's Eagle Ford assets â ~$2B</h4>
+      <p>US natural-gas and carbon-capture company BKV agreed to buy SM Energy's Eagle Ford (South Texas) assets, reported at about $2 billion, financing the cash consideration through a securities offering, proposed debt, and an enlarged $1.15B revolving facility. The SEC prospectus confirms the transaction and financing; the exact $2B figure comes from one news outlet.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-tag">~Dec 7, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.benzinga.com/m-a/26/12/63925850/bkv-buys-sm-energys-eagle-ford-assets-in-2-billion-deal">Benzinga</a>
+        <a href="https://www.sec.gov/Archives/edgar/data/0001838406/000110465926135018/tm2630122-1_424b2.htm">SEC 424B2</a>
+      </div>
+    </article>
+    <article class="context">
+      <h4>Larger deals just outside the window</h4>
+      <p>Targa Resources agreed to acquire Kinetik Holdings in a ~$13.3B cash-and-stock midstream deal (announced Nov 30, close expected Q1 2027), and Hershey agreed to buy protein-bar maker BUILT Brands for $2.8B cash, up to $3.2B with earnouts (announced Dec 3). Both are SEC-confirmed.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Nov 30 / Dec 3, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=targa+resources&type=8-K">Targa SEC filings</a>
+      </div>
+    </article>
+    <p class="empty"><strong>Romania (&gt;â¬1M):</strong> Nothing relevant in the last 24h â no Romanian acquisition announced within Dec 6â8. The Verizon/Fidium fibre "deal" (~$6â6.5B) circulating this week remains unconfirmed talks, not a signed agreement, and is omitted as Unverified.</p>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <!-- ================= 8. POLITICS ================= -->
+  <section class="cat" id="pol">
+    <h2><span class="num">08</span> Politics</h2>
+
+    <h3 class="sub">New leadership appointments (EU Â· Romania Â· US)</h3>
+    <article>
+      <h4>EU: Parliament committee endorses next ECB leadership</h4>
+      <p>On December 7 the European Parliament's ECON committee endorsed, in secret ballots, Spain's Pablo HernÃ¡ndez de Cos as next ECB President (succeeding Christine Lagarde, who leaves Feb 7, 2027), along with Laurence Boone and Markus Brunnermeier for the Executive Board. The committee vote is consultative; a full Parliament vote (~Dec 14) and formal European Council approval (~Dec 17â18) follow.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Dec 7, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://euperspectives.eu/2026/12/hernandez-de-cos-boone-brunnermeier-ecb-leadership-candidates/">EU Perspectives</a>
+        <a href="https://www.consilium.europa.eu/en/european-council/president/x-posts/2026-11-26-181000/">European Council</a>
+      </div>
+    </article>
+    <article>
+      <h4>Romania: Energy Minister resigns; PM takes interim</h4>
+      <p>On December 6, Energy Minister Dumitru ChisÄliÈÄ resigned after about 47 days in office, citing personal reasons; some outlets link it to a dispute over a state-secretary appointment. Prime Minister Luca Niculescu takes over the ministry on an interim basis, with no successor yet named. The resignation and interim are confirmed by multiple outlets; the stated cause is less firmly sourced.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Dec 6, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://stiriletransilvaniei.eu/2026/12/06/ministrul-energiei-dumitru-chisalita-a-demisionat-luca-niculescu-preia-interimatul/">Ètirile Transilvaniei</a>
+        <a href="https://www.observatorulph.ro/national/2806353-ministrul-energiei-a-demisionat-dupa-mai-putin-de-doua-luni-de-mandat-cine-preia-interimatul">Observatorul Prahovean</a>
+      </div>
+    </article>
+    <p class="empty"><strong>US:</strong> Nothing relevant in the last 24h â no new federal leadership appointment confirmed within Dec 6â8 (Dec 6 was a Sunday).</p>
+
+    <h3 class="sub">New laws adopted / taking effect (Romania Â· EU Â· US)</h3>
+    <article>
+      <h4>Romania: Law 220/2026 on electrical &amp; electronic waste takes effect</h4>
+      <p>Law 220/2026, amending the emergency ordinance on waste electrical and electronic equipment (WEEE), was published in Monitorul Oficial on December 4 and entered into force on Monday, December 7. It updates producers' financial responsibility for collection and recycling â including photovoltaic panels, with obligations depending on when equipment was placed on the market â and marking rules.</p>
+      <div class="meta">
+        <span class="badge b-verified">Verified</span>
+        <span class="date-tag">Published Dec 4 Â· effective Dec 7, 2026</span>
+      </div>
+      <div class="sources">
+        <a href="https://www.mediafax.ro/social/noi-reguli-pentru-deseurile-electrice-si-electronice-in-vigoare-de-luni-cine-plateste-pentru-colectarea-si-reciclarea-acestora-23855234">Mediafax</a>
+        <a href="https://observatornews.ro/eveniment/reguli-noi-pentru-reciclarea-deseurile-electrice-si-electronice-cine-va-plati-factura-674635.html">Observator</a>
+      </div>
+    </article>
+    <p class="empty"><strong>EU (EUR-Lex):</strong> Nothing relevant in the last 24h for newly adopted legislation within Dec 6â8. <br><strong>US (Federal Register / Congress):</strong> Nothing relevant in the last 24h â recent signings (H.R. 2347 permitting-reform act, Dec 3) fall just outside the window; federal hemp-derived THC restrictions take effect Dec 11.</p>
+
+    <a class="toplink" href="#top">â Back to top</a>
+  </section>
+
+  <footer>
+    <p>Compiled December 8, 2026. Each item was cross-checked against the sources linked above; confidence badges reflect how strongly each claim is corroborated. Summaries are written in-house from the sources, not copied.</p>
+    <p><a href="../index.html">← Latest edition</a> Â· Add to your iPhone Home Screen via Share â âAdd to Home Screen.â</p>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('themeBtn');
+    var root = document.documentElement;
+    try {
+      var saved = localStorage.getItem('briefing-theme');
+      if (saved) root.setAttribute('data-theme', saved);
+    } catch (e) {}
+    function current() {
+      var attr = root.getAttribute('data-theme');
+      if (attr) return attr;
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('briefing-theme', next); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
