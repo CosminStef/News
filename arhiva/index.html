@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="../manifest.json">
+<title>Briefing Archive</title>
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--line:#2a2f3a;--txt:#e8eaef;--muted:#9aa2b1;--accent:#6ea8fe;--radius:14px;}
+  @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f4f5f7;--panel:#fff;--line:#e2e5ea;--txt:#1a1d24;--muted:#5a6271;--accent:#1f5fd0;}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:17px;}
+  .wrap{max-width:680px;margin:0 auto;padding:28px 16px 80px;}
+  .kicker{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px;}
+  h1{font-size:26px;margin:6px 0 4px;}
+  p.sub{color:var(--muted);font-size:15px;margin:0 0 22px;}
+  ul{list-style:none;padding:0;margin:0;}
+  li{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin:10px 0;}
+  li a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;text-decoration:none;color:var(--txt);}
+  li a:hover{color:var(--accent);}
+  li .d{color:var(--muted);font-size:13px;}
+  .back{display:inline-block;margin-bottom:18px;color:var(--accent);text-decoration:none;font-size:14px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">← Today's briefing</a>
+  <div class="kicker">Daily Briefing</div>
+  <h1>Archive</h1>
+  <p class="sub">Past editions. The most recent is also live on the home page.</p>
+  <ul>
+    <li><a href="2026-12-12.html"><span>Saturday briefing</span><span class="d">12 December 2026</span></a></li>
+  </ul>
+</div>
+</body>
+</html>
