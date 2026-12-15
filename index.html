@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Daily personal briefing — Dental, AI, Tech, Psychology, Education, Medicine, Economy, Politics">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — December 15, 2026</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#ffffff; --text:#1a1f29; --muted:#5a6473;
+    --line:#e5e8ed; --accent:#2563eb; --accent-soft:#eaf0fe;
+    --v:#1a7f52; --v-bg:#e4f4ec; --p:#b4690e; --p-bg:#fbefdd; --u:#9aa0ab; --u-bg:#eef0f3;
+    --radius:14px; --maxw:860px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#0f1115; --card:#171a21; --text:#e6e9ef; --muted:#9aa3b2;
+      --line:#272c36; --accent:#6ea0ff; --accent-soft:#1b2436;
+      --v:#4cc38a; --v-bg:#133026; --p:#e0a24d; --p-bg:#33280f; --u:#7a828f; --u-bg:#20242c;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;font-size:17px;padding:0 16px;}
+  .wrap{max-width:var(--maxw);margin:0 auto;}
+  header{padding:30px 0 18px;border-bottom:1px solid var(--line);margin-bottom:8px;}
+  .kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;}
+  h1{font-size:30px;line-height:1.15;margin:8px 0 6px;font-weight:800;letter-spacing:-.02em;}
+  .date{color:var(--muted);font-size:15px;}
+  .intro{color:var(--muted);font-size:15px;margin-top:14px;background:var(--card);
+    border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px 18px;margin:18px 0 26px;}
+  nav.toc h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+    margin:0 0 10px;font-weight:700;}
+  nav.toc ol{margin:0;padding-left:20px;columns:2;column-gap:24px;}
+  @media (max-width:520px){nav.toc ol{columns:1}}
+  nav.toc li{margin:5px 0;break-inside:avoid;}
+  nav.toc a{color:var(--text);text-decoration:none;font-weight:600;font-size:15px;}
+  nav.toc a:hover{color:var(--accent);}
+  section{margin:0 0 34px;scroll-margin-top:16px;}
+  .cat-h{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--accent);
+    padding-bottom:6px;margin-bottom:4px;}
+  .cat-h h2{font-size:23px;margin:0;font-weight:800;letter-spacing:-.01em;}
+  .cat-num{font-size:14px;font-weight:800;color:var(--accent);background:var(--accent-soft);
+    border-radius:8px;padding:2px 8px;}
+  h3.sub{font-size:16px;margin:22px 0 10px;color:var(--muted);font-weight:700;
+    text-transform:uppercase;letter-spacing:.04em;}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 16px;margin:0 0 12px;}
+  .item h4{margin:0 0 7px;font-size:17.5px;font-weight:700;line-height:1.3;}
+  .item p{margin:0 0 9px;font-size:15.5px;}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;}
+  .badge{font-size:12px;font-weight:700;border-radius:20px;padding:2px 10px;white-space:nowrap;}
+  .b-v{background:var(--v-bg);color:var(--v);}
+  .b-p{background:var(--p-bg);color:var(--p);}
+  .b-u{background:var(--u-bg);color:var(--u);}
+  .tag-date{color:var(--muted);font-weight:600;}
+  .src{font-size:13px;}
+  .src a{color:var(--accent);text-decoration:none;}
+  .src a:hover{text-decoration:underline;}
+  .none{color:var(--muted);font-style:italic;font-size:15px;background:var(--card);
+    border:1px dashed var(--line);border-radius:var(--radius);padding:12px 16px;margin:0 0 12px;}
+  .note{font-size:13.5px;color:var(--muted);border-left:3px solid var(--line);
+    padding:2px 0 2px 12px;margin:10px 0;}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding:22px 0 40px;
+    color:var(--muted);font-size:13.5px;}
+  .toplink{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none;}
+  a.archive{display:inline-block;margin-top:6px;font-weight:700;color:var(--accent);text-decoration:none;}
+  .legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:12.5px;color:var(--muted);}
+  .legend span{display:inline-flex;align-items:center;gap:5px;}
+  .dot{width:9px;height:9px;border-radius:50%;display:inline-block;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Personal Briefing</div>
+  <h1>Daily Briefing</h1>
+  <div class="date">Monday, December 15, 2026</div>
+  <div class="intro">
+    Verified news from roughly the last 24–72 hours across eight areas. Each item carries a
+    confidence level and a source link. Summaries are written in my own words. Where nothing
+    new and verifiable surfaced for a sub-topic, that is stated plainly.
+    <div class="legend">
+      <span><span class="dot" style="background:var(--v)"></span> Verified — 2+ independent / primary sources</span>
+      <span><span class="dot" style="background:var(--p)"></span> Partial — single strong or mixed sourcing</span>
+      <span><span class="dot" style="background:var(--u)"></span> Unverified — single secondary source</span>
+    </div>
+    <a class="archive" href="arhiva/index.html">📁 Archive — past editions</a>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">Artificial Intelligence</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psychology">Psychology</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#medicine">Medicine</a></li>
+    <li><a href="#economy">Economy</a></li>
+    <li><a href="#politics">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ======================= 1. DENTAL ======================= -->
+<section id="dental">
+  <div class="cat-h"><span class="cat-num">1</span><h2>Dental</h2></div>
+
+  <h3 class="sub">Dental & medical discoveries</h3>
+  <div class="item">
+    <h4>Silver diamine fluoride stops early-childhood decay at twice the placebo rate</h4>
+    <p>A large NIH-funded randomized trial led by Margherita Fontana (University of Michigan),
+    enrolling 830 children aged 1–6 with severe early childhood caries, found that silver diamine
+    fluoride (SDF) arrested decay at more than double the rate seen with placebo. The result was
+    highlighted in NIH's 2026 research review, giving non-invasive caries control stronger clinical backing.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 9, 2026</span>
+      <span class="src">· <a href="https://dentistry.uiowa.edu/news/2026/12/iowa-researchers-featured-nihs-2026-research-highlights" target="_blank" rel="noopener">University of Iowa / NIH highlights</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">New technologies (implants, scanners, software)</h3>
+  <div class="none">Nothing new and verifiable in the last 24–72h. (Recent launches such as SprintRay's
+  Foundation scanner / ScanOS and DEXIS implant-workflow AI date to October 2026 and earlier, so they
+  are excluded as not current.)</div>
+
+  <h3 class="sub">Clinic processes (call center, patient care, SOP)</h3>
+  <div class="item">
+    <h4>Market context: AI "front-desk" agents move into scheduling and recall</h4>
+    <p>No single 24-hour announcement, but the clear 2026 trend is AI handling reception work: Planet DDS's
+    DentalOS adds a Scheduling Agent that works recall/waitlist/unscheduled-treatment lists and books directly
+    into the practice-management system, while platforms like Weave market AI receptionists for calls and
+    rescheduling. Reported no-show reductions (~20–30%) are vendor claims, not independent data.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">2026 trend</span>
+      <span class="src">· <a href="https://www.dentistrytoday.com/planet-dds-launches-dentalos-ai-agents/" target="_blank" rel="noopener">Dentistry Today</a> · <a href="https://www.getweave.com/ai-dental-clinic/" target="_blank" rel="noopener">Weave (vendor)</a></span>
+    </div>
+    <p class="note">Actionable for a clinic SOP: pilot an AI recall/no-show caller on a single list before any
+    diagnostic AI — operational ROI is faster and lower-risk than clinical AI.</p>
+  </div>
+
+  <h3 class="sub">Clinic sales / acquisitions (RO + global)</h3>
+  <div class="none">Nothing relevant in the last 24h. No Romanian or global dental-clinic transaction
+  was announced or closed in this window with confirmable terms.</div>
+
+  <h3 class="sub">Key-people migrations (leadership / doctors)</h3>
+  <div class="none">Nothing relevant in the last 24h. No verifiable leadership/clinician move with a
+  confirmable LinkedIn profile and date surfaced in this window.</div>
+
+  <h3 class="sub">Lab processes & technology</h3>
+  <div class="item">
+    <h4>Market context: 3D-printed zirconia still early vs. milling</h4>
+    <p>A 2026 Inside Dentistry review notes commercial printed dental zirconia relies almost entirely on
+    vat photopolymerization and still needs large, costly machines; milling remains the established route for
+    final restorations. Comparative studies of flexural strength and hardness (printed vs. milled) remain mixed —
+    printing is promising but not yet a drop-in replacement.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">2026 context</span>
+      <span class="src">· <a href="https://cdeworld.com/courses/23675-additively-manufactured-zirconia-in-restorative-dentistry" target="_blank" rel="noopener">CDEWorld / Inside Dentistry</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">Courses — opinion leaders, platforms & the English-language online market</h3>
+  <div class="item">
+    <h4>Market read: where English-language dental CE actually sells</h4>
+    <p>Supply follows revenue: commentary in the trade press argues online CE concentrates around topics that
+    generate product sales (implants, clear aligners, imaging, practice growth), while clinically urgent but
+    "unmonetizable" topics are under-served. Large anchors are Dentaltown (500+ online courses) and ADA CE;
+    university programs (Harvard HSDM, UFlorida) add credibility via ADA CERP accreditation.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">market analysis</span>
+      <span class="src">· <a href="https://www.dentaltown.com/blog/post/25592/the-ce-topics-dentists-are-quietly-asking-for-but-providers-arent-making" target="_blank" rel="noopener">Dentaltown</a> · <a href="https://www.ada.org/en/education/continuing-education" target="_blank" rel="noopener">ADA CE</a></span>
+    </div>
+    <p class="note">For selling English CE abroad: the proven-demand lanes are digital workflow/clear-aligner
+    cases, implant planning, and "practice management / growth for owners." Independent (non-vendor) content and
+    ADA CERP credit are the main trust signals buyers look for.</p>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<!-- ======================= 2. AI ======================= -->
+<section id="ai">
+  <div class="cat-h"><span class="cat-num">2</span><h2>Artificial Intelligence</h2></div>
+
+  <h3 class="sub">General news</h3>
+  <div class="item">
+    <h4>OpenAI releases GPT-6.3 Astra — native audio/video, "persistent mode"</h4>
+    <p>OpenAI launched GPT-6.3 Astra as its new flagship, rolling out in ChatGPT and Codex for paid tiers and via
+    API as <code>gpt-6.3-astra</code>. It is the first Astra model to process sound and motion directly, and adds
+    a "persistent mode" letting it work autonomously on long tasks. Pricing matches GPT-6.2 Astra ($8/$40 per
+    million input/output tokens); subscribers get ~3× the usage.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 11, 2026</span>
+      <span class="src">· <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI</a> · <a href="https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode" target="_blank" rel="noopener">VentureBeat</a></span>
+    </div>
+  </div>
+  <div class="item">
+    <h4>Google's Nano Banana 3 raises the bar on controllable image editing</h4>
+    <p>Google's latest image generation/editing model, Nano Banana 3, leads on precise local edits — changing one
+    object while the rest of the image stays fixed. Reported in a weekly AI roundup alongside Midjourney making V9
+    its default and new speech-to-text models from Google and Cohere.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">Dec 8, 2026</span>
+      <span class="src">· <a href="https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026" target="_blank" rel="noopener">BuildFastWithAI roundup</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">What could help a large dental clinic (market view)</h3>
+  <div class="item">
+    <h4>Operational AI first, diagnostic AI second</h4>
+    <p>For a large clinic the highest near-term leverage is operational: AI phone/reception agents that cut
+    missed calls and no-shows, automated recall and insurance/documentation workflows, and revenue-cycle tooling.
+    Radiograph-analysis AI (caries/bone-level detection) is maturing but benefits most from scale and standardized
+    imaging. Native multimodal models (like GPT-6.3 Astra's audio/video) make voice-driven intake and call QA
+    newly practical.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">market perspective</span>
+      <span class="src">· <a href="https://www.henryscheinone.com/insights/blogs/make-ai-the-backbone-of-your-practice/" target="_blank" rel="noopener">Henry Schein One</a></span>
+    </div>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<!-- ======================= 3. TECHNOLOGY ======================= -->
+<section id="tech">
+  <div class="cat-h"><span class="cat-num">3</span><h2>Technology</h2></div>
+
+  <h3 class="sub">Patents & launches — global</h3>
+  <div class="item">
+    <h4>USPTO now requires registration to use Patent Public Search</h4>
+    <p>As of December 4, 2026 the US Patent and Trademark Office requires a registered account to use its Patent
+    Public Search (PPUBS) tool, part of a broader move to protect public federal data. A WilmerHale/Lexology
+    PTAB-USPTO update (Dec 7) reports no new final patent rules in the period.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">effective Dec 4, 2026</span>
+      <span class="src">· <a href="https://www.wilmerhale.com/en/insights/client-alerts/20261207-ptab-uspto-update" target="_blank" rel="noopener">WilmerHale</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">Patents & launches — Romania</h3>
+  <div class="item">
+    <h4>Defence minister pushes Romanian tech start-ups toward direct EU funding</h4>
+    <p>On December 9, Defence Minister Oprea urged Romanian technology start-ups to develop solutions that can
+    draw funding directly from Brussels (EU defence/innovation instruments) rather than only national channels.
+    No specific product launch or patent grant was confirmed in Romania in this window.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">Dec 9, 2026</span>
+      <span class="src">· <a href="https://www.stiripesurse.ro/defmin-oprea-urges-technology-start-ups-to-come-up-with-solutions-to-access-funding-directly-from-brussels_3943290" target="_blank" rel="noopener">Știri pe surse</a></span>
+    </div>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<!-- ======================= 4. PSYCHOLOGY ======================= -->
+<section id="psychology">
+  <div class="cat-h"><span class="cat-num">4</span><h2>Psychology</h2></div>
+
+  <h3 class="sub">Adults — science-backed finding (relative to DSM-5)</h3>
+  <div class="item">
+    <h4>Anxiety diagnoses among young US adults rose sharply, 2020→2024</h4>
+    <p>A study in the <em>American Journal of Public Health</em> using national survey data found the share of
+    US adults aged 18–25 ever told they had an anxiety disorder (a DSM-5 category) rose from 17.9% to 23.4% over
+    four years. Odds were significantly higher among LGB respondents; authors point to possible lasting
+    pandemic-era effects.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 9, 2026</span>
+      <span class="src">· <a href="https://www.news-medical.net/news/20261209/Study-reveals-widening-anxiety-disparities-among-young-American-adults.aspx" target="_blank" rel="noopener">News-Medical (AJPH)</a></span>
+    </div>
+  </div>
+  <div class="item">
+    <h4>Global study: 18–25s show the weakest positive mental-health profile</h4>
+    <p>A cross-national study in <em>Social Indicators Research</em> covering 53,000+ people across 92 countries
+    found young adults (18–25) had the weakest positive mental-health indicators alongside high depression and
+    anxiety symptom rates — echoing the DSM-5-framed US trend above in a far larger sample.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">Dec 12–13, 2026</span>
+      <span class="src">· <a href="https://web.matrixnews.in/news/ppyarfhlx6qoc/global-study-finds-poor-mental-health-indicators-among-young-adults" target="_blank" rel="noopener">Matrix News (Social Indicators Research)</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">Children — what's developing in a ~6-year-old's brain (Andrei, b. 2020)</h3>
+  <div class="item">
+    <h4>Age 6: cause-and-effect reasoning sharpens; "magical thinking" fades</h4>
+    <p>Around six, the brain shifts toward logical reasoning: children grasp cause and effect more reliably, the
+    preschool-era magical thinking recedes, and they can usually state their age, count to ~10, read simple words,
+    and sound out unfamiliar ones. Major-muscle control and balance mature (catching a ball), and friends and
+    teachers start meeting emotional needs parents used to fill. Pace varies widely between children — ranges,
+    not strict targets.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified (developmental reference)</span>
+      <span class="src">· <a href="https://www.columbiadoctors.org/health-library/article/milestones-6-year-olds/" target="_blank" rel="noopener">Columbia Doctors</a> · <a href="https://www.healthlinkbc.ca/healthwise/milestones-6-year-olds" target="_blank" rel="noopener">HealthLink BC</a></span>
+    </div>
+    <p class="note">What to watch over the next year: persisting fears (monsters/dark) are normal; flag it with a
+    pediatrician if he struggles to meet language/reading milestones or has marked difficulty in specific school
+    subjects. Early concerns raised early get the best support (Sesame Workshop guidance).</p>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<!-- ======================= 5. EDUCATION ======================= -->
+<section id="education">
+  <div class="cat-h"><span class="cat-num">5</span><h2>Education</h2></div>
+
+  <h3 class="sub">Education over the next ~20 years vs. the classic school</h3>
+  <div class="item">
+    <h4>Consensus forecast: hybrid (AI + teacher), not replacement</h4>
+    <p>Across WEF, PwC and education-futures commentary, the dominant 20-year view is <em>augmentation</em>:
+    AI handles personalization, practice and feedback at scale while human teachers focus on mentorship,
+    motivation and social-emotional learning. The written essay is the clearest casualty — it blurred
+    learning-tool and assessment roles, and AI forces schools to split them (more oral, project and in-class
+    assessment). Adoption is already mainstream: a Feb 2026 Pew survey found 54% of US teens (13–17) had used
+    chatbots for schoolwork.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial (synthesis)</span>
+      <span class="src">· <a href="https://www.weforum.org/stories/education-and-skills/how-ai-and-human-teachers-can-collaborate-to-transform-education/" target="_blank" rel="noopener">World Economic Forum</a> · <a href="https://www.gettingsmart.com/podcast/ben-kornell-on/" target="_blank" rel="noopener">Getting Smart</a></span>
+    </div>
+    <p class="note">Cautionary data point: a U-Penn trial found students using ChatGPT solved 48% more practice
+    problems correctly but scored 17% <em>lower</em> on exams taken without the tool — unsupervised AI can
+    substitute for, rather than build, understanding.</p>
+  </div>
+
+  <h3 class="sub">Raising a child Andrei's age (b. 2020)</h3>
+  <div class="item">
+    <h4>What the developmental evidence points to at 6</h4>
+    <p>Lean into the logical-reasoning leap: explain the "why" behind rules, let him sound out words and read
+    aloud daily, and use real counting/number play. Protect unstructured and physical play (balance, ball skills),
+    keep routines predictable, and treat lingering fears as normal rather than dismissing them. Social learning
+    now runs heavily through peers and teachers, so model and coach turn-taking and naming feelings.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified (developmental reference)</span>
+      <span class="src">· <a href="https://sesameworkshop.org/resources/milestones-your-six-year-old/" target="_blank" rel="noopener">Sesame Workshop</a> · <a href="https://www.healthlinkbc.ca/healthwise/milestones-6-year-olds" target="_blank" rel="noopener">HealthLink BC</a></span>
+    </div>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<!-- ======================= 6. MEDICINE ======================= -->
+<section id="medicine">
+  <div class="cat-h"><span class="cat-num">6</span><h2>Medicine</h2></div>
+
+  <div class="item">
+    <h4>Pig-kidney recipient stays dialysis-free past one year — a transplant first</h4>
+    <p>Mass General Brigham and eGenesis reported that a 58-year-old woman became the first recipient of a
+    gene-edited porcine (pig) kidney to remain dialysis-free for more than a year — the longest sustained function
+    of a xenotransplanted kidney in a living person, a milestone for addressing the organ shortage.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">reported Dec 1, 2026</span>
+      <span class="src">· <a href="https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/december-1-2026-issue/kidney-xenotransplantation-reaches-two-major-clinical-milestones/" target="_blank" rel="noopener">American College of Surgeons</a></span>
+    </div>
+  </div>
+  <div class="item">
+    <h4>FDA approves first-ever treatment for primary PDC deficiency</h4>
+    <p>The FDA approved Kindosys (sodium dichloroacetate; Saol Therapeutics) as the first and only treatment for
+    primary pyruvate dehydrogenase complex deficiency, a rare life-threatening metabolic disease. Approval rested
+    on a randomized placebo-controlled trial plus natural-history and expanded-access data.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 11, 2026</span>
+      <span class="src">· <a href="https://www.ajmc.com/view/fda-oks-first-primary-pyruvate-dehydrogenase-complex-deficiency-drug" target="_blank" rel="noopener">AJMC</a> · <a href="https://www.pharmacytimes.com/view/fda-approves-sodium-dichloroacetate-as-first-treatment-for-primary-pdcd" target="_blank" rel="noopener">Pharmacy Times</a></span>
+    </div>
+  </div>
+  <div class="item">
+    <h4>First drug approved for relapsed primary CNS lymphoma</h4>
+    <p>The FDA granted accelerated approval to Velexbru (tirabrutinib) for adults with relapsed or refractory
+    primary central nervous system lymphoma — the first drug indicated for this aggressive brain cancer. Based on
+    a phase-2 trial, with a confirmatory phase-3 ongoing.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 3, 2026</span>
+      <span class="src">· <a href="https://thehill.com/policy/healthcare/6265019-fda-approval-lymphoma-drug/" target="_blank" rel="noopener">The Hill</a> · <a href="https://medicalxpress.com/news/2026-12-phase-trial-results-fda-brain.html" target="_blank" rel="noopener">MedicalXpress</a></span>
+    </div>
+  </div>
+  <div class="item">
+    <h4>Genome-informed test sharply outperforms standard pre-transplant leukemia screen</h4>
+    <p>At ASH 2026, NMDP and CIBMTR reported that a genome-informed measurable-residual-disease test predicted
+    first-year relapse with 97% sensitivity versus 31% for standard flow cytometry, in 255 adults before stem-cell
+    transplant. Promising but a single study — early evidence.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">Dec 12, 2026</span>
+      <span class="src">· <a href="https://globenewswire.com/news-release/2026/12/12/3420335/0/en/nmdp-and-cibmtr-advance-scientific-research-to-improve-and-personalize-blood-stem-cell-transplant-care-at-ash-2026.html" target="_blank" rel="noopener">NMDP / CIBMTR</a></span>
+    </div>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<!-- ======================= 7. ECONOMY ======================= -->
+<section id="economy">
+  <div class="cat-h"><span class="cat-num">7</span><h2>Economy</h2></div>
+  <p class="note">Thresholds applied: EU deals &gt; €100M · US/China &gt; $100M · Romania &gt; €1M.</p>
+
+  <h3 class="sub">Romania</h3>
+  <div class="item">
+    <h4>Get's Bet to buy Winvia's Romanian online-gambling business for €185.4M</h4>
+    <p>Romanian gambling group Get's Bet agreed to acquire the Romanian online operations of London-listed Winvia
+    Entertainment — including the Princess Casino brand — for €185.4M. Negotiations closed Friday Dec 11; completion
+    is expected in H1 2027, subject to regulatory approval.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 14, 2026</span>
+      <span class="src">· <a href="https://www.digi24.ro/stiri/economie/companii/grupul-gets-bet-achizitioneaza-un-important-business-de-gaming-online-din-romania-4078411" target="_blank" rel="noopener">Digi24</a> · <a href="https://www.fanatik.ro/gets-bet-lovitura-pe-piata-de-gaming-online-achizitie-spectaculoasa-de-peste-185-de-milioane-de-euro-21616431" target="_blank" rel="noopener">Fanatik</a></span>
+    </div>
+  </div>
+  <div class="item">
+    <h4>Tenaris completes €86M purchase of Artrom Steel Tubes (Slatina &amp; Reșița)</h4>
+    <p>Luxembourg-based Tenaris announced completion of its acquisition of Artrom Steel Tubes — a seamless-pipe
+    plant in Slatina and a steelworks in Reșița — for €86M on a cash-free, debt-free basis.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 8, 2026</span>
+      <span class="src">· <a href="https://adevarul.ro/economie/doua-uzine-din-romania-cumparate-cu-86-de-2577638.html" target="_blank" rel="noopener">Adevărul</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">European Union</h3>
+  <div class="item">
+    <h4>Italy clears Intesa Sanpaolo's ~€30.6bn takeover of Monte dei Paschi — with conditions</h4>
+    <p>Italy's antitrust authority conditionally approved Intesa Sanpaolo's acquisition of Monte dei Paschi di
+    Siena (bid launched June 2026 at ~€30.6bn). Intesa must divest numerous MPS branches (largely to Unipol) and
+    accept limits on its influence at Generali. The latest December development in Europe's largest current banking
+    deal.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 2, 2026</span>
+      <span class="src">· <a href="https://en.ilsole24ore.com/art/competition-authority-approves-conditions-for-the-mps-takeover-agreement-AJGTAJZC" target="_blank" rel="noopener">Il Sole 24 Ore</a> · <a href="https://www.pymnts.com/cpi-posts/italy-clears-intesas-monte-dei-paschi-takeover-with-strict-conditions/" target="_blank" rel="noopener">PYMNTS</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">United States / China</h3>
+  <div class="item">
+    <h4>Reported large-cap deals (needs primary confirmation)</h4>
+    <p>Deal trackers list several December transactions above threshold — including Samsung–Modexus Solutions
+    (~$14.5bn, agreement Dec 8), Verizon–Fidium fiber (~$6.5bn, Dec 7), and TPG/CPP–ParetoHealth (~$6.5bn). These
+    come from aggregators, not primary filings, so treat figures and status as provisional until confirmed against
+    company/SEC releases.</p>
+    <div class="meta">
+      <span class="badge b-u">Unverified</span>
+      <span class="tag-date">early Dec 2026</span>
+      <span class="src">· <a href="https://www.acquisitionsnews.com/top-mergers-and-acquisitions/december-2026" target="_blank" rel="noopener">AcquisitionsNews (tracker)</a></span>
+    </div>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<!-- ======================= 8. POLITICS ======================= -->
+<section id="politics">
+  <div class="cat-h"><span class="cat-num">8</span><h2>Politics</h2></div>
+
+  <h3 class="sub">New leadership appointments — EU</h3>
+  <div class="item">
+    <h4>Hernández de Cos set to lead the ECB; Boone and Brunnermeier to the board</h4>
+    <p>Pablo Hernández de Cos has been nominated to succeed Christine Lagarde as ECB President, with Cécile Boone
+    and Markus Brunnermeier slated for the Executive Board (replacing Schnabel and Lane). The European Parliament's
+    ECON committee endorsed all three on Dec 7; the European Council's final decision is expected in December.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">ECON vote Dec 7, 2026</span>
+      <span class="src">· <a href="https://euperspectives.eu/2026/12/hernandez-de-cos-boone-brunnermeier-ecb-leadership-candidates/" target="_blank" rel="noopener">EU Perspectives</a> · <a href="https://www.archyde.com/eu-leaders-nominate-spains-hernandez-de-cos-as-next-ecb-president-to-succeed-lagarde/" target="_blank" rel="noopener">Archyde</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">New leadership appointments — Romania</h3>
+  <div class="item">
+    <h4>Presidential decree appoints a new government member; new Constanța sub-prefect</h4>
+    <p>The Official Gazette (Dec 11) published Presidential Decree 937/2026 appointing a member of the Government,
+    plus prime-ministerial decisions on appointments/dismissals; a Dec 10 government decision (1016/2026) named
+    Lucian Chitic as sub-prefect of Constanța county.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">Dec 10–11, 2026</span>
+      <span class="src">· <a href="https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-11-decembrie-2026/" target="_blank" rel="noopener">Ghidul Legal (Monitorul Oficial roundup)</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">New leadership appointments — USA</h3>
+  <div class="item">
+    <h4>Senate confirms Trump's 300th federal judge amid a year-end push</h4>
+    <p>The Senate confirmed President Trump's 300th federal judicial nominee in early December and kept advancing
+    district-court picks (e.g., Scott Pemberton, N.D. Oklahoma, Dec 8) as Republicans race to confirm judges before
+    chamber control shifts in January.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 2–8, 2026</span>
+      <span class="src">· <a href="https://yournews.com/2026/12/02/7291987/senate-confirms-trumps-300th-federal-judicial-nominee-marking-major-milestone/" target="_blank" rel="noopener">YourNews</a> · <a href="https://www.dailypress.senate.gov/tuesday-december-8-2026/" target="_blank" rel="noopener">US Senate Daily Press</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">New laws being adopted / taking effect — Romania</h3>
+  <div class="item">
+    <h4>No new laws in the Official Gazette this period — only orders &amp; appointments</h4>
+    <p>Monitorul Oficial roundups for Dec 1–14 report no new laws, ordinances or emergency ordinances adopted.
+    Activity was limited to ministerial orders (FIDELIS bonds and digital grants on Dec 14; e-MOVE RO and medicines
+    on Dec 11) and the appointments above.</p>
+    <div class="meta">
+      <span class="badge b-p">Partial</span>
+      <span class="tag-date">Dec 1–14, 2026</span>
+      <span class="src">· <a href="https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-14-decembrie-2026/" target="_blank" rel="noopener">Ghidul Legal (Dec 14)</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">New laws being adopted / taking effect — EU</h3>
+  <div class="item">
+    <h4>New EU pharmaceutical legislation enters into force Dec 23</h4>
+    <p>The overhauled EU pharmaceutical package — Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 — was
+    published in the Official Journal on Dec 3 and enters into force on Dec 23, 2026. Most provisions apply later,
+    but some (e.g., the antimicrobial-resistance transferable data-exclusivity voucher) apply from day one.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">in force Dec 23, 2026</span>
+      <span class="src">· <a href="https://www.lexology.com/library/detail.aspx?g=5e1a3415-c13b-4645-8a5a-29ec6168b2aa" target="_blank" rel="noopener">Lexology</a> · <a href="https://www.pharmavibes.co.uk/2026/12/10/new-eu-pharmaceutical-legislation-adopted/" target="_blank" rel="noopener">Pharmavibes</a></span>
+    </div>
+  </div>
+
+  <h3 class="sub">New laws being adopted / taking effect — USA</h3>
+  <div class="item">
+    <h4>Permitting-reform bill signed; six more House bills become law; rules take effect</h4>
+    <p>President Trump signed H.R. 2347 (Dec 3), a permitting-reform measure streamlining NEPA-based federal
+    review, and six further House bills on Dec 9 (H.R. 973, 1190, 2478, 5235, 9496, 1155). Separately, new federal
+    hemp-product restrictions took effect Dec 11 and a salt-substitute flexibility rule plus an EPA Clean Water Act
+    rule took effect Dec 14.</p>
+    <div class="meta">
+      <span class="badge b-v">Verified</span>
+      <span class="tag-date">Dec 3–14, 2026</span>
+      <span class="src">· <a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/" target="_blank" rel="noopener">White House (H.R. 2347)</a> · <a href="https://newsweek.com/us-laws-taking-effect-december-2026-12769956" target="_blank" rel="noopener">Newsweek</a></span>
+    </div>
+  </div>
+</section>
+<a class="toplink" href="#">↑ Top</a>
+
+<footer>
+  <p><strong>Daily Briefing · December 15, 2026.</strong> Compiled from public web sources in the ~24–72h window.
+  Each item is dated and labeled by confidence; summaries are original paraphrase (no source text copied).
+  Confidence reflects source independence, not endorsement — verify anything you act on against the primary source.</p>
+  <p><a class="archive" href="arhiva/index.html">📁 Browse the archive</a></p>
+</footer>
+</div>
+</body>
+</html>

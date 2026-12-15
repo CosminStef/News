@@ -1,0 +1,11 @@
+{
+  "name": "Daily Briefing",
+  "short_name": "Briefing",
+  "description": "Personal daily news briefing — Dental, AI, Tech, Psychology, Education, Medicine, Economy, Politics",
+  "display": "standalone",
+  "start_url": ".",
+  "scope": ".",
+  "background_color": "#0f1115",
+  "theme_color": "#2563eb",
+  "orientation": "portrait"
+}
