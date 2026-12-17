@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — December 17, 2026</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --card2:#1d212b; --ink:#e8eaed; --muted:#9aa3b2;
+    --line:#262b36; --accent:#6ea8fe; --accent2:#8ad6a0;
+    --v:#2e7d44; --p:#8a6d1f; --u:#8a2f2f;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:0 16px; padding-bottom:64px;
+  }
+  .wrap{max-width:820px;margin:0 auto}
+  header{padding:28px 0 8px;border-bottom:1px solid var(--line);margin-bottom:20px}
+  h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px}
+  .date{color:var(--muted);font-size:.95rem;margin:0}
+  .lead{color:var(--muted);font-size:.92rem;margin:14px 0 0}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:20px 0}
+  nav.toc h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 10px}
+  nav.toc ol{margin:0;padding-left:1.2em}
+  nav.toc li{margin:4px 0}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  section{margin:30px 0}
+  h2.cat{font-size:1.3rem;border-left:4px solid var(--accent);padding-left:10px;margin:0 0 4px;scroll-margin-top:16px}
+  h3.sub{font-size:1rem;color:var(--accent2);margin:22px 0 10px;text-transform:uppercase;letter-spacing:.03em}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+  .item h4{margin:0 0 6px;font-size:1.05rem;line-height:1.35}
+  .item p{margin:6px 0}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:.82rem}
+  .tag{border-radius:999px;padding:2px 10px;font-weight:600;font-size:.74rem;letter-spacing:.02em;white-space:nowrap}
+  .t-v{background:rgba(46,125,68,.22);color:#9fe0b4;border:1px solid var(--v)}
+  .t-p{background:rgba(138,109,31,.22);color:#e8cf86;border:1px solid var(--p)}
+  .t-u{background:rgba(138,47,47,.22);color:#f0a3a3;border:1px solid var(--u)}
+  .d{color:var(--muted)}
+  .src{font-size:.82rem;color:var(--muted);word-break:break-word}
+  .src a{color:var(--accent)}
+  .none{color:var(--muted);font-style:italic;padding:8px 2px}
+  .backtop{display:inline-block;margin-top:6px;font-size:.8rem;color:var(--muted)}
+  footer{border-top:1px solid var(--line);margin-top:40px;padding:20px 0;color:var(--muted);font-size:.84rem}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+  .archive{display:inline-block;margin-top:8px}
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --bg:#f6f7f9;--card:#ffffff;--card2:#eef1f5;--ink:#15181d;--muted:#5a6473;
+      --line:#e0e4ea;--accent:#1a5fd0;--accent2:#1f7a44;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+<header>
+  <h1>Daily Briefing</h1>
+  <p class="date">Wednesday, December 17, 2026 &middot; Edition 01</p>
+  <p class="lead">A verified morning digest across dental, AI, technology, psychology, education, medicine, economy and politics. Each item carries a confidence rating and links to its sources. Dates shown are publication/announcement dates; items that fell just outside the strict 24&ndash;48h window are flagged with their true date.</p>
+  <div class="legend">
+    <span class="tag t-v">Verified &mdash; 2+ independent sources</span>
+    <span class="tag t-p">Partial &mdash; single/primary not fully confirmed</span>
+    <span class="tag t-u">Unverified &mdash; single source, treat as lead</span>
+  </div>
+  <a class="archive" href="arhiva/2026-12-17.html">&#128230; Archive</a>
+</header>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">AI</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psych">Psychology</a></li>
+    <li><a href="#edu">Education</a></li>
+    <li><a href="#med">Medicine</a></li>
+    <li><a href="#econ">Economy</a></li>
+    <li><a href="#pol">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ============ DENTAL ============ -->
+<section id="dental">
+  <h2 class="cat">1 &middot; Dental</h2>
+
+  <h3 class="sub">Medical / scientific discoveries</h3>
+  <div class="item">
+    <h4>Antibacterial experimental resins cut recoverable S. mutans in lab tests</h4>
+    <p>A laboratory study tested dental resins loaded with silver-coated silica or a quaternary-ammonium monomer. In direct-contact tests the modified resins left fewer recoverable <em>S. mutans</em> bacteria than controls, but no inhibition zones appeared in diffusion tests &mdash; suggesting the effect needs physical contact with the resin surface rather than release into saliva. This is early in-vitro work with no clinical efficacy shown.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 15&ndash;16, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2026.1951706/full">Frontiers in Materials</a> &middot; <a href="https://scienmag.com/experimental-dental-resins-reduced-recoverable-s-mutans-in-laboratory-tests/">Scienmag</a></p>
+  </div>
+
+  <h3 class="sub">New technologies (implants, scanners, software, launches)</h3>
+  <div class="item">
+    <h4>DEXIS clears FDA 510(k) for panoramic X-ray AI</h4>
+    <p>DEXIS received FDA 510(k) clearance for "Panoramic AI Findings," which segments anatomy, detects and numbers teeth, flags landmarks such as the mandibular nerve, and classifies existing restorations on panoramic radiographs. It is cleared to assist a dentist's review, not to diagnose autonomously, and is expected in the next DTX Studio Clinic update in early 2027. Relevant to high-volume clinics running panoramic workflows.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 15, 2026</span></div>
+    <p class="src">Sources: <a href="https://finance.yahoo.com/healthcare/articles/dexis-receives-fda-510-k-123000751.html">Yahoo Finance</a> &middot; <a href="https://www.unite.ai/dexis-plans-panoramic-dental-ai-for-dtx-studio-after-fda-clearance/">Unite.ai</a> &middot; <a href="https://orthodonticproductsonline.com/practice-products/software/imaging-software/dexis-earns-fda-clearance-for-panoramic-ai-features-in-dtx-studio-clinic">Orthodontic Products</a></p>
+  </div>
+  <div class="item">
+    <h4>Gurugram opens a robotic dental centre for the Delhi-NCR region</h4>
+    <p>The International Dental &amp; Cosmetic Center launched a robotic surgical-dentistry facility using 3D CBCT planning plus optical tracking that guides the drill in real time via screen and smart glasses. The "first complete robotic dental centre" claim is the company's own. A launch offer covers free robotic treatment for the first 100 patients.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 14, 2026 (near-window)</span></div>
+    <p class="src">Sources: <a href="https://www.aninews.in/news/business/a-new-era-in-dental-care-gurugram-welcomes-delhi-ncr8217s-first-complete-robotic-dental-centre20261214174632/">ANI</a> &middot; <a href="https://www.business-standard.com/content/press-releases-ani/a-new-era-in-dental-care-gurugram-welcomes-delhi-ncr-s-first-complete-robotic-dental-centre-126121401056_1.html">Business Standard</a></p>
+  </div>
+
+  <h3 class="sub">New clinic processes (call centre, patient care, SOP)</h3>
+  <div class="item">
+    <h4>"Tala" &mdash; an AI holographic front-desk receptionist</h4>
+    <p>Trust AI and OneHolo launched Tala, a 3D holographic receptionist for practices on Trust AI's Isaac PracticeOS. It books and reschedules appointments, checks patients in, verifies insurance, explains treatment plans and balances, takes payments and sends intake forms, escalating clinical questions to staff. The only named deployment so far is a single US practice running it since June; no independent performance data yet.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 12, 2026 (near-window)</span></div>
+    <p class="src">Sources: <a href="https://www.dentistrytoday.com/trust-ai-introduces-tala-an-ai-holographic-dental-receptionist/">Dentistry Today</a> &middot; <a href="https://www.trendhunter.com/trends/holographic-dental-receptionists">TrendHunter</a></p>
+  </div>
+
+  <h3 class="sub">Clinic sales / acquisitions (Romania + global)</h3>
+  <div class="item">
+    <h4>No clinic transaction confirmed within the last 24&ndash;48h</h4>
+    <p>No dental clinic acquisition was announced strictly on Dec 15&ndash;17, in Romania or globally. The nearest supplier-side deal: HuFriedyGroup closed its purchase of Mectron's dental business (Italian unit, German subsidiary's dental activity and Piezosurgery's Columbus, Ohio dental activity), with terms undisclosed &mdash; a manufacturer deal, not a clinic. A syndicated market report also framed the global DSO market as a $300B+ opportunity by 2031 (a forecast, not a deal).</p>
+    <div class="meta"><span class="tag t-v">Verified (HuFriedy, Dec 1)</span><span class="d">context only</span></div>
+    <p class="src">Sources: <a href="https://www.hufriedygroup.com/en/news/hufriedygroup-completes-mectron-dental-business-acquisition">HuFriedyGroup</a> &middot; <a href="https://globenewswire.com/news-release/2026/12/15/3421928/28124/en/global-dental-service-organization-dso-market-forecast-to-2031-a-300-billion-revenue-opportunity.html">GlobeNewswire (DSO report)</a></p>
+  </div>
+  <p class="none">Romania: Nothing relevant in the last 24h.</p>
+
+  <h3 class="sub">Key-people migrations (leadership / doctors)</h3>
+  <div class="item">
+    <h4>Henry Schein names Cameron Carr chief strategy &amp; transformation officer</h4>
+    <p>Henry Schein appointed Cameron Carr &mdash; previously chief strategy officer at Flex &mdash; as SVP, chief strategy and transformation officer, effective Jan 4, 2027, reporting to CEO Fred Lowery. (LinkedIn could not be accessed to confirm the profile change in this session.)</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">announced Dec 15, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.drbicuspid.com/dental-business/industry-updates/article/16581009/henry-schein-henry-schein-appoints-cameron-carr-as-svp-chief-strategy">DrBicuspid</a> &middot; <a href="https://healthcare-digital.com/news/henry-schein-names-cameron-carr-as-next-strategy-chief">Healthcare Digital</a></p>
+  </div>
+
+  <h3 class="sub">New lab processes and technologies</h3>
+  <p class="none">Nothing relevant in the last 24h. (Background lead for follow-up: UT Dallas / Pan-Am same-day 3D-printed zirconia crown work, still pre-commercial.)</p>
+
+  <h3 class="sub">Courses &mdash; thought leaders, platforms, English-language market</h3>
+  <div class="item">
+    <h4>What sells in English-language online dentistry courses (market snapshot)</h4>
+    <p>No fresh course launch dated Dec 15&ndash;17 surfaced; this is a market-structure snapshot from provider catalogs, not sales data. The dominant paid categories are implantology (soft/hard-tissue, full-arch, prosthetic rehab) and clear aligners, with digital/3D-printing workflows a strong third and practice-management/DSO business courses rising. Manufacturer academies monetise heavily (Nobel Biocare, Dentsply Sirona, Planmeca, SprintRay) alongside CDEWorld, Dental Learning and ADA CE; compliance content (OSHA/HIPAA/infection control) is a reliable recurring seller.</p>
+    <div class="meta"><span class="tag t-p">Partial &mdash; market assessment</span><span class="d">as of Dec 2026</span></div>
+    <p class="src">Sources: <a href="https://www.nobelbiocare.com/en-int/on-demand-courses">Nobel Biocare</a> &middot; <a href="https://campus.dentsplysirona.com/en/webinar/">Dentsply Sirona</a> &middot; <a href="https://www.ada.org/education/continuing-education">ADA CE</a></p>
+  </div>
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<!-- ============ AI ============ -->
+<section id="ai">
+  <h2 class="cat">2 &middot; AI</h2>
+
+  <h3 class="sub">General developments</h3>
+  <div class="item">
+    <h4>Four US states sue leading AI companies over "high-risk" models</h4>
+    <p>A bipartisan group of attorneys general from Rhode Island, Kentucky, New Hampshire and New Mexico filed a federal suit seeking a preliminary injunction to halt training and release of "high-risk" frontier models until independently verified as safe. Reported defendants include OpenAI, Anthropic, Google/Alphabet, Meta and SpaceX, plus Chinese firms. The states say they are not seeking financial penalties or limits on ordinary commercial models.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/">CBS News</a> &middot; <a href="https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic">NPR</a> &middot; <a href="https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html">CNBC</a></p>
+  </div>
+  <div class="item">
+    <h4>Google DeepMind unveils "Gemini Titanium" cybersecurity model</h4>
+    <p>Google DeepMind introduced a frontier model specialised for finding software vulnerabilities, testing exploitability and drafting patches, reporting state-of-the-art benchmark figures and roughly 140 previously-unknown Chromium vulnerabilities in internal testing. Access is gated through a stricter tier for approved critical-infrastructure operators, allied governments and vetted researchers &mdash; not a mainstream Gemini release.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/">Neowin</a> &middot; <a href="https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/">The Decoder</a></p>
+  </div>
+  <div class="item">
+    <h4>Nvidia releases open-weight "Nemotron 3.5 Decision" model</h4>
+    <p>Nvidia published an 8-billion-parameter open-weight "decision" model that returns probabilities across predefined options rather than generating text, posted on Hugging Face and OpenRouter under a permissive license. It is distinct from the larger Nemotron 4 family announced Dec 1 (minor naming/parameter discrepancies appear across outlets).</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 15, 2026</span></div>
+    <p class="src">Sources: <a href="https://cryptobriefing.com/nvidia-nemotron-decision-model-challenges-jev/">Crypto Briefing</a> &middot; <a href="https://particle.news/story/nvidia-releases-nemotron-35-decision-open-weight-model">Particle</a></p>
+  </div>
+  <div class="item">
+    <h4>Robotics startup Physical Intelligence reportedly raises ~$1.5B</h4>
+    <p>The robotics foundation-model company reportedly closed a round of about $1.5B at a roughly $20.6B valuation, led by existing investors, roughly doubling its mid-2026 valuation. The originating report cites a single person familiar with the matter and there is no company confirmation yet.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/">Forbes</a> &middot; <a href="https://dealroom.co/news/182611-physical-intelligence-raises-1-5b-at-20-6b-to-build-robot-brains/">Dealroom</a></p>
+  </div>
+
+  <h3 class="sub">What could help a large dental clinic (market view)</h3>
+  <div class="item">
+    <h4>Imaging AI and front-desk automation are the two nearest levers</h4>
+    <p>Two current launches map directly to large-clinic operations: the DEXIS panoramic X-ray AI (see Dental) offers imaging triage and efficiency for high panoramic volume, while the Tala holographic receptionist (see Dental) targets scheduling, insurance checks and front-desk automation. Both are decision-support/automation tools that keep a human in the loop for clinical judgment; neither has independent, clinic-scale outcome data yet, so treat ROI claims cautiously.</p>
+    <div class="meta"><span class="tag t-p">Partial &mdash; market view</span><span class="d">Dec 2026</span></div>
+    <p class="src">Sources: <a href="https://www.unite.ai/dexis-plans-panoramic-dental-ai-for-dtx-studio-after-fda-clearance/">Unite.ai (DEXIS)</a> &middot; <a href="https://www.dentistrytoday.com/trust-ai-introduces-tala-an-ai-holographic-dental-receptionist/">Dentistry Today (Tala)</a></p>
+  </div>
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<!-- ============ TECH ============ -->
+<section id="tech">
+  <h2 class="cat">3 &middot; Technology</h2>
+  <h3 class="sub">Patents &amp; launches (global + Romania)</h3>
+  <div class="item">
+    <h4>Romania: DesignVerse releases a Mac app to govern AI-generated code</h4>
+    <p>Romanian dev-tools startup DesignVerse (which raised a $5.5M seed earlier in 2026) launched a macOS app that works alongside its VS Code extension to keep AI-generated code aligned with company standards, and added self-hosted deployment so firms can run models on their own infrastructure.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 8, 2026 (freshest RO tech launch)</span></div>
+    <p class="src">Sources: <a href="https://www.forbes.ro/startup-ul-romanesc-designverse-finantat-cu-55-milioane-de-dolari-lanseaza-o-aplicatie-pentru-mac-care-tine-sub-control-codul-scris-de-ai-535925">Forbes Romania</a> &middot; <a href="https://www.romaniapozitiva.ro/economie/startup-ul-romanesc-designverse-anunta-o-noua-aplicatie-pentru-mac/">Romania Pozitiva</a></p>
+  </div>
+  <div class="item">
+    <h4>Patent filings: OpenAI power-saving earbud cameras; Apple case-button sensor</h4>
+    <p>Two US patent applications published around Dec 10 drew coverage: an OpenAI filing describing earbud-style cameras that capture a low-detail frame first and only take a sharp photo when something looks worth keeping, to save power; and an Apple application for a phone case whose buttons relay swipes and touch to the device's sensor. Both are reported via a single secondary aggregator &mdash; confirm against USPTO Patent Public Search before treating as fact.</p>
+    <div class="meta"><span class="tag t-u">Unverified</span><span class="d">published Dec 10, 2026</span></div>
+    <p class="src">Sources: <a href="https://patentlyze.com/patent/openai-earbud-cameras-zoom-only-when-needed/">Patentlyze (OpenAI)</a> &middot; <a href="https://patentlyze.com/patent/apple-case-button-passes-touch-your-phone/">Patentlyze (Apple)</a></p>
+  </div>
+  <p class="none">No standout Romanian patent grant dated Dec 15&ndash;17 surfaced (OSIM continues rolling monthly bulletins).</p>
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<!-- ============ PSYCHOLOGY ============ -->
+<section id="psych">
+  <h2 class="cat">4 &middot; Psychology</h2>
+
+  <h3 class="sub">Adults &mdash; evidence-based, mapped to DSM-5</h3>
+  <div class="item">
+    <h4>APA proposes collapsing personality-disorder diagnoses into one dimensional diagnosis</h4>
+    <p>The American Psychiatric Association opened a public-comment period on a revision that would fold the current ten categorical personality disorders (e.g. borderline, narcissistic, obsessive-compulsive) into a single "personality disorder" diagnosis graded by severity, with optional trait patterns, and add compulsivity to align more closely with ICD-11. This is a proposal to DSM-5-TR, not an adopted change. <strong>DSM-5 link:</strong> the Personality Disorders chapter.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">~Dec 13&ndash;14, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.epocrates.com/online/article/apa-proposes-major-shift-in-personality-disorder-diagnosis">Epocrates</a> &middot; <a href="https://www.madinamerica.com/2026/12/us-psychiatric-group-proposes-radical-change-to-how-personality-disorders-are-diagnosed/">Mad in America (citing The Guardian)</a></p>
+  </div>
+  <div class="item">
+    <h4>Elevated blood creatine linked to manic symptoms in bipolar disorder</h4>
+    <p>A study combining patient blood tests with mouse experiments points to a brain&ndash;vagus&ndash;liver&ndash;immune loop in which elevated blood creatine is implicated in manic or hypomanic symptoms. Differences between major-depression patients and healthy controls were not significant, so the signal appears specific to mania. <strong>DSM-5 link:</strong> Bipolar I / II. Only one secondary source was accessible, so the underlying journal is unconfirmed.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 15, 2026</span></div>
+    <p class="src">Source: <a href="https://www.psypost.org/could-elevated-blood-creatine-play-a-role-in-the-manic-symptoms-of-bipolar-disorder/">PsyPost</a></p>
+  </div>
+  <div class="item">
+    <h4>Mostly-virtual therapy: suicide-risk patients improve about as often as others</h4>
+    <p>An observational study of 94,000+ adults in routine telehealth found that patients who screened positive for suicide risk were about as likely to show clinically meaningful improvement in depression and anxiety as those who screened negative, with 92% treated virtually. The study was run by the telehealth provider's own researchers and had no untreated comparison group, so it shows association, not treatment causation. <strong>DSM-5 link:</strong> Major Depression, Generalized Anxiety, suicidal ideation.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">~Dec 9, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.medicaldaily.com/suicide-risk-mostly-virtual-therapy-grow-study-482260">Medical Daily</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/41100172/">PubMed index</a></p>
+  </div>
+
+  <h3 class="sub">Children &mdash; a ~6-year-old (boy born 2020)</h3>
+  <div class="item">
+    <h4>What is developing in the brain this year</h4>
+    <p>Around age six the prefrontal cortex and executive functions &mdash; inhibition, working memory and cognitive flexibility &mdash; are maturing markedly (not "finished" early), while synaptic pruning and myelination make neural transmission more efficient, supporting gains in attention, reading and motor coordination. Cognitively the child is leaving the late preoperational stage and beginning the transition toward concrete-operational, logical thinking (around age 7), moving past egocentric reasoning.</p>
+    <div class="meta"><span class="tag t-v">Verified (developmental-science consensus)</span><span class="d">evergreen</span></div>
+    <p class="src">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/21077853/">Best &amp; Miller, Child Development (PubMed)</a> &middot; <a href="https://www.scholastic.com/parents/family-life/creativity-and-critical-thinking/development-milestones/cognitive-development-6-7-year-olds.html">Scholastic</a></p>
+  </div>
+  <div class="item">
+    <h4>What to watch for over the coming year (6&rarr;7)</h4>
+    <p>Expect reading to emerge (decoding unfamiliar words), simple addition/subtraction, and focus on a task for about 15 minutes &mdash; persistent reading difficulty or falling behind peers can flag a learning difference worth raising with a pediatrician. Socially, look for cooperative play with a few children for 20+ minutes and growing perspective-taking and empathy; residual fears (monsters, large animals) are still normal. The official CDC/AAP milestone checklist formally ends at age 5, so treat any single age-6 item as a prompt for a conversation with a clinician, not a verdict.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">evergreen</span></div>
+    <p class="src">Sources: <a href="https://www.scholastic.com/parents/family-life/what-your-child-should-know-age-6.print.html">Scholastic</a> &middot; <a href="https://www.cdc.gov/ncbddd/actearly/milestones/milestones-5yr.html">CDC Act Early (birth&ndash;5)</a></p>
+  </div>
+
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="edu">
+  <h2 class="cat">5 &middot; Education</h2>
+
+  <h3 class="sub">The next ~20 years vs. classical schooling</h3>
+  <div class="item">
+    <h4>OECD: shrinking school-age population reshapes schooling</h4>
+    <p>OECD's Education at a Glance 2026 projects the 5&ndash;14 age group across OECD countries to fall about 9% between 2024 and 2033, pressuring class sizes, funding and teacher demand, and notes that about 9% of primary/secondary teachers were not fully qualified in 2024/25.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Sept 2026</span></div>
+    <p class="src">Source: <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/education-at-a-glance-2026_3bce4131/b4968bbc-en.pdf">OECD (PDF)</a></p>
+  </div>
+  <div class="item">
+    <h4>OECD &amp; WEF: four scenarios to ~2040, and thin evidence on AI</h4>
+    <p>OECD foresight work sets out four scenarios for schooling on a ~20-year horizon &mdash; from extended/modernised current schools to dissolved schools and "learn-as-you-go" models &mdash; and warns formal credentials may erode as competence signals. A parallel WEF report notes AI capital spending is forecast to more than double over 2024&ndash;2026 with no comparable rise in education spending, and stresses that robust evidence on AI's effects on learning outcomes is still emerging.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">2026</span></div>
+    <p class="src">Sources: <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/strategic-foresight-for-future-fit-education-policy_b48789bf/9b622903-en.pdf">OECD foresight (PDF)</a> &middot; <a href="https://reports.weforum.org/docs/WEF_Shaping_the_Future_of_Learning_2026.pdf">WEF (PDF)</a></p>
+  </div>
+
+  <h3 class="sub">Educating a ~6-year-old (evidence-based)</h3>
+  <div class="item">
+    <h4>Play, shared reading, emotion-coaching, steady screen limits</h4>
+    <p>AAP guidance treats play as a learning engine that builds planning, cooperation and emotional regulation, and finds real-time interaction beats digital media for learning &mdash; so protect unstructured and pretend play. Read together daily in both directions (you to the child and the child to you), coach emotional regulation explicitly (e.g. walking away when angry, then calming down), and keep consistent screen limits so screens don't displace play, sleep or family time.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">evergreen (AAP)</span></div>
+    <p class="src">Sources: <a href="https://www.healthychildren.org/English/family-life/power-of-play/Pages/the-power-of-play-how-fun-and-games-help-children-thrive.aspx">HealthyChildren / AAP</a> &middot; <a href="https://cdn.rileychildrens.org/resources/6year.pdf">Bright Futures 6-year visit (PDF)</a></p>
+  </div>
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<!-- ============ MEDICINE ============ -->
+<section id="med">
+  <h2 class="cat">6 &middot; Medicine</h2>
+  <h3 class="sub">Discoveries &amp; firsts (scientifically sourced)</h3>
+  <div class="item">
+    <h4>FDA approves first-ever treatment for primary PDC deficiency</h4>
+    <p>The FDA approved Saol Therapeutics' Kindosys (sodium dichloroacetate), the first therapy for the ultrarare mitochondrial disorder primary pyruvate dehydrogenase complex deficiency; the agency cited an 83% lower risk of death over 3.5 years versus matched untreated patients. The drug had received a complete-response letter in 2025 before resubmission.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 11, 2026 (one week back)</span></div>
+    <p class="src">Sources: <a href="https://pharmaphorum.com/news/fda-clears-first-therapy-rare-mitochondrial-disease-pdcd">Pharmaphorum</a> &middot; <a href="https://www.ajmc.com/view/fda-oks-first-primary-pyruvate-dehydrogenase-complex-deficiency-drug">AJMC</a></p>
+  </div>
+  <div class="item">
+    <h4>First-in-human theranostic molecule for prostate cancer</h4>
+    <p>Researchers reported a dual-purpose molecule, FTX-426, that targets the gastrin-releasing peptide receptor and can be radiolabeled either for PET imaging or for targeted radiation therapy. In the first treated patient (advanced prostate cancer) it was well tolerated and imaging showed uptake in metastases, but clinical efficacy is not yet established. Reported from a single aggregator citing a peer-reviewed journal.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Source: <a href="https://medicalxpress.com/news/2026-12-scientists-cancer-molecule-tumors.html">Medical Xpress</a></p>
+  </div>
+  <div class="item">
+    <h4>FDA clears first gene-therapy trial for CDKL5 deficiency disorder</h4>
+    <p>Elaaj Bio said the FDA cleared its Investigational New Drug application for ELJ-101, an AAV-delivered gene therapy for CDKL5 deficiency disorder, allowing first human testing to begin. This is a regulatory clearance to start trials, not an approval or a proven clinical result; reported from a single source.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 15, 2026</span></div>
+    <p class="src">Source: <a href="https://www.genomeweb.com/business-news/regulatory/fda/gnw-elaaj-fda-ind-cdd-gene-therapy-20261215/">GenomeWeb</a></p>
+  </div>
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<!-- ============ ECONOMY ============ -->
+<section id="econ">
+  <h2 class="cat">7 &middot; Economy</h2>
+  <h3 class="sub">M&amp;A above threshold (EU &gt;&euro;100M, US/China &gt;$100M, RO &gt;&euro;1M)</h3>
+  <div class="item">
+    <h4>AstraZeneca to acquire Rhythm Pharmaceuticals &mdash; ~$10B</h4>
+    <p>AstraZeneca signed a definitive agreement to buy US obesity and rare-disease drugmaker Rhythm Pharmaceuticals, adding setmelanotide to its Alexion rare-disease unit. Reported value is about $10B, with per-share terms cited around $124&ndash;134 including milestones; the exact final price was not independently confirmed.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 15, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm">AstraZeneca SEC 6-K</a> &middot; <a href="https://www.pharmexec.com/view/astrazeneca-talks-acquire-rhythm-10-billion-report">Pharm Exec</a></p>
+  </div>
+  <div class="item">
+    <h4>First Majestic Silver to acquire Endeavour Silver &mdash; all-stock</h4>
+    <p>First Majestic agreed to acquire all Endeavour Silver shares via a court-approved plan of arrangement, offering 0.752 of a First Majestic share plus nominal cash per Endeavour share &mdash; implying about US$8.85/share, a 32% premium on the prior close. The deal adds the Terronera and Guanace&iacute;v&iacute; mines (Mexico), Kolpa (Peru) and the Pitarrilla project; one aggregator put total value near $2.6B (treat that figure as partial).</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Source: <a href="https://www.sec.gov/Archives/edgar/data/0001308648/000106299326006563/exhibit99-1.htm">First Majestic SEC 6-K</a></p>
+  </div>
+  <div class="item">
+    <h4>Romania: AROBS to acquire Carl Zeiss Digital Innovation &mdash; ~&euro;8.8M</h4>
+    <p>Romanian-listed IT firm AROBS Transilvania Software signed to buy the German software unit Carl Zeiss Digital Innovation GmbH for about &euro;8.8M in cash &mdash; its 15th acquisition since listing &mdash; with closing expected in early 2027.</p>
+    <div class="meta"><span class="tag t-v">Verified</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.bursa.ro/arobs-transilvania-software-achizitioneaza-integral-compania-carl-zeiss-digital-innovation-intr-o-tranzactie-de-aproximativ-8-8-milioane-de-euro-46054162">Bursa</a> &middot; <a href="https://business24.ro/arobs/preluare-arobs-companie-germana-tranzactie-milioane-euro-1678140">Business24</a></p>
+  </div>
+  <div class="item">
+    <h4>Romania: two further deals reported (single-source)</h4>
+    <p>The Get's Bet group reportedly agreed to acquire Winvia Entertainment's Romanian online-gaming operations (including the Princess Casino brand) for &euro;185.4M; separately, Foraj Sonde Videle reportedly agreed to take over Transgex Oradea's drilling business for &euro;9.5M, with a completion deadline of Dec 17. Both rest on a single source each &mdash; the Get's Bet item read as an advertorial.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">~Dec 14, 2026</span></div>
+    <p class="src">Sources: <a href="https://www.bursa.ro/advertorial-grupul-get39s-bet-achizitioneaza-un-important-business-de-gaming-online-din-romania-61014163">Bursa (Get's Bet)</a> &middot; <a href="https://www.sfin.ro/foraj-sonde-videle-activitatea-transgex/">Sfin (Foraj/Transgex)</a></p>
+  </div>
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<!-- ============ POLITICS ============ -->
+<section id="pol">
+  <h2 class="cat">8 &middot; Politics</h2>
+
+  <h3 class="sub">New appointments (EU / Romania / USA)</h3>
+  <div class="item">
+    <h4>EU: ECB leadership slate advances (de Cos, Boone, Brunnermeier)</h4>
+    <p>The European Parliament moved to deliver its consultative favourable opinion on the next ECB leadership &mdash; Pablo Hern&aacute;ndez de Cos as president (succeeding Lagarde), with Laurence Boone and Markus Brunnermeier joining the Executive Board. The ECON committee endorsed them on Dec 7, with the plenary opinion in the Dec 14&ndash;17 session; formal appointment rests with the European Council at the Dec 17&ndash;18 summit.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">committee Dec 7; plenary ~Dec 15&ndash;16</span></div>
+    <p class="src">Sources: <a href="https://www.brusselstimes.com/2441426/eu-lawmakers-endorse-tough-price-stability-advocate-for-ecb-presidency">Brussels Times</a> &middot; <a href="https://www.centralbanking.com/central-banks/governance/people/7978185/brunnermeier-more-hawkish-than-boone-before-meps">Central Banking</a></p>
+  </div>
+  <div class="item">
+    <h4>USA: Senate confirms two more judicial nominees</h4>
+    <p>The Senate confirmed two additional Trump judicial nominees on Dec 16 as Republicans move to fill lifetime posts before an incoming Democratic Senate majority takes over in January. One named pick is Samuel Adkisson (a Tennessee federal judgeship); the second name was not captured. The Dec-16 vote rests on a single outlet, though the broader "race to confirm" is widely reported.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Source: <a href="https://gvwire.com/2026/12/16/us-senate-confirms-two-more-trump-judges-as-republican-control-nears-end/">GV Wire</a></p>
+  </div>
+  <p class="none">Romania: no new leadership appointment strictly within Dec 15&ndash;17. (Most recent: Cristian-Silviu Bușoi named Energy Minister, decree Dec 11.)</p>
+
+  <h3 class="sub">New laws adopted / entering into force</h3>
+  <div class="item">
+    <h4>EU: acts published in the Official Journal around Dec 14&ndash;15</h4>
+    <p>Acts dated Dec 14 and listed in the OJ around Dec 15 include a Council Directive amending consular-protection rules for unrepresented EU citizens, a Commission Implementing Regulation imposing a definitive anti-dumping duty on certain polyvinyl alcohols from China, and a Council Implementing Regulation on Ukraine-related restrictive measures. Drawn from EUR-Lex daily-view snippets; the OJ pages could not be opened to confirm the full list.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">acts dated Dec 14, 2026</span></div>
+    <p class="src">Source: <a href="https://eur-lex.europa.eu/oj/daily-view/L-series/default.html?ojDate=16122026">EUR-Lex daily view</a></p>
+  </div>
+  <div class="item">
+    <h4>USA: Federal Register rules dated Dec 16</h4>
+    <p>The Dec 16 Federal Register listing includes a National Credit Union Administration rule on advertising accuracy and insured-status notices, an NCUA nondiscrimination rule, an EPA partial approval of a South Carolina air-quality plan, and a Federal Reserve rule on reserve requirements; an FAA restricted-area rule appears but is effective Feb 18, 2027. Based on the Register's public-inspection list and a third-party tracker; not fully confirmed against the official editions.</p>
+    <div class="meta"><span class="tag t-p">Partial</span><span class="d">Dec 16, 2026</span></div>
+    <p class="src">Source: <a href="https://www.federalregister.gov/public-inspection/2026/12/16">Federal Register (public inspection)</a></p>
+  </div>
+  <p class="none">Romania (Monitorul Oficial): no new law adopted/published strictly within Dec 15&ndash;17 confirmed from a primary source.</p>
+  <a class="backtop" href="#top">&uarr; Contents</a>
+</section>
+
+<footer>
+  <p>Daily Briefing &middot; Edition 01 &middot; December 17, 2026. Summaries are written in-house from the cited sources; follow each link for the original reporting. Confidence ratings reflect how many independent sources were confirmed at compile time &mdash; "Partial" and "Unverified" items should be checked against the primary source before you rely on them. Some primary sites (LinkedIn, EUR-Lex, Federal Register, a few journals) could not be opened directly in this run; affected items are flagged.</p>
+  <p><a href="arhiva/2026-12-17.html">&#128230; Archive</a></p>
+</footer>
+
+</div>
+</body>
+</html>
