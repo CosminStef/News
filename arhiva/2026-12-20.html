@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Daily research & analysis briefing — December 20, 2026">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — December 20, 2026</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#161d2e; --panel2:#1c2436; --ink:#e7ecf5; --muted:#9aa7bd;
+    --line:#283149; --accent:#e8c17a; --link:#8fb8ff;
+    --ok:#3ecf8e; --okbg:#10301f; --warn:#e8b64a; --warnbg:#33280c; --bad:#f08a8a; --badbg:#3a1414;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding-bottom:64px;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:0 16px}
+  header.top{padding:34px 0 18px; border-bottom:1px solid var(--line); margin-bottom:8px}
+  .kicker{letter-spacing:.14em; text-transform:uppercase; font-size:12px; color:var(--accent); font-weight:700}
+  h1{font-family:Georgia,"Times New Roman",serif; font-weight:700; font-size:30px; line-height:1.15; margin:8px 0 6px}
+  .date{color:var(--muted); font-size:15px}
+  .intro{color:var(--muted); font-size:14px; margin-top:14px; border-left:3px solid var(--line); padding-left:12px}
+  nav.toc{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:20px 0}
+  nav.toc h2{font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin:0 0 10px}
+  nav.toc ol{margin:0; padding-left:20px; columns:2; column-gap:22px}
+  @media(max-width:560px){nav.toc ol{columns:1}}
+  nav.toc li{margin:4px 0}
+  nav.toc a{color:var(--link); text-decoration:none}
+  nav.toc a:hover{text-decoration:underline}
+  section.cat{margin:34px 0 10px; scroll-margin-top:16px}
+  section.cat>h2{
+    font-family:Georgia,serif; font-size:23px; margin:0 0 4px; padding-top:14px; border-top:2px solid var(--accent);
+    display:flex; align-items:baseline; gap:10px;
+  }
+  section.cat>h2 .num{color:var(--accent); font-size:16px; font-weight:700}
+  h3.sub{font-size:15px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:22px 0 10px; font-weight:700}
+  article.item{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:12px 0}
+  article.item h4{margin:0 0 6px; font-size:17px; line-height:1.35}
+  article.item p{margin:6px 0 10px; color:#d4dcec; font-size:15.5px}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:12.5px}
+  .badge{border-radius:20px; padding:2px 10px; font-weight:700; font-size:11.5px; letter-spacing:.02em}
+  .b-ok{background:var(--okbg); color:var(--ok); border:1px solid #1d5c3c}
+  .b-warn{background:var(--warnbg); color:var(--warn); border:1px solid #6b5212}
+  .b-bad{background:var(--badbg); color:var(--bad); border:1px solid #6e2626}
+  .b-ctx{background:var(--panel2); color:var(--muted); border:1px solid var(--line)}
+  .datechip{color:var(--muted)}
+  .src{color:var(--muted)}
+  .src a{color:var(--link); text-decoration:none; word-break:break-word}
+  .src a:hover{text-decoration:underline}
+  .sources{margin-top:8px; font-size:12.5px}
+  .sources a{display:inline-block; margin-right:12px}
+  .none{color:var(--muted); font-style:italic; padding:8px 0}
+  .noteblock{background:var(--panel2); border:1px dashed var(--line); border-radius:10px; padding:10px 14px; font-size:13.5px; color:var(--muted); margin:12px 0}
+  .toplink{display:inline-block; margin-top:6px; font-size:12px; color:var(--muted); text-decoration:none}
+  footer{margin-top:44px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+  footer a{color:var(--link); text-decoration:none}
+  .archive-link{display:inline-block; margin:10px 0; padding:8px 14px; background:var(--panel); border:1px solid var(--line); border-radius:10px; color:var(--link); text-decoration:none; font-size:14px}
+  .legend{font-size:12.5px; color:var(--muted); margin:10px 0 0; display:flex; flex-wrap:wrap; gap:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="kicker">Personal Research & Analysis Briefing</div>
+    <h1>Daily Briefing</h1>
+    <div class="date">Saturday, December 20, 2026</div>
+    <div class="intro">
+      News from the last 24–72 hours across eight domains, each item fact-checked against independent sources
+      and labelled by confidence. Summaries are written in-house; follow the source links for the originals.
+      Where nothing credible surfaced in the window, that is stated plainly rather than filled in.
+    </div>
+    <div class="legend">
+      <span><span class="badge b-ok">Verified</span> 2+ independent sources</span>
+      <span><span class="badge b-warn">Partial</span> primary source, thin corroboration</span>
+      <span><span class="badge b-bad">Unverified</span> single / unconfirmed</span>
+      <span><span class="badge b-ctx">Context</span> older than 72h, for background</span>
+    </div>
+    <a class="archive-link" href="arhiva/">📁 Archive — past editions</a>
+  </header>
+
+  <nav class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#dental">Dental</a></li>
+      <li><a href="#ai">Artificial Intelligence</a></li>
+      <li><a href="#tech">Technology</a></li>
+      <li><a href="#psych">Psychology</a></li>
+      <li><a href="#edu">Education</a></li>
+      <li><a href="#med">Medicine</a></li>
+      <li><a href="#econ">Economy</a></li>
+      <li><a href="#pol">Politics</a></li>
+    </ol>
+  </nav>
+
+  <!-- ============ 1. DENTAL ============ -->
+  <section class="cat" id="dental">
+    <h2><span class="num">01</span> Dental</h2>
+
+    <h3 class="sub">Medical discoveries & research</h3>
+    <article class="item">
+      <h4>Japan tooth-regrowth candidate TRG035 in phase IIa recruitment</h4>
+      <p>A December update to the Japan clinical-trials registry lists the tooth-regrowth drug TRG035 as recruiting for a phase IIa study. The trial enrols 24 children aged 4–12 born missing six or more permanent teeth (congenital anodontia); it is not testing regrowth of teeth lost to decay or injury in adults.</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Dec 2026 (trial status)</span></div>
+      <div class="sources src"><a href="https://www.zetik.com/news/article/story_id-p008-171219">zetik.com</a><a href="https://dentistry.co.uk/2026/08/18/tooth-regrowth-in-adults-what-we-know-so-far/">dentistry.co.uk</a></div>
+    </article>
+    <article class="item">
+      <h4>"Epinamel" enamel-regrowth gel moving toward human testing</h4>
+      <p>A Nottingham-linked enamel-regeneration gel (Epinamel, Mintech-Bio) reportedly regrew up to ~10 microns of enamel on extracted teeth and is progressing toward human clinical testing. A ClinicalTrials.gov record (NCT07730359) for its use in white-spot lesions was last updated Sept 4, 2026; sources disagree on whether trials have started.</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Registry last updated Sep 4, 2026</span></div>
+      <div class="sources src"><a href="https://clinicaltrials.gov/study/NCT07730359">clinicaltrials.gov</a><a href="https://ebiko.ca/blogs/news/enamel-regeneration-gel-enters-human-trials-what-canadian-dentists-should-know-about-the-nottingham-breakthrough">ebiko.ca</a></div>
+    </article>
+
+    <h3 class="sub">New technologies (implants, scanners, software, launches)</h3>
+    <article class="item">
+      <h4>SprintRay unveils connected chairside platform: Nano Series + Foundation scanner + ScanOS</h4>
+      <p>SprintRay presented a connected digital-dentistry system at its 3DNext 2026 event: a compact chairside trio (NanoPrint, NanoWash, NanoCure) under ~76 cm of bench, plus a Foundation intraoral scanner and ScanOS software. First shipments across the US, Canada, ANZ and EU were slated for November 2026, with one review citing a ~$10,000 launch bundle.</p>
+      <div class="meta"><span class="badge b-ctx">Context</span><span class="badge b-ok">Verified</span><span class="datechip">Event Oct 2026; recap Dec 10, 2026</span></div>
+      <div class="sources src"><a href="https://dentistry.co.uk/2026/12/10/sprintray-expands-beyond-3d-printing-with-connected-digital-dentistry-platform-unveiled-at-3dnext-2026/">dentistry.co.uk</a><a href="https://3dprintingindustry.com/news/sprintray-builds-a-one-stop-digital-dentistry-workflow-from-scanning-to-curing-255834/">3dprintingindustry.com</a></div>
+    </article>
+    <div class="noteblock">No implant or scanner launch could be confirmed within the strict Dec 17–20 window.</div>
+
+    <h3 class="sub">New clinic processes (call center, patient care, SOP)</h3>
+    <article class="item">
+      <h4>Oryx launches Ori IQ natural-language data query and an AI voice receptionist (beta)</h4>
+      <p>Oryx Dental Software released Ori IQ, which lets practices query their own data in plain language, free to customers on the AI plan. It also debuted an AI Voice Receptionist in beta that answers calls and can book, confirm, reschedule or cancel within scheduling rules, with general availability planned for Q1 2027 as a paid add-on.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="datechip">Dec 17, 2026</span></div>
+      <div class="sources src"><a href="https://www.dentistrytoday.com/oryx-launches-new-ai-tools-for-dental-practices/">dentistrytoday.com</a><a href="https://www.beckersdental.com/ai-teledentistry/oryx-dental-software-releases-ori-iq-debuts-ai-voice-receptionist/">beckersdental.com</a></div>
+    </article>
+    <article class="item">
+      <h4>RevenueWell reframes the front desk as a "workflow orchestration layer"</h4>
+      <p>RevenueWell, which says it serves over 11,200 practices, issued a release positioning the front desk as the operational core of a practice and pitching workflow orchestration over separate engagement tools. It cites a 30–40% reduction in no-shows from automated engagement — a vendor-supplied figure.</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Dec 9, 2026</span></div>
+      <div class="sources src"><a href="https://briefglance.com/articles/from-chaos-to-cash-revenuewell-transforms-dental-front-desk-workflows">briefglance.com</a></div>
+    </article>
+
+    <h3 class="sub">Clinic sales & acquisitions (Romania + global)</h3>
+    <p class="none">Nothing relevant in the last 24h — no deal could be confirmed within Dec 17–20, 2026, in Romania or globally.</p>
+    <div class="noteblock">
+      Recent-but-older DSO activity for context (terms mostly undisclosed, not window-fresh): Heartland Dental completed its acquisition of the 33-practice Foundation Dental Partners (Alpharetta, GA), taking its network past 1,960 practices; Guardian Dentistry Partners signed for a majority stake in Select Dental Management (+38 locations); Park Dental Partners agreed to acquire Village Family Dental in a deal reported "up to $46M." Sources:
+      <a class="src" href="https://www.beckersdental.com/dso-dpms/the-biggest-dso-acquisitions-in-2026/">Becker's</a>,
+      <a class="src" href="https://www.beneschlaw.com/wp-content/uploads/2026/11/DSO_OctoberNovember-2026-v2.pdf">Benesch DSO report</a>.
+      Romania: no clinic M&A found; SEAP/TED carried only equipment-procurement tenders.
+    </div>
+
+    <h3 class="sub">Key-people migrations (leadership / doctors)</h3>
+    <p class="none">Nothing relevant in the last 24h — no move could be confirmed within Dec 17–20. (LinkedIn is not reachable via the available search, so individual clinician moves could not be checked directly.)</p>
+    <div class="noteblock">
+      Recent industry leadership context: Straumann Group — Christopher Norbye became CEO effective <strong>Dec 1, 2026</strong>, succeeding Guillaume Daniellot (<a class="src" href="https://www.dental-tribune.com/news/straumann-group-names-christopher-norbye-as-incoming-ceo/">Dental Tribune</a>). Earlier in 2026: Frederick M. Lowery → CEO of Henry Schein (Mar 2); Daniel Scavilla → President &amp; CEO of Dentsply Sirona (Aug 1).
+    </div>
+
+    <h3 class="sub">New lab processes & technologies</h3>
+    <p class="none">Nothing new confirmable in the last 24h.</p>
+    <div class="noteblock">
+      Most relevant recent development is SprintRay's chairside Nano Series (above), which blurs the lab/chairside line by moving single-unit production into the operatory. Background consensus holds that milling remains preferred for high-precision definitive fixed restorations, while 3D printing leads on material efficiency, complex geometries and removable appliances — increasingly used together.
+      <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12294912">PMC scoping review</a>
+    </div>
+
+    <h3 class="sub">Courses: thought leaders, platforms & the online market</h3>
+    <article class="item">
+      <h4>Market read — how English-language online dentistry courses sell internationally</h4>
+      <p>Licensing-exam prep is the strongest paid online niche for internationally trained dentists, built around the Gulf-region Prometric exams (UAE, Saudi Arabia, Qatar, Oman, Kuwait, Bahrain) and sold as live classes plus recordings and AI mock tests. Clinical continuing education concentrates on implant dentistry, endodontics, clear aligners, infection control and, increasingly, AI in dentistry. Active platforms include Dubai-based CAPP, the FDI Regional CE Programme, Tufts Global Academy, EAO implant certificates, ADA CE Online and Dentaltown.</p>
+      <div class="meta"><span class="badge b-warn">Market read</span><span class="datechip">Current listings; no breaking news</span></div>
+      <div class="sources src"><a href="https://academically.com/dentist/gulf-region-dental-licensing-exam-grdle-preparation-course">academically.com</a><a href="https://www.fdiworlddental.org/regional-ce-programme">fdiworlddental.org</a><a href="https://me.dental-tribune.com/c/capp/about">CAPP</a></div>
+    </article>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <!-- ============ 2. AI ============ -->
+  <section class="cat" id="ai">
+    <h2><span class="num">02</span> Artificial Intelligence</h2>
+
+    <h3 class="sub">General AI news</h3>
+    <article class="item">
+      <h4>Google releases EmbeddingGemma for Biomedicine</h4>
+      <p>Google/DeepMind launched an open ~740M-parameter multimodal embedding model that maps radiology, dermatology, pathology, clinical text and single-cell genomics into one shared vector space, so apps can search images and records together, locally and offline. Google reports it beats its prior MedSigLIP baseline on most internal benchmarks; it is available via Hugging Face, Kaggle and Google Cloud. Google states it is not clinical-grade.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="datechip">Dec 17, 2026</span></div>
+      <div class="sources src"><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">blog.google</a><a href="https://deepmind.google/models/gemma/embeddinggemma-biomed/">deepmind.google</a></div>
+    </article>
+    <article class="item">
+      <h4>OpenAI launches "Skydive" computer-use mode for Mac</h4>
+      <p>OpenAI added Skydive to the ChatGPT macOS app — an agent that watches the screen and operates apps by voice or text, which OpenAI says is over 10× faster than its previous computer-use capability, running on a new GPT-6.1 "Terra" model. It requires macOS 26+ with screen-recording and accessibility permissions, and rolled out to ChatGPT Pro tiers (outside the EEA/UK/Switzerland) and Business Premium.</p>
+      <div class="meta"><span class="badge b-ctx">Context</span><span class="badge b-ok">Verified</span><span class="datechip">Dec 14, 2026</span></div>
+      <div class="sources src"><a href="https://macrumors.com/2026/12/14/openai-skydive-real-time-mac-control">macrumors.com</a><a href="https://www.infoworld.com/article/4078646/openai-seeks-to-automate-computer-use-for-macs-in-the-enterprise.html">infoworld.com</a></div>
+    </article>
+    <div class="noteblock">Excluded as unverified: circulating claims of an "OpenAI GPT-Live-1.2" and a "Gemini Helium" launch (Dec 18) appear only in auto-generated digests with conflicting details and no primary confirmation.</div>
+
+    <h3 class="sub">Relevant to a large dental clinic (market view)</h3>
+    <article class="item">
+      <h4>Google MedGemma 2 — open clinical model with native tool-calling</h4>
+      <p>Google released MedGemma 2 in a 26B mixture-of-experts server variant and an on-device model that runs offline. Its new native tool-calling lets it act as the reasoning engine for clinical agents and generate SQL/FHIR queries to pull patient history — directly applicable to automating documentation, records retrieval and revenue-cycle workflows across a multi-site group. Google frames it as a developer starting point, not a finished product.</p>
+      <div class="meta"><span class="badge b-ctx">Context</span><span class="badge b-ok">Verified</span><span class="datechip">Dec 3, 2026</span></div>
+      <div class="sources src"><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">blog.google</a><a href="https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272">healthcaredive.com</a></div>
+    </article>
+    <article class="item">
+      <h4>Dental imaging-AI landscape — where the diagnostic market sits</h4>
+      <p>No new dental-specific AI launch was confirmed in the window. For context, the FDA-cleared diagnostic-imaging vendors a large clinic would evaluate are Pearl (Second Opinion, with 3D/CBCT clearance rolled out to general dentists in Sept 2026), Overjet (CBCT Assist, cleared Dec 2025) and VideaHealth. An ADA Health Policy Institute survey put imaging/diagnostics as the top current dental-AI use (~23% of responding dentists).</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Dec 2025 – Sep 2026</span></div>
+      <div class="sources src"><a href="https://hellopearl.com/news/pearl-expands-dental-ai-capabilities-with-fda-clearance-for-panoramic-x-rays">hellopearl.com</a><a href="https://www.oralhealthgroup.com/dental-industry/timeline-five-fda-clearances-for-3d-dental-ai-as-pearl-launches-cbct-software-for-general-dentists-1003998767/">oralhealthgroup.com</a></div>
+    </article>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <!-- ============ 3. TECHNOLOGY ============ -->
+  <section class="cat" id="tech">
+    <h2><span class="num">03</span> Technology</h2>
+
+    <h3 class="sub">Global — patents & launches</h3>
+    <article class="item">
+      <h4>Nothing's first screenless, AI-native device targeted for December 2026</h4>
+      <p>Nothing CEO Carl Pei announced the company's first AI-native device, described as having no conventional screen and as a "tool" a phone app couldn't replicate, with shipping targeted for December 2026. As of the latest coverage the name, price, specs and exact date were still unannounced; the effort is backed by a Sept 2025 $200M Series C.</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Announced Nov 2026; launch targeted Dec 2026</span></div>
+      <div class="sources src"><a href="https://www.techrepublic.com/article/news-nothing-ai-device-december-2026-launch/">techrepublic.com</a><a href="https://digitaltrends.com/phones/nothings-first-ai-gadget-arrives-in-december-and-i-dont-want-it-to-be-another-humane-ai-pin">digitaltrends.com</a></div>
+    </article>
+
+    <h3 class="sub">Romania — patents & launches</h3>
+    <article class="item">
+      <h4>INCDTIM Cluj-Napoca reports 22 patent applications filed in 2026</h4>
+      <p>A Dec 17 article reports that the National R&amp;D Institute for Isotopic and Molecular Technologies (INCDTIM) in Cluj-Napoca filed 22 invention-patent applications in 2026, linked to a technology-transfer partnership with BCR. The article is marked as sponsored content and is a single source, and it describes R&amp;D output rather than a specific product launch.</p>
+      <div class="meta"><span class="badge b-bad">Unverified</span><span class="datechip">Dec 17, 2026</span></div>
+      <div class="sources src"><a href="https://www.biziday.ro/ionut-stanimir-bcr-in-ce-industrii-vrem-sa-fie-competitiva-romania-peste-20-de-ani-si-pe-ce-competente-construim-aceasta-ambitie-p/">biziday.ro</a></div>
+    </article>
+    <div class="noteblock">For authoritative Romanian patent activity, OSIM publishes monthly official bulletins (<a class="src" href="https://www.osim.ro">osim.ro</a>); no specific December 2026 product launch surfaced in them within the window.</div>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <!-- ============ 4. PSYCHOLOGY ============ -->
+  <section class="cat" id="psych">
+    <h2><span class="num">04</span> Psychology</h2>
+
+    <h3 class="sub">Adults — a scientifically grounded finding (DSM-5 context)</h3>
+    <p class="none">No DSM-5-mapped finding from the last 24–72h met the two-independent-source bar in this run. The freshest candidates below rest on single aggregator teasers that could not be opened or corroborated — recorded honestly as unverified rather than dropped or overstated.</p>
+    <article class="item">
+      <h4>Emotion dysregulation reported alongside lower heart-rate variability</h4>
+      <p>A clinical report (teaser dated ~Dec 17, ~117 adults) describes greater difficulty regulating emotions co-occurring with reduced resting heart-rate variability, an autonomic marker. The direction matches a large older literature tying low vagally-mediated HRV to emotion-regulation difficulty, but the article and its journal could not be confirmed. DSM-5 relevance: emotion dysregulation is transdiagnostic (mood, anxiety, borderline personality, PTSD).</p>
+      <div class="meta"><span class="badge b-bad">Unverified</span><span class="datechip">Teaser ~Dec 17, 2026</span></div>
+      <div class="sources src"><a href="https://scienmag.com/emotion-dysregulation-linked-to-altered-heart-responses-in-clinical-study/">scienmag.com (teaser)</a></div>
+    </article>
+    <div class="noteblock">
+      Verifiable but older adult-mental-health research offered as context: a common brain-network "flattening" across many psychiatric diagnoses (Nature Communications, Nov 2026); a myelin cellular "brake" implicated in depression/anxiety/PTSD (<a class="src" href="https://www.utsouthwestern.edu/newsroom/articles/year-2026/nov-brains-myelin-mental-health-disorders.html">UT Southwestern, Nov 25</a>); ketamine dampening habenula responses to aversive events in humans (<a class="src" href="https://www.ox.ac.uk/news/2026-09-23-study-sheds-new-light-on-how-ketamine-may-act-rapidly-in-the-human-brain">Oxford / Current Biology, Sep 23</a>).
+    </div>
+
+    <h3 class="sub">Children — a 6-year-old's developing brain (Andrei, b. 2020)</h3>
+    <article class="item">
+      <h4>What is developing around age 6</h4>
+      <p>Around six, children shift from magical thinking toward logic and concrete reasoning (the early "concrete operational" stage) and begin to reason about cause, effect and rules. The maturing prefrontal cortex supports working memory, sustained attention, impulse control and following multi-step instructions, while early literacy and numeracy come online. This is a period of rapid, experience-dependent growth, so environment and practice matter.</p>
+      <div class="meta"><span class="badge b-ok">Verified consensus</span><span class="datechip">Current pediatric/developmental guidance</span></div>
+      <div class="sources src"><a href="https://www.scholastic.com/parents/family-life/creativity-and-critical-thinking/development-milestones/cognitive-development-6-7-year-olds.html">Scholastic</a><a href="https://sesameworkshop.org/resources/milestones-your-six-year-old/">Sesame Workshop</a><a href="https://raisingchildren.net.au/school-age/development/development-tracker/5-6-years">Raising Children</a></div>
+    </article>
+    <article class="item">
+      <h4>What to watch over the coming year (age 6 → 7)</h4>
+      <p>Expect beginning reading and spelling, simple addition and subtraction, counting well past ten, copying basic shapes, using time words like "tomorrow," taking turns and following game rules, and a longer attention span with 2–3-step instructions. Growing independence and friendships are normal. Children vary widely within the typical range, so pace differs child to child.</p>
+      <div class="meta"><span class="badge b-ok">Verified consensus</span><span class="datechip">CDC / AAP guidance</span></div>
+      <div class="sources src"><a href="https://www.cdc.gov/act-early/milestones/5-years.html">CDC Milestones</a><a href="https://kidshealth.org/en/parents/development-5yr.html">KidsHealth</a></div>
+    </article>
+    <article class="item">
+      <h4>Red flags worth raising with a pediatrician</h4>
+      <p>Worth a professional conversation: losing skills the child previously had (regression); persistent inability to follow simple three-step instructions; major, sustained difficulty across school subjects alongside missed cognitive/language milestones; or marked trouble with attention, impulse control or social interaction beyond age expectations. These are prompts for screening questions, not diagnoses, and the CDC advises acting early.</p>
+      <div class="meta"><span class="badge b-ok">Verified consensus</span><span class="datechip">CDC "Learn the Signs. Act Early"</span></div>
+      <div class="sources src"><a href="https://www.cdc.gov/act-early/digital-online-checklist/5-years.html">CDC checklist</a><a href="https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=ue5723">Alberta Health</a></div>
+    </article>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <!-- ============ 5. EDUCATION ============ -->
+  <section class="cat" id="edu">
+    <h2><span class="num">05</span> Education</h2>
+
+    <h3 class="sub">The next ~20 years vs. classical schooling</h3>
+    <article class="item">
+      <h4>OECD's four scenarios for schooling to 2040</h4>
+      <p>The OECD sketches four alternative futures: schooling scaled up, education outsourced to expanding learning markets, schools repurposed as "learning hubs," and "de-schooling" / learn-as-you-go beyond school-based learning. They are strategic scenarios for dialogue, not predictions; the OECD stresses that "the place called school" remains dominant and names several tensions in moving away from it.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="datechip">OECD report (horizon 2040)</span></div>
+      <div class="sources src"><a href="https://www.oecd.org/en/publications/back-to-the-future-s-of-education_178ef527-en/full-report/component-4.html">OECD</a></div>
+    </article>
+    <article class="item">
+      <h4>WEF Future of Jobs 2025 — skills disruption to 2030</h4>
+      <p>The WEF projects disruption equal to ~22% of jobs by 2030 (170M created, 92M displaced; net +78M) and that ~39% of workers' core skills will change by 2030. The fastest-growing skills pair technological ability (AI, big data) with human skills (analytical thinking, resilience, collaboration) — implying classical content-delivery schooling must shift toward adaptable, higher-order and tech skills.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="datechip">WEF, Jan 2025 (horizon 2030)</span></div>
+      <div class="sources src"><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/">weforum.org</a></div>
+    </article>
+
+    <h3 class="sub">How to educate a child of Andrei's age (~6)</h3>
+    <article class="item">
+      <h4>Keep play — including unstructured play — central</h4>
+      <p>At school age, play is still how children build social, emotional and cognitive skills; the APA and AAP encourage parents to join in unstructured play, which supports development across domains and eases anxiety. Following the child's lead while giving supportive feedback is linked to better emotional health.</p>
+      <div class="meta"><span class="badge b-ok">Verified consensus</span></div>
+      <div class="sources src"><a href="https://www.apa.org/topics/children/kids-unstructured-play-benefits">APA</a><a href="https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/playing-with-your-child/">AAP</a></div>
+    </article>
+    <article class="item">
+      <h4>Coach emotion regulation; avoid harsh punishment</h4>
+      <p>The APA notes most children are still learning to manage big feelings at this age — modelling and coaching help, while harsh punishment tends to worsen behaviour rather than improve it. Calm, regular family conversations about feelings and relationships build social-emotional competence. Support early literacy and numeracy through shared reading, real-life counting and simple strategy games (checkers, board games).</p>
+      <div class="meta"><span class="badge b-ok">Verified consensus</span></div>
+      <div class="sources src"><a href="https://www.apa.org/topics/parenting/emotion-regulation">APA</a><a href="https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/healthy-mental-and-emotional-development-in-children-key-building-blocks.aspx">HealthyChildren</a></div>
+    </article>
+    <article class="item">
+      <h4>Protect sleep, curate screens, keep routines</h4>
+      <p>Consistent 9–12 hours of sleep, predictable routines, screens out of the bedroom and off at least 60 minutes before bed all support the attention and self-regulation a six-year-old is building. The AAP's Family Media Plan approach — weighing what screens displace, plus content and context — is preferred over a single hourly limit.</p>
+      <div class="meta"><span class="badge b-ok">Verified consensus</span></div>
+      <div class="sources src"><a href="https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx">HealthyChildren — sleep</a><a href="https://kidshealth.org/en/parents/checkup-6yrs.html">KidsHealth</a></div>
+    </article>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <!-- ============ 6. MEDICINE ============ -->
+  <section class="cat" id="med">
+    <h2><span class="num">06</span> Medicine</h2>
+    <article class="item">
+      <h4>FDA approves Glemway (CagriSema) — first GLP-1 + amylin combo for obesity</h4>
+      <p>The US FDA approved Novo Nordisk's once-weekly injectable Glemway (semaglutide 2.4 mg + cagrilintide 2.4 mg, formerly CagriSema) for chronic weight management with diet and exercise. It is the first amylin-analog combination cleared for weight loss; approval rests on the REDEFINE program, where the top dose produced about 22.7% mean weight loss at 68 weeks. A cardiovascular-outcome benefit is not established.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="datechip">Dec 17, 2026</span></div>
+      <div class="sources src"><a href="https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643">Novo Nordisk</a><a href="https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity">FiercePharma</a></div>
+    </article>
+    <article class="item">
+      <h4>Elranatamab monotherapy tops standard combos in relapsed myeloma (NEJM)</h4>
+      <p>A phase 3 trial of the bispecific antibody elranatamab (Elrexfio) as monotherapy reported 12-month progression-free survival of 74.1% versus 48.3% for standard combinations in anti-CD38- and lenalidomide-exposed relapsed/refractory multiple myeloma (HR 0.41). Data from 523 patients across 26 countries were published in the NEJM after a late-breaking ASH 2026 presentation; overall-survival data remain immature.</p>
+      <div class="meta"><span class="badge b-ctx">Context</span><span class="badge b-ok">Verified</span><span class="datechip">NEJM publication Dec 15, 2026</span></div>
+      <div class="sources src"><a href="https://pharmaceutical-journal.com/article/news/multiple-myeloma-treatment-saw-nearly-three-quarters-of-patients-survive-a-year-with-no-disease-progression">Pharmaceutical Journal</a><a href="https://www.onclive.com/view/elranatamab-monotherapy-tops-standard-combos-for-pfs-in-anti-cd38-exposed-r-r-myeloma">OncLive</a></div>
+    </article>
+    <div class="noteblock">Excluded as unverified: an aggregator claim that Kriya Therapeutics dosed the "first patient" with a gene therapy for type 1 diabetes in Toronto on Dec 17 is contradicted by the company's own materials (which name a different candidate) and the trial registry (no Toronto site); treated as not established.</div>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <!-- ============ 7. ECONOMY ============ -->
+  <section class="cat" id="econ">
+    <h2><span class="num">07</span> Economy</h2>
+    <p class="none">Thresholds: EU &gt; €100M, US/China &gt; $100M, Romania &gt; €1M.</p>
+    <article class="item">
+      <h4>Sterling Infrastructure to acquire Birdsong Construction — $405M</h4>
+      <p>Sterling Infrastructure (Nasdaq: STRL) agreed to buy Mississippi-based site-development firm Birdsong Construction for $405M at closing ($325M cash plus $80M in Sterling stock), with profitability-based earn-outs on top. Birdsong joins Sterling's E-Infrastructure Solutions segment; closing is expected in Q1 2027.</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Dec 18, 2026</span></div>
+      <div class="sources src"><a href="https://www.sec.gov/Archives/edgar/data/0000874238/000087423826000128/a20261218ex991pressrelease.htm">SEC 8-K (press release)</a></div>
+    </article>
+    <article class="item">
+      <h4>Saint-Gobain to acquire Greif's Sweetwater paper mill (Georgia)</h4>
+      <p>France's Saint-Gobain signed a definitive agreement to buy Greif's Sweetwater paperboard mill in Austell, Georgia, converting it to gypsum facing/backing paper and retaining about 90 staff, with closing expected in Q1 2027. Financial terms were not disclosed, so the deal cannot be confirmed against the size thresholds — included for completeness only.</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Reported Dec 16–17, 2026</span></div>
+      <div class="sources src"><a href="https://www.packagingdive.com/news/greif-sell-sweetwater-mill-austell-georgia-saint-gobain-gypsum-paper/877208/">Packaging Dive</a><a href="https://dealroom.co/news/181757-saint-gobain-to-buy-georgia-mill-saving-about-90-jobs-from-closure/">Dealroom</a></div>
+    </article>
+    <p class="none">Romania (&gt; €1M): Nothing relevant in the last 24–72h. The nearest December items (Danubius Exim / Milo Trading 2000, terms undisclosed; a €0.86M insurance-broker deal below threshold) do not qualify.</p>
+    <div class="noteblock">Larger deals verified but outside the window, for context: Samsung–Modexus ($14.5B, Dec 8–9); Verizon–Fidium ($6.5B, Dec 7); Baker Hughes–Expro subsea ($3.5B, Dec 14).</div>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <!-- ============ 8. POLITICS ============ -->
+  <section class="cat" id="pol">
+    <h2><span class="num">08</span> Politics</h2>
+
+    <h3 class="sub">New appointments (EU / Romania / USA)</h3>
+    <article class="item">
+      <h4>Pablo Hernández de Cos appointed next ECB President</h4>
+      <p>The European Council appointed Spanish economist Pablo Hernández de Cos as President of the European Central Bank, succeeding Christine Lagarde for a single eight-year term beginning 8 February 2027. The decision was taken at the Brussels summit on Dec 16 and formalized/reported Dec 17, after a positive European Parliament opinion on Dec 15. Laurence Boone and Markus Brunnermeier were named to the ECB Executive Board in the same round.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="datechip">Dec 16–17, 2026</span></div>
+      <div class="sources src"><a href="https://euronews.com/2026/12/17/eu-leaders-confirm-pablo-hernandez-de-cos-as-next-ecb-president">Euronews</a><a href="https://www.brusselstimes.com/2455244/eu-council-appoints-spains-pablo-hernandez-de-cos-president-of-ecb">Brussels Times</a></div>
+    </article>
+    <p class="none">Romania: Nothing relevant in the last 24–72h (the most recent change, Cristian-Silviu Bușoi named energy minister, was Dec 11). USA: no new top-leadership appointment in the window; the Senate confirmed two district-court judges on Dec 16.</p>
+
+    <h3 class="sub">New laws adopted / taking effect</h3>
+    <article class="item">
+      <h4>EU pharmaceutical legislation enters into force Dec 23</h4>
+      <p>The reformed EU pharmaceutical package — Regulation (EU) 2026/2648 and Directive (EU) 2026/2649 — was published in the Official Journal on 3 December and enters into force 20 days later, on 23 December 2026, starting a two-year implementation period. Most provisions apply from 2028, but some (antimicrobial incentives, a regulatory sandbox, a Union list of critical medicines) apply from entry into force.</p>
+      <div class="meta"><span class="badge b-ok">Verified</span><span class="datechip">In force Dec 23, 2026</span></div>
+      <div class="sources src"><a href="https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation">EMA</a><a href="https://www.raps.org/resource/eu-s-new-pharmaceutical-legislation-to-enter-into-force-this-month.html">RAPS</a></div>
+    </article>
+    <article class="item">
+      <h4>US tax-administration & retirement package (H.R. 11373) clears Congress</h4>
+      <p>H.R. 11373 — bundling the Taxpayer Assistance and Service Act with two dozen-plus SECURE 2.0 retirement fixes and an unemployment-fraud recovery measure — passed the House 355–9 on Dec 14 and the Senate by unanimous consent on Dec 16, and was sent to the President. As of the latest reporting it had not yet been signed into law, so it is not yet effective.</p>
+      <div class="meta"><span class="badge b-warn">Partial</span><span class="datechip">Sent to President Dec 17, 2026</span></div>
+      <div class="sources src"><a href="https://news.bgov.com/bloomberg-government-news/tax-administration-retirement-fixes-clear-senate-go-to-trump">Bloomberg Government</a><a href="https://www.journalofaccountancy.com/news/2026/dec/congress-approves-taxpayer-assistance-and-service-act/">Journal of Accountancy</a></div>
+    </article>
+    <p class="none">Romania (Monitorul Oficial): Nothing relevant clearly identified in the last 24–72h from available sources.</p>
+    <a class="toplink" href="#">↑ Top</a>
+  </section>
+
+  <footer>
+    <p><strong>Method.</strong> Each item was checked against independent sources where possible and labelled by confidence. Summaries are original paraphrase; rights to original text remain with the sources. Items marked <em>Unverified</em> rested on a single or unconfirmed source and should not be treated as established fact. Several reputable news domains could not be reached directly during this run, which capped verification on some psychology and dental items.</p>
+    <p>Generated December 20, 2026 · <a href="arhiva/">Archive</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
