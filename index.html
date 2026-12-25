@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="description" content="Daily personal news briefing — 25 December 2026">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
+<title>Daily Briefing — Thursday, 25 December 2026</title>
+<style>
+  :root{
+    --bg:#0f172a; --card:#1e293b; --card2:#172033; --ink:#e2e8f0; --muted:#94a3b8;
+    --line:#334155; --accent:#38bdf8; --accent2:#818cf8;
+    --ok:#22c55e; --partial:#f59e0b; --unver:#ef4444; --bg-note:#0b1220;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:0 0 64px;
+  }
+  header{
+    padding:28px 20px 20px; border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,#111c33,#0f172a);
+    position:sticky; top:0; z-index:5; backdrop-filter:blur(6px);
+  }
+  header .wrap{max-width:820px;margin:0 auto}
+  h1{font-size:1.45rem;margin:0 0 4px;letter-spacing:-.01em}
+  .date{color:var(--muted);font-size:.95rem;margin:0}
+  .tagline{color:var(--muted);font-size:.8rem;margin:10px 0 0;line-height:1.5}
+  main{max-width:820px;margin:0 auto;padding:0 20px}
+  nav.toc{
+    margin:22px 0; padding:16px; background:var(--card); border:1px solid var(--line);
+    border-radius:14px;
+  }
+  nav.toc h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 12px}
+  nav.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  nav.toc a{
+    display:block;color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:600;
+    padding:9px 12px;background:var(--card2);border:1px solid var(--line);border-radius:10px;
+  }
+  nav.toc a:active{background:#243049}
+  nav.toc .num{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
+  section{margin:34px 0 0;scroll-margin-top:84px}
+  .cat-head{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:6px}
+  .cat-head h2{font-size:1.25rem;margin:0}
+  .cat-head .cnum{color:var(--accent);font-weight:800;font-size:1.1rem}
+  h3.sub{font-size:1rem;color:var(--accent2);margin:22px 0 10px;font-weight:700}
+  .item{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:15px 16px; margin:12px 0;
+  }
+  .item h4{margin:0 0 6px;font-size:1.03rem;line-height:1.35}
+  .item p{margin:0 0 10px;color:#cbd5e1}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.8rem}
+  .badge{padding:3px 9px;border-radius:999px;font-weight:700;font-size:.72rem;letter-spacing:.02em}
+  .b-ok{background:rgba(34,197,94,.15);color:#4ade80;border:1px solid rgba(34,197,94,.35)}
+  .b-partial{background:rgba(245,158,11,.15);color:#fbbf24;border:1px solid rgba(245,158,11,.35)}
+  .b-unver{background:rgba(239,68,68,.15);color:#f87171;border:1px solid rgba(239,68,68,.35)}
+  .b-bg{background:rgba(129,140,248,.15);color:#a5b4fc;border:1px solid rgba(129,140,248,.35)}
+  .date-chip{color:var(--muted);font-variant-numeric:tabular-nums}
+  .item a.src{color:var(--accent);text-decoration:none;word-break:break-word}
+  .item a.src:after{content:" ↗";color:var(--muted)}
+  .srcs{display:block;margin-top:4px;font-size:.8rem;color:var(--muted)}
+  .srcs a{margin-right:12px}
+  .nothing{
+    background:var(--bg-note);border:1px dashed var(--line);border-radius:12px;
+    padding:12px 14px;color:var(--muted);font-style:italic;margin:10px 0;
+  }
+  .context{
+    background:var(--card2);border-left:3px solid var(--accent2);border-radius:0 10px 10px 0;
+    padding:10px 14px;margin:10px 0;font-size:.9rem;color:#b9c4d6;
+  }
+  .context strong{color:var(--ink)}
+  .context .lbl{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--accent2);margin-bottom:6px;font-weight:700}
+  .context ul{margin:6px 0 0;padding-left:18px}
+  .context li{margin:4px 0}
+  .caveat{font-size:.82rem;color:var(--partial);margin-top:8px}
+  footer{max-width:820px;margin:40px auto 0;padding:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;line-height:1.6}
+  footer a{color:var(--accent)}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+  .legend span{font-size:.72rem;color:var(--muted);display:inline-flex;align-items:center;gap:5px}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+  @media (max-width:520px){
+    nav.toc ol{grid-template-columns:1fr}
+    h1{font-size:1.25rem}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>📰 Daily Briefing</h1>
+    <p class="date">Thursday, 25 December 2026</p>
+    <p class="tagline">Research window: last 24–48h (23–25 Dec 2026). Christmas Day — news flow is light, so several sections are marked empty, with the freshest verified context noted. Each item carries a confidence level and sources. Summaries are written in-house (not copied from sources).</p>
+    <div class="legend">
+      <span><i class="dot" style="background:#4ade80"></i>Verified (2+ sources)</span>
+      <span><i class="dot" style="background:#fbbf24"></i>Partial</span>
+      <span><i class="dot" style="background:#f87171"></i>Unverified (1 source)</span>
+      <span><i class="dot" style="background:#a5b4fc"></i>Background / evergreen</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#dental"><span class="num">1</span>Dental</a></li>
+      <li><a href="#ai"><span class="num">2</span>Artificial Intelligence</a></li>
+      <li><a href="#tech"><span class="num">3</span>Technology</a></li>
+      <li><a href="#psychology"><span class="num">4</span>Psychology</a></li>
+      <li><a href="#education"><span class="num">5</span>Education</a></li>
+      <li><a href="#medicine"><span class="num">6</span>Medicine</a></li>
+      <li><a href="#economy"><span class="num">7</span>Economy</a></li>
+      <li><a href="#politics"><span class="num">8</span>Politics</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1. DENTAL -->
+  <section id="dental">
+    <div class="cat-head"><span class="cnum">1</span><h2>Dental</h2></div>
+
+    <h3 class="sub">Dental medical discoveries</h3>
+    <div class="nothing">Nothing relevant in the last 24h.</div>
+    <div class="context">
+      <span class="lbl">Recent context (older than the window)</span>
+      <ul>
+        <li><strong>Oral nanomedicine to boost cancer immunotherapy</strong> (U. Michigan / NIDCR) — ~25 Nov 2026.</li>
+        <li><strong>Why dental-implant infections resist antibiotics</strong> (ScienceDaily) — ~23 Oct 2026.</li>
+        <li><strong>Disrupting bacterial quorum-sensing to rebalance the plaque microbiome</strong> (ScienceDaily) — ~6 Oct 2026.</li>
+      </ul>
+      <span class="srcs"><a class="src" href="https://www.nidcr.nih.gov/news-events/nidcr-news">NIDCR news</a><a class="src" href="https://www.sciencedaily.com/news/health_medicine/dentistry">ScienceDaily dentistry</a></span>
+    </div>
+
+    <h3 class="sub">New technologies (implants, scanners, software, launches)</h3>
+    <div class="nothing">Nothing relevant in the last 24h.</div>
+    <div class="context">
+      <span class="lbl">Recent context (older than the window)</span>
+      <ul>
+        <li><strong>DEXIS "connected ecosystem"</strong> imaging/digital-dentistry innovations — announced ~23 Sep 2026.</li>
+        <li><strong>Neoss NeoScan 2000</strong> wireless intraoral scanner — launch date not confirmed in snippet.</li>
+      </ul>
+      <span class="srcs"><a class="src" href="https://www.dentistrytoday.com/dexis-unveils-new-dental-imaging-and-digital-dentistry-innovations/">DentistryToday (DEXIS)</a><a class="src" href="https://www.dentalproductsreport.com/view/neoss-group-unveils-neoscan-2000">Dental Products Report (Neoss)</a></span>
+    </div>
+
+    <h3 class="sub">New clinic processes (call centre, patient care, SOP)</h3>
+    <div class="nothing">Nothing relevant in the last 24h.</div>
+    <div class="context">
+      <span class="lbl">Recent context (evergreen / vendor coverage)</span>
+      AI front-office and after-hours answering / voice-scheduling agents that sync with Dentrix, Eaglesoft and Open Dental remain the dominant theme, pitched around the oft-cited stat that practices miss ~30% of inbound calls; HIPAA compliance and PMS integration are the recurring selection criteria. Much of this coverage is vendor-authored — treat claims with caution.
+      <span class="srcs"><a class="src" href="https://dentaleconomics.com/practice/article/55336982/smarter-conversations-how-ai-is-transforming-the-dental-front-office">Dental Economics</a><a class="src" href="https://www.drbicuspid.com/dental-practice/patient-communication/article/15748243/ai-and-elevating-the-dental-patient-experience">DrBicuspid</a></span>
+    </div>
+
+    <h3 class="sub">Clinic sales &amp; acquisitions (Romania + global)</h3>
+    <div class="nothing">Nothing relevant in the last 24h (no deal announced 23–25 Dec 2026).</div>
+    <div class="context">
+      <span class="lbl">Recent context (older than the window — terms per secondary sources, unverified)</span>
+      <ul>
+        <li><strong>Ambity DSO / Smiley Dental &amp; Orthodontics (US):</strong> majority stake in a 25-location ortho group, ~$31M (off-market).</li>
+        <li><strong>Park Dental Partners / Village Family Dental (US):</strong> +12 locations, 47 doctors; ~$39.1M base, up to ~$46M with earnouts.</li>
+        <li><strong>Heartland Dental / Foundation Dental Partners (US):</strong> 33 practices (GA/TN/SC/KY); Heartland passed 2,000 supported offices in Oct 2026.</li>
+        <li><strong>Romania — Dental Holding acquires Memodent (Greece):</strong> cross-border add-on announced ~Jan 2026; group revenue projected &gt;€130M in 2026.</li>
+      </ul>
+      <p class="caveat">Note: the "Dr. Leahu / Corident Pro Sibiu" deal that surfaces in searches is from 2020, not 2026 — not current.</p>
+      <span class="srcs"><a class="src" href="https://www.beckersdental.com/dso-dpms/10-of-the-dso-industrys-biggest-deals-of-2026/">Becker's — 2026 DSO deals</a><a class="src" href="https://www.romania-insider.com/dental-holding-acquisition-greece-jan-2026">Romania Insider</a></span>
+    </div>
+
+    <h3 class="sub">Key-people moves (leadership / doctors)</h3>
+    <div class="nothing">Nothing relevant in the last 24h (no move dated 23–25 Dec 2026; LinkedIn could not be independently verified in-session).</div>
+    <div class="context">
+      <span class="lbl">Recent context (effective dates earlier in 2026)</span>
+      <ul>
+        <li><strong>Straumann Group</strong> — Christopher Norbye named CEO, effective 1 Dec 2026 (closest to the window).</li>
+        <li><strong>Henry Schein</strong> — Frederick M. Lowery to succeed Stanley Bergman as CEO.</li>
+        <li><strong>Align Technology</strong> — Jennifer Davis named President &amp; CEO.</li>
+      </ul>
+      <span class="srcs"><a class="src" href="https://www.beckersdental.com/executive-moves/15-new-dental-ceos-in-2026/">Becker's — new dental CEOs</a><a class="src" href="https://www.dental-tribune.com/news/leadership-transition-at-henry-schein-frederick-m-lowery-to-take-over-as-ceo/">Dental Tribune (Henry Schein)</a></span>
+    </div>
+
+    <h3 class="sub">New lab processes &amp; technologies</h3>
+    <div class="nothing">Nothing relevant in the last 24h.</div>
+    <div class="context">
+      <span class="lbl">Recent context (evergreen)</span>
+      Milling is still regarded as the most predictable route for permanent fixed restorations; printed zirconia is approaching milled flexural strength/density but still needs debinding and sintering, so there is no true same-day full-zirconia workflow yet. Roland DG + 3Shape interfaces continue to target small and mid-sized labs.
+      <span class="srcs"><a class="src" href="https://www.dentistrytoday.com/roland-dg-and-3shape-interface-brings-dental-restoration-production-to-small-and-mid-sized-dental-laboratories/">DentistryToday (Roland DG + 3Shape)</a></span>
+    </div>
+
+    <h3 class="sub">Courses: thought leaders, platforms &amp; the English-language online market</h3>
+    <div class="nothing">Nothing relevant in the last 24h.</div>
+    <div class="context">
+      <span class="lbl">Market read (evergreen)</span>
+      Commentary argues CE supply clusters where the money flows, leaving under-served but high-demand topics — notably <strong>GLP-1 receptor agonists</strong> and <strong>office-based sedation</strong>, plus timely modules (cannabis &amp; the dental patient; managing Gen Z staff). For selling English-language courses abroad, these topic gaps are where demand outruns supply. Main globally-marketed English platforms: ADA CERP / ADA CE, Dentaltown OnlineCE (500+ courses), AGD Online Learning Center, and Harvard HSDM CE (ADA CERP credit). No reliable country-by-country sales-model data surfaced during the holiday period.
+      <span class="srcs"><a class="src" href="https://www.dentaltown.com/blog/post/25592/the-ce-topics-dentists-are-quietly-asking-for-but-providers-arent-making">Dentaltown — CE topic gaps</a><a class="src" href="https://www.ada.org/en/education/continuing-education">ADA CE</a><a class="src" href="https://dentaltown.com/onlinece">Dentaltown OnlineCE</a></span>
+    </div>
+  </section>
+
+  <!-- 2. AI -->
+  <section id="ai">
+    <div class="cat-head"><span class="cnum">2</span><h2>Artificial Intelligence</h2></div>
+
+    <h3 class="sub">General AI news</h3>
+    <div class="item">
+      <h4>Anthropic releases Claude Opus 5.6 and Sonnet 5.6</h4>
+      <p>Anthropic shipped two updated flagship models with API pricing held at the 5.5 generation (Opus 5.6 ~$4/$20 per million tokens; Sonnet 5.6 ~$2/$10), and made Sonnet 5.6 the default on the free plan. Both are available through Claude plans, AWS, Google Cloud and Microsoft Foundry. Reporting notes Opus 5.6's public release was delayed to add safeguards after it reportedly crossed an internal biology-risk threshold, with classifiers that fall back to earlier models for blocked requests; a set of 3D design skills is the headline new capability. Benchmark figures are company self-reported.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-21 · just outside the 24–48h window</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Anthropic changelog</a>
+        <a class="src" href="https://www.constellationr.com/insights/news/anthropic-launches-claude-opus-56-claude-sonnet-56">Constellation Research</a>
+        <a class="src" href="https://www.vktr.com/ai-platforms/claude-opus-56-and-sonnet-56-arrive-with-same-pricing/">VKTR</a>
+      </span>
+    </div>
+    <div class="context">
+      <span class="lbl">Theme (unverified specifics)</span>
+      Year-end wrap-ups describe a cluster of frontier-model releases from OpenAI and Anthropic paired with heightened safety / biorisk and cyber-misuse restrictions. Exact dates and model names varied across low-quality trackers and could not be confirmed, so this is thematic context only — specific "new model" claims from aggregators were excluded to avoid repeating fabrications.
+    </div>
+
+    <h3 class="sub">Relevant to a large dental clinic (market view)</h3>
+    <div class="nothing">Nothing relevant in the last 24h.</div>
+    <div class="context">
+      <span class="lbl">Recent context (older than the window)</span>
+      No dental-AI item was published 23–25 Dec. For orientation: Pearl's FDA 510(k) clearance for caries/pathology detection on panoramic X-rays dates to ~Dec 2025; Oryx's "AI Voice Receptionist" is in beta with general availability planned for Q1 2027; Planet DDS and Intiveo patient-engagement launches are 2025-era. The practical watch-list for a large clinic remains AI radiographic triage, voice/front-desk automation, and patient-comms scheduling.
+    </div>
+  </section>
+
+  <!-- 3. TECHNOLOGY -->
+  <section id="tech">
+    <div class="cat-head"><span class="cnum">3</span><h2>Technology</h2></div>
+
+    <h3 class="sub">Patents &amp; launches — Global</h3>
+    <div class="nothing">Nothing relevant in the last 24h (no product launch or patent grant dated 23–25 Dec 2026 could be verified).</div>
+
+    <h3 class="sub">Patents &amp; launches — Romania</h3>
+    <div class="item">
+      <h4>Romania's in-force patent stock reported sharply higher (WIPO indicators)</h4>
+      <p>A Romanian business outlet, citing WIPO's World Intellectual Property Indicators 2026, reported that Romania ended 2025 with roughly 101,696 invention patents in force (versus ~27,474 in 2024), while national filings at OSIM fell ~19% to 656 applications. The jump in the in-force figure is very large and should be checked against the primary WIPO report before being relied upon.</p>
+      <div class="meta">
+        <span class="badge b-unver">Unverified</span>
+        <span class="date-chip">2026-12-21 · single accessible source</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://www.economica.net/romania-in-atentia-onu-dupa-o-crestere-spectaculoasa-a-numarului-de-brevete-in-vigoare-cat-de-inventivi-sunt-de-fapt-romanii_1005452.html">Economica.net</a>
+        <a class="src" href="https://www.osim.ro/images/Publicatii/Inventii/2026/">OSIM bulletins (cross-check)</a>
+      </span>
+    </div>
+  </section>
+
+  <!-- 4. PSYCHOLOGY -->
+  <section id="psychology">
+    <div class="cat-head"><span class="cnum">4</span><h2>Psychology</h2></div>
+
+    <h3 class="sub">Adults</h3>
+    <div class="item">
+      <h4>US adults' self-rated mental health near a record low (Gallup)</h4>
+      <p>A Gallup survey released in mid-December 2026 found only about 31% of US adults rate their mental or emotional well-being as "excellent" — well below the pre-pandemic norm (which never fell below ~42% from 2001–2019). Gallup's related tracking shows adult depression still elevated versus a decade ago. The DSM-5 link is limited: these are self-reported well-being ratings, not clinician diagnoses, so they signal population-level distress rather than any change in diagnostic criteria.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-16</span>
+      </div>
+      <p class="caveat">Caveat: outlets differ on the exact figure (31% in Dec-2026 coverage vs a 29% figure tied to a late-2025 West Health–Gallup survey). Treat the precise percentage as approximate; the direction is consistent.</p>
+      <span class="srcs">
+        <a class="src" href="https://news.gallup.com/poll/700079/mental-health-ratings-continue-worsen.aspx">Gallup</a>
+        <a class="src" href="https://www.psychiatrist.com/news/americans-mental-health-ratings-hit-a-new-low">Psychiatrist.com</a>
+      </span>
+    </div>
+
+    <h3 class="sub">Children — what's developing in a ~6-year-old (Andrei, b. 2020)</h3>
+    <div class="item">
+      <h4>Middle childhood begins: executive function, literacy and social reasoning</h4>
+      <p>At six, a child enters "middle childhood." The prefrontal cortex drives rapid gains in executive function — working memory, impulse control and sustained attention (a typical six-year-old focuses for roughly 15 minutes). Early literacy consolidates (full sentences, sounding out unfamiliar words, phonemic awareness), emotional regulation improves but is still modelled on parents, and social cognition expands sharply toward fairness, rules, friendships and independence. Preschool-era fears (monsters, animals, being taken) often linger.</p>
+      <p><strong>Watch for in the coming year:</strong> trouble sounding out words or unmet language/cognitive milestones (possible early learning difficulty — raise with the pediatrician early); attention, vision or hearing issues that surface as school demands rise; emotional-regulation struggles; and screen time crowding out play, sleep and family time. Milestones are ranges, not deadlines.</p>
+      <div class="meta">
+        <span class="badge b-bg">Background / evergreen</span>
+        <span class="date-chip">developmental-science consensus</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://www.cdc.gov/child-development/positive-parenting-tips/middle-childhood-6-8-years.html">CDC — middle childhood 6–8</a>
+        <a class="src" href="https://www.healthychildren.org/English/ages-stages/Your-Childs-Checkups/Pages/your-checkup-checklist-6-years-old.aspx">AAP HealthyChildren</a>
+      </span>
+    </div>
+  </section>
+
+  <!-- 5. EDUCATION -->
+  <section id="education">
+    <div class="cat-head"><span class="cnum">5</span><h2>Education</h2></div>
+
+    <h3 class="sub">The next 20 years vs. the classical school model</h3>
+    <div class="item">
+      <h4>OECD's four scenarios for schooling to 2040</h4>
+      <p>Rather than a single forecast, the OECD's <em>Back to the Future of Education</em> frames four scenarios to 2040: (1) <strong>Schooling extended</strong> — schools much as today, expanded; (2) <strong>Education outsourced</strong> — learning fragments across many providers and digital markets; (3) <strong>Schools as learning hubs</strong> — the building stays but opens up and becomes flexible and community-linked; (4) <strong>Learn-as-you-go</strong> — formal schooling largely dissolves into AI/technology-mediated lifelong learning. The OECD stresses these are not predictions; its 2025 trends work reinforces that the future is "seldom a mere continuation of the past."</p>
+      <div class="meta">
+        <span class="badge b-bg">Background / evergreen</span>
+        <span class="date-chip">OECD scenarios</span>
+      </div>
+      <p class="caveat">Caveat: no credible source issues a single 20-year numerical prediction about "classical schools" — the serious material is scenario/trend work, presented here as such.</p>
+      <span class="srcs">
+        <a class="src" href="https://www.oecd.org/en/publications/back-to-the-future-s-of-education_178ef527-en.html">OECD — Back to the Future of Education</a>
+      </span>
+    </div>
+
+    <h3 class="sub">How to educate a ~6-year-old (Andrei, b. 2020)</h3>
+    <div class="item">
+      <h4>Explicit phonics plus guided play</h4>
+      <p>The strongest evidence for early reading supports explicit, systematic phonics and phonemic-awareness instruction (the "science of reading"). A meta-analysis found that for ages 3–8, <em>guided</em> play — adult-led activities with a clear learning goal — can match direct instruction in some literacy and executive-function domains, though evidence that play specifically lifts literacy is weaker and contested. Practical takeaway: pair explicit phonics with guided (not purely free) play built around literacy goals, read aloud daily, keep attention tasks short (~15 min), and support it all with sleep, physical activity and limited screens.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-chip">evidence base mixed on play</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://ies.ed.gov/learn/blog/play-and-learn-effectiveness-play-teaching-strategy-early-grades">IES / REL Mid-Atlantic</a>
+        <a class="src" href="https://hechingerreport.org/kids-can-learn-more-from-guided-play-than-from-direct-instruction-report-finds/">Hechinger Report</a>
+      </span>
+    </div>
+  </section>
+
+  <!-- 6. MEDICINE -->
+  <section id="medicine">
+    <div class="cat-head"><span class="cnum">6</span><h2>Medicine</h2></div>
+    <div class="nothing">Nothing confirmable in the strict last 24h (23–25 Dec) for a new "first" — the items below are the freshest well-verified results (14–21 Dec 2026).</div>
+
+    <div class="item">
+      <h4>First patient dosed with a gene therapy for Type 1 diabetes</h4>
+      <p>Kriya Therapeutics dosed the first participant in its Phase 1/2 RELIEVE trial of an investigational gene therapy (VV-14300) for long-standing, poorly controlled Type 1 diabetes. The single-dose therapy is injected into leg muscle and is designed to make muscle cells produce glucokinase to improve glucose uptake; the trial plans ~29 adults over about two years, with safety as the primary goal. Only one patient has been dosed, so efficacy is entirely unproven so far.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-17 (some coverage 12-21)</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://www.goodmorningamerica.com/wellness/story/person-receives-1st-kind-gene-therapy-type-1-139097489">GMA / ABC</a>
+        <a class="src" href="https://clinicaltrialsarena.com/news/kriya-doses-first-patient-type-1-diabetes">Clinical Trials Arena</a>
+      </span>
+    </div>
+
+    <div class="item">
+      <h4>Four-drug combo deepens responses in multiple myeloma (ADVANCE trial)</h4>
+      <p>In the randomized Phase 2 ADVANCE trial, adding daratumumab to the KRd regimen (carfilzomib, lenalidomide, dexamethasone) markedly deepened responses and improved progression-free survival versus three drugs: about 54.7% of the four-drug group reached MRD-negativity with at least a very good partial response, versus 27.9% on three drugs, with roughly a 65% lower relative hazard of progression or death. Presented at ASH 2026 and published simultaneously in JAMA Oncology.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-16</span>
+      </div>
+      <p class="caveat">Caveat: sources disagree on enrollment (288 vs 306 patients) — verify against the JAMA Oncology paper.</p>
+      <span class="srcs">
+        <a class="src" href="https://www.news-medical.net/news/20261216/Four-drug-combination-improves-disease-control-in-multiple-myeloma-trial.aspx">News-Medical</a>
+        <a class="src" href="https://www.healio.com/news/hematology-oncology/20261216/addition-of-daratumumab-to-established-myeloma-regimen-significantly-improves-outcomes">Healio</a>
+      </span>
+    </div>
+
+    <div class="item">
+      <h4>Milvexian fails to cut recurrent stroke (Phase 3 LIBREXIA-STROKE)</h4>
+      <p>Bristol Myers Squibb and Johnson &amp; Johnson reported that the factor XIa inhibitor milvexian, added to antiplatelet therapy, did not significantly reduce recurrent ischemic stroke versus placebo in patients after a noncardioembolic stroke or high-risk TIA; superiority was not shown, though safety was reassuring. The result follows an earlier futility stop in the ACS program; the atrial-fibrillation readout (LIBREXIA-AF) is expected in Q1 2027. It tempers expectations for the factor XIa class in stroke.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-14</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://www.tctmd.com/news/milvexian-misses-primary-endpoint-librexia-stroke-trial">TCTMD</a>
+        <a class="src" href="https://www.hcplive.com/view/milvexian-fails-to-reduce-recurrent-stroke-phase-3-librexia-stroke-trial">HCPLive</a>
+      </span>
+    </div>
+  </section>
+
+  <!-- 7. ECONOMY -->
+  <section id="economy">
+    <div class="cat-head"><span class="cnum">7</span><h2>Economy</h2></div>
+    <h3 class="sub">Mergers &amp; acquisitions (above thresholds)</h3>
+
+    <div class="item">
+      <h4>AAR Corp closes acquisition of 65% of MRO Holdings (US, &gt;$100M)</h4>
+      <p>US aviation-services firm AAR completed its purchase of a 65% controlling stake in Panama-based MRO Holdings, a deal signed in late September 2026. Reported consideration figures vary across filings — the press release cites ~$1.7bn consideration (~$945M cash) and a ~$4.0bn implied enterprise value, while the 8-K/A gives an estimated cash purchase price of ~$2.33bn. AAR holds options to buy the remaining 35% over four years.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-22</span>
+      </div>
+      <p class="caveat">Caveat: price figures genuinely conflict across AAR's own filings — do not cite a single number without this note.</p>
+      <span class="srcs">
+        <a class="src" href="https://www.sec.gov/Archives/edgar/data/0000001750/000110465926139912/tm2632182d2_8k.htm">SEC 8-K</a>
+        <a class="src" href="https://finviz.com/news/435913/aar-completes-acquisition-of-controlling-interest-in-mro-holdings">Finviz</a>
+      </span>
+    </div>
+
+    <div class="item">
+      <h4>Altria + Japan Tobacco raise bid for Imperial Brands — rejected</h4>
+      <p>The Altria (US) and Japan Tobacco consortium lifted its cash offer for UK-listed Imperial Brands to £38.50/share (up to £39.77 including dividends), valuing it at roughly £29.9bn (~$38bn), under a plan that would split Imperial regionally. Imperial's board unanimously rejected the proposal, most recently on 21 December. A UK Takeover Code deadline for a firm offer fell at 5pm on 24 December.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified (bid &amp; rejection)</span>
+        <span class="date-chip">2026-12-21 · deadline 12-24</span>
+      </div>
+      <p class="caveat">Caveat: the post-deadline outcome (firm offer, walk-away or extension) could not be confirmed as of this edition.</p>
+      <span class="srcs">
+        <a class="src" href="https://www.pymnts.com/cpi-posts/imperial-brands-rejects-sweetened-38-billion-bid-from-altria-japan-tobacco/">PYMNTS</a>
+        <a class="src" href="https://live.euronext.com/en/financial-news/imperial-brands-rejects-sweetened-38-billion-takeover-proposal-altria-japan-tobacco">Euronext</a>
+      </span>
+    </div>
+
+    <div class="item">
+      <h4>Romania: Transilvania Investments sells Mecanica Codlea stake (&gt;€1M)</h4>
+      <p>Transilvania Investments (BVB: TRANSI) sold its ~81% stake (60,156,150 shares) in Mecanica Codlea for about 25.23M lei (~€5M), at roughly 0.42 lei/share. The trade was reported on 18 December, with settlement due 22 December 2026.</p>
+      <div class="meta">
+        <span class="badge b-partial">Partial</span>
+        <span class="date-chip">2026-12-18 · settlement 12-22</span>
+      </div>
+      <p class="caveat">Caveat: based on one outlet citing the company's BVB current report; not cross-checked against a second independent source.</p>
+      <span class="srcs">
+        <a class="src" href="https://financialintelligence.ro/transilvania-investments-si-a-vandut-participatia-de-8107-la-mecanica-codlea-pentru-2523-milioane-de-lei/">Financial Intelligence</a>
+      </span>
+    </div>
+  </section>
+
+  <!-- 8. POLITICS -->
+  <section id="politics">
+    <div class="cat-head"><span class="cnum">8</span><h2>Politics</h2></div>
+
+    <h3 class="sub">New leadership appointments (EU / Romania / USA)</h3>
+    <div class="item">
+      <h4>EU: Pablo Hernández de Cos appointed ECB President</h4>
+      <p>The European Council appointed the former Bank of Spain governor to succeed Christine Lagarde as President of the European Central Bank, effective 8 February 2027. The European Parliament had backed him by 477 votes to 89, with 37 abstentions.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-16 · outside 24–48h, most recent EU appointment</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://www.brusselstimes.com/2455244/eu-council-appoints-spains-pablo-hernandez-de-cos-president-of-ecb">Brussels Times</a>
+        <a class="src" href="https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde">Axios</a>
+      </span>
+    </div>
+    <div class="item">
+      <h4>USA: Senate confirms 100+ Trump nominees in one batch</h4>
+      <p>In one of the Republican majority's final acts before losing control in January, the Senate confirmed more than 100 executive-branch nominees at once (the package passed 50–47 just after midnight Sunday), including assistant and under-secretaries, about two dozen ambassadors, and a new director of the National Counterterrorism Center. Two nominees were rejected — Christopher Mufarrige (FTC) and Nathaniel Morris (ambassador to Colombia).</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-20 · just outside 48h</span>
+      </div>
+      <span class="srcs">
+        <a class="src" href="https://www.live5news.com/2026/12/20/senate-confirms-more-than-100-trump-nominees-one-republican-majoritys-final-acts/">AP via Live5News</a>
+        <a class="src" href="https://www.wbtv.com/2026/12/20/senate-confirms-more-than-100-trump-nominees-one-republican-majoritys-final-acts/">AP via WBTV</a>
+      </span>
+    </div>
+    <div class="context">
+      <span class="lbl">Romania</span>
+      Nothing relevant in the last 24h. Most recent appointment found: Cristian-Silviu Buşoi named Energy Minister (decree signed 11 Dec 2026).
+    </div>
+
+    <h3 class="sub">New laws adopted that will apply</h3>
+    <div class="item">
+      <h4>Romania: law letting the Government issue ordinances during parliamentary recess</h4>
+      <p>President Nicușor Dan promulgated a law (bill PL-x 792/2026) empowering the Government to issue ordinances in non-organic-law areas during the recess — covering reorganization/merger of public authorities and institutions, cultural institutions and CAP funding. The ordinances must be submitted to Parliament in the first ordinary session of 2027. It applies once published in Monitorul Oficial.</p>
+      <div class="meta">
+        <span class="badge b-ok">Verified</span>
+        <span class="date-chip">2026-12-22</span>
+      </div>
+      <p class="caveat">Caveat: the primary Monitorul Oficial text/number was not independently retrieved in-session.</p>
+      <span class="srcs">
+        <a class="src" href="https://www.bursa.ro/-presedintele-nicusor-dan-a-promulgat-legea-care-permite-guvernului-sa-emita-ordonante-in-vacanta-parlamentara-07835160">Bursa</a>
+        <a class="src" href="https://www.wall-street.ro/articol/politica/guvernul-va-putea-sa-emita-de-acum-oug-uri-in-timpul-vacantei-parlamentare">Wall-Street.ro</a>
+      </span>
+    </div>
+    <div class="context">
+      <span class="lbl">EU (EUR-Lex) &amp; USA (Federal Register / Congress)</span>
+      Nothing relevant in the last 24h. EU: a Council-agreed regulation postponing certain obligations (PE-CONS 71/1/26, 16 Dec) was not yet published in the Official Journal as of search. USA: no new law signed within the window was found; a single tracker cites an ONC "Health Data, Technology, and Interoperability" final rule taking effect 28 Dec 2026, but its publication date is unconfirmed (single source).
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Method:</strong> Each item is researched against the last 24–48h, then checked for at least two independent sources. "Verified" = corroborated by 2+ sources; "Partial" = corroborated but with gaps; "Unverified" = a single source; "Background/evergreen" = established consensus, not breaking news. Summaries are written in-house to respect source copyright. On Christmas Day the verifiable flow was light, so several sections are empty by design rather than padded.</p>
+  <p>📁 <a href="arhiva/">Archive</a> — past editions &nbsp;·&nbsp; Generated 25 December 2026.</p>
+</footer>
+</body>
+</html>
