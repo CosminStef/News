@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="manifest.json">
+<title>Daily Briefing — December 26, 2026</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --card2:#1d212b; --line:#2a2f3a;
+    --txt:#e7e9ee; --muted:#9aa3b2; --accent:#6ea8fe; --accent2:#8be0c0;
+    --ok:#2f9e5e; --okbg:#10361f; --warn:#c08a2a; --warnbg:#3a2e12;
+    --bad:#c0564a; --badbg:#3a1a16;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--txt);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);}
+  .wrap{max-width:820px;margin:0 auto;padding:22px 16px 72px}
+  header.top{padding:14px 0 10px;border-bottom:1px solid var(--line);margin-bottom:18px}
+  .kicker{color:var(--accent);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+  h1{font-size:27px;line-height:1.2;margin:6px 0 4px}
+  .date{color:var(--muted);font-size:15px}
+  .intro{color:var(--muted);font-size:14.5px;margin:14px 0 0;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:18px 0 26px}
+  nav.toc h2{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 10px}
+  nav.toc ol{margin:0;padding-left:20px;columns:2;column-gap:22px}
+  @media(max-width:560px){nav.toc ol{columns:1}}
+  nav.toc li{margin:4px 0}
+  nav.toc a{color:var(--txt);text-decoration:none}
+  nav.toc a:hover{color:var(--accent)}
+  section.cat{margin:0 0 34px;scroll-margin-top:14px}
+  .cat-head{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--accent);
+    padding-bottom:8px;margin-bottom:6px}
+  .cat-head h2{font-size:21px;margin:0}
+  .cat-num{color:var(--accent);font-weight:800;font-size:15px}
+  .sub{color:var(--accent2);font-size:13px;text-transform:uppercase;letter-spacing:.08em;
+    font-weight:700;margin:18px 0 8px}
+  .note{color:var(--muted);font-size:13.5px;font-style:italic;margin:4px 0 2px}
+  article.item{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:13px 15px;margin:10px 0}
+  article.item h3{font-size:16.5px;margin:0 0 6px;line-height:1.35}
+  article.item p{margin:0 0 9px;font-size:15px;color:#d7dae2}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px}
+  .badge{font-weight:700;border-radius:999px;padding:2px 10px;font-size:11.5px;
+    text-transform:uppercase;letter-spacing:.04em}
+  .b-ok{background:var(--okbg);color:#7fe3a4;border:1px solid #1f5b35}
+  .b-warn{background:var(--warnbg);color:#e9c67f;border:1px solid #6b5115}
+  .b-bad{background:var(--badbg);color:#f0a79c;border:1px solid #6b2a22}
+  .when{color:var(--muted)}
+  .src{margin-top:4px}
+  .src a{color:var(--accent);text-decoration:none;font-size:12.5px;word-break:break-word}
+  .src a:hover{text-decoration:underline}
+  .src .dot{color:var(--muted);margin:0 6px}
+  .empty{color:var(--muted);font-style:italic;background:var(--card2);
+    border:1px dashed var(--line);border-radius:10px;padding:9px 13px;margin:8px 0;font-size:14.5px}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding-top:16px;color:var(--muted);font-size:13px}
+  footer a{color:var(--accent);text-decoration:none}
+  .legend{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0}
+  .totop{display:inline-block;margin-top:8px;color:var(--muted);text-decoration:none;font-size:12.5px}
+  a.anchor{color:inherit;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+<header class="top">
+  <div class="kicker">Personal Briefing</div>
+  <h1>Daily News Briefing</h1>
+  <div class="date">Friday, December 26, 2026</div>
+  <div class="legend">
+    <span class="badge b-ok">Verified</span>
+    <span class="badge b-warn">Partial</span>
+    <span class="badge b-bad">Unverified</span>
+  </div>
+  <p class="intro"><strong>Editor's note on timing.</strong> The 24–48h window this edition covers falls over the Christmas holiday, when newsrooms, regulators, journals and patent offices publish little. Where the strict window held nothing, each subsection says so plainly ("Nimic relevant în ultimele 24h") and, where useful, the freshest verified item from the past 1–2 weeks is given instead — always with its real date so you can judge. Every item below carries a confidence badge and its sources; nothing is included without a source.</p>
+</header>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#dental">Dental</a></li>
+    <li><a href="#ai">Artificial Intelligence</a></li>
+    <li><a href="#tech">Technology</a></li>
+    <li><a href="#psychology">Psychology</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#medicine">Medicine</a></li>
+    <li><a href="#economy">Economy</a></li>
+    <li><a href="#politics">Politics</a></li>
+  </ol>
+</nav>
+
+<!-- ============ 1. DENTAL ============ -->
+<section class="cat" id="dental">
+  <div class="cat-head"><span class="cat-num">01</span><h2><a class="anchor" href="#dental">Dental</a></h2></div>
+
+  <div class="sub">Dental medical discoveries</div>
+  <article class="item">
+    <h3>Egg-yolk antibodies + near-infrared light selectively kill gum-disease bacteria</h3>
+    <p>Nagoya University researchers adapted a cancer-derived near-infrared photoimmunotherapy technique to periodontitis: hen-derived IgY antibodies against <em>P. gingivalis</em> are coupled to a light-activated dye. In mice the method cut alveolar bone loss while sparing beneficial <em>Streptococcus</em>, unlike antibiotics. It remains pre-clinical with no human trials yet.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Published late Nov 2026, re-reported Dec 1, 2026</span></div>
+    <div class="src">
+      <a href="https://en.nagoya-u.ac.jp/news/articles/pr-new-therapy-eliminates-gum-disease-bacterium/">Nagoya University</a><span class="dot">·</span>
+      <a href="https://www.eurekalert.org/news-releases/1138531">EurekAlert</a><span class="dot">·</span>
+      <a href="https://dentistry.co.uk/2026/12/01/no-yolk-egg-antibodies-used-to-treat-gum-disease/">Dentistry.co.uk</a>
+    </div>
+  </article>
+  <div class="note">For the strict Dec 23–26 window: Nimic relevant în ultimele 24h.</div>
+
+  <div class="sub">New technologies (implants, scanners, software)</div>
+  <article class="item">
+    <h3>SprintRay moves from 3D printing to a connected digital-dentistry platform</h3>
+    <p>SprintRay unveiled "Foundation," its first wireless full-color intraoral scanner, plus a compact "Nano Series" chairside print/wash/cure system and a ceramic-resin partnership with GC for same-day permanent restorations. US shipments began around November 2026; EU/UK/MEA availability is slated for Q1 2027.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Announced Oct 2026 (3DNext); secondary coverage Dec 10, 2026</span></div>
+    <div class="src">
+      <a href="https://dentistry.co.uk/2026/12/10/sprintray-expands-beyond-3d-printing-with-connected-digital-dentistry-platform-unveiled-at-3dnext-2026/">Dentistry.co.uk</a><span class="dot">·</span>
+      <a href="https://3dprintingindustry.com/news/sprintray-builds-a-one-stop-digital-dentistry-workflow-from-scanning-to-curing-255834/">3D Printing Industry</a>
+    </div>
+  </article>
+  <div class="note">For the strict Dec 23–26 window: Nimic relevant în ultimele 24h (no new launch indexed in-window).</div>
+
+  <div class="sub">New clinic processes (call center, patient care, SOPs)</div>
+  <article class="item">
+    <h3>AI front-office / call-center automation in dental practices (trend)</h3>
+    <p>Trade coverage describes AI "receptionists" that answer calls (including after-hours), check availability, and book or confirm appointments, plus call-analytics to recover missed opportunities. Guidance stresses tight integration with the practice-management system, HIPAA compliance and hallucination safeguards, positioning the tools as staff augmentation rather than replacement. Vendor-cited statistics are unverified.</p>
+    <div class="meta"><span class="badge b-bad">Unverified</span><span class="when">Ongoing 2026 (vendor/sponsored material, not in-window)</span></div>
+    <div class="src">
+      <a href="https://dentaleconomics.com/practice/article/55336982/smarter-conversations-how-ai-is-transforming-the-dental-front-office">Dental Economics</a><span class="dot">·</span>
+      <a href="https://www.drbicuspid.com/dental-practice/patient-communication/article/15748243/ai-and-elevating-the-dental-patient-experience">DrBicuspid</a>
+    </div>
+  </article>
+  <div class="note">For the strict Dec 23–26 window: Nimic relevant în ultimele 24h.</div>
+
+  <div class="sub">Clinic sales / acquisitions (Romania + global)</div>
+  <article class="item">
+    <h3>Ambity DSO takes majority stake in Smiley Dental &amp; Orthodontics (~$31M), Texas</h3>
+    <p>Dallas-based Ambity DSO acquired a majority stake in Smiley Dental &amp; Orthodontics at a roughly $31M valuation — its largest deal to date — adding Smiley's 25 Texas clinics across Dallas–Fort Worth, Austin and San Antonio. Founders Lynh Pham, DDS and Kido Pham retain a significant stake; the move follows an orthodontics-first management arrangement begun in 2025.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 18, 2026</span></div>
+    <div class="src">
+      <a href="https://www.beckersdental.com/dso-dpms/texas-dso-acquires-majority-stake-in-25-location-orthodontic-group-for-31m/">Becker's Dental</a><span class="dot">·</span>
+      <a href="https://dealroom.co/news/183410-ambity-takes-majority-stake-in-texas-dental-chain-smiley-at-31m-valuatio/">Dealroom</a>
+    </div>
+  </article>
+  <div class="empty"><strong>Romania:</strong> Nimic relevant în ultimele 24h. No Romanian dental-clinic transaction surfaced for the window; English/EU indexes cover Romanian deal flow poorly, so Romanian-language business press (ZF, Profit.ro, economica.net) and SEAP would be the next step.</div>
+
+  <div class="sub">Key-people moves (leadership / doctors)</div>
+  <article class="item">
+    <h3>Straumann Group — Christopher Norbye as CEO</h3>
+    <p>Straumann Group's CEO transition to Christopher Norbye is reported to take effect December 1, 2026. This came from a single trade roundup; LinkedIn could not be checked in this session, so the date and details are not independently confirmed.</p>
+    <div class="meta"><span class="badge b-bad">Unverified</span><span class="when">Effective ~Dec 1, 2026 (single source)</span></div>
+    <div class="src">
+      <a href="https://www.beckersdental.com/executive-moves/15-new-dental-ceos-in-2026/">Becker's Dental — 2026 CEO roundup</a>
+    </div>
+  </article>
+  <div class="note">For the strict Dec 23–26 window: Nimic relevant în ultimele 24h (no in-window appointment found; LinkedIn not accessible here).</div>
+
+  <div class="sub">New dental lab processes &amp; technologies</div>
+  <article class="item">
+    <h3>Additive manufacturing + AI design becoming the lab standard</h3>
+    <p>A CU Anschutz School of Dental Medicine feature frames the lab direction as broader digital-workflow adoption, more AI-powered design software, and rapid additive-manufacturing advances for printing dentures, crowns and other restorations. Separately, 3Shape's AI lab workflows (automatic margin-line detection, AI design proposals) illustrate the same shift, though those releases predate 2026.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">CU Anschutz feature Oct 23, 2026 (not in-window)</span></div>
+    <div class="src">
+      <a href="https://news.cuanschutz.edu/dental/digital-dentistry-is-the-new-standard-cu-anschutz-dental-is-shaping-whats-next">CU Anschutz</a><span class="dot">·</span>
+      <a href="https://www.dental-tribune.com/news/3shape-presents-new-ai-workflows-for-improved-dental-laboratory-efficiency/">Dental Tribune</a>
+    </div>
+  </article>
+  <div class="note">For the strict Dec 23–26 window: Nimic relevant în ultimele 24h.</div>
+
+  <div class="sub">Courses &amp; the online-CE market (English-language)</div>
+  <article class="item">
+    <h3>What sells in online dental continuing education (market read)</h3>
+    <p>No public 2026 sales ranking exists, but live course catalogs reveal demand signals. The ADA's CE storefront flags opioid-prescriber / MATE Act compliance as a best-seller and leans into substance-use, GLP-1 and oral–systemic topics; Dentaltown runs 500+ courses heavy on imaging (pano vs CBCT) and practice management/transitions. Recurring high-demand English-language themes: regulatory compliance, oral-systemic/GLP-1, imaging/CBCT, and practice management. Inferred from catalogs, not enrollment data.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Current catalogs (ongoing 2026)</span></div>
+    <div class="src">
+      <a href="https://www.ada.org/en/education/continuing-education">ADA CE</a><span class="dot">·</span>
+      <a href="https://www.dentaltown.com/ce">Dentaltown CE</a>
+    </div>
+  </article>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<!-- ============ 2. AI ============ -->
+<section class="cat" id="ai">
+  <div class="cat-head"><span class="cat-num">02</span><h2><a class="anchor" href="#ai">Artificial Intelligence</a></h2></div>
+
+  <div class="sub">Notable AI news (any domain)</div>
+  <article class="item">
+    <h3>Anthropic launches Claude Opus 5.6 and Sonnet 5.6</h3>
+    <p>Anthropic released two new frontier models, pitched as a step up over the 5.5 generation at unchanged API pricing, with Opus 5.6 able to run for hours on complex tasks such as auditing large codebases, plus improved reading of charts and diagrams. The wide release of Opus 5.6 reportedly added misuse safeguards after it crossed an internal biology-risk threshold, shipping with an updated system card.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 21, 2026</span></div>
+    <div class="src">
+      <a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Anthropic changelog</a><span class="dot">·</span>
+      <a href="https://www.constellationr.com/insights/news/anthropic-launches-claude-opus-56-claude-sonnet-56">Constellation Research</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>OpenAI opens "Voyager" early-access program with GPT-Ada</h3>
+    <p>OpenAI unveiled Voyager, an invite-only program giving select partners access to GPT-Ada, an advanced model not offered in ChatGPT. OpenAI says the model completed safety testing including external evaluation and that there is no near-term plan for a wide public release, with capabilities to be folded into public models over time.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 21, 2026</span></div>
+    <div class="src">
+      <a href="https://openai.com/index/voyager/">OpenAI</a><span class="dot">·</span>
+      <a href="https://betanews.com/article/gpt-ada-model-openai-voyager/">BetaNews</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Google launches Gemini Helium</h3>
+    <p>Google announced Gemini Helium, a faster, more efficient model positioned to replace the recently launched Gemini Hydrogen, reportedly matching its top intelligence score while using roughly 40% fewer output tokens. It rolled out across the Gemini API, AI Studio, the Gemini app and business products.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 18, 2026</span></div>
+    <div class="src">
+      <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google blog</a><span class="dot">·</span>
+      <a href="https://thenewstack.io/google-gemini-helium-model/">The New Stack</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Four US states sue major AI companies over "high-risk" model safety</h3>
+    <p>Rhode Island, Kentucky, New Hampshire and New Mexico filed a federal suit seeking court-ordered independent safety reviews before release of the most advanced AI models. Defendants include OpenAI, Meta, Anthropic, Google and SpaceX, plus several Chinese firms; the states seek third-party assessor access and whistleblower protections, not monetary penalties.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 16, 2026</span></div>
+    <div class="src">
+      <a href="https://www.edweek.org/technology/4-states-sue-ai-companies-seek-safety-measures-before-release-of-high-risk-tech/2026/12">EdWeek</a><span class="dot">·</span>
+      <a href="https://www.ctvnews.ca/sci-tech/article/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/">CTV News</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Meta smart glasses face Dutch court challenge; ruling expected ~Dec 24</h3>
+    <p>Dutch consumer and digital-rights groups asked the Amsterdam District Court to halt sales of Meta's camera/AI smart glasses, arguing they enable filming people without consent under EU/GDPR rules; Meta denies processing EU-recorded images. A summary ruling was expected around Dec 24 — the one item plausibly inside the window — but the outcome could not be confirmed from a second reputable source.</p>
+    <div class="meta"><span class="badge b-bad">Unverified</span><span class="when">Ruling expected ~Dec 24, 2026 (outcome unconfirmed)</span></div>
+    <div class="src">
+      <a href="https://cybernews.com/tech/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales/">Cybernews</a><span class="dot">·</span>
+      <a href="https://nltimes.nl/2026/11/26/meta-defends-ai-glasses-court-dutch-groups-demand-ban">NL Times</a>
+    </div>
+  </article>
+
+  <div class="sub">For a large dental clinic (market perspective)</div>
+  <article class="item">
+    <h3>Oryx Dental Software — "Ori IQ" data assistant + AI Voice Receptionist (beta)</h3>
+    <p>Oryx launched Ori IQ, an in-app natural-language tool for querying practice data, and debuted a beta AI Voice Receptionist that answers patient calls and can book, confirm, reschedule and cancel appointments within the practice's own scheduling rules, working off the existing schedule and patient records. General availability is planned for Q1 2027 — directly relevant to call-center automation and scheduling for a large clinic.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 17, 2026</span></div>
+    <div class="src">
+      <a href="https://www.dentistrytoday.com/oryx-launches-new-ai-tools-for-dental-practices/">Dentistry Today</a><span class="dot">·</span>
+      <a href="https://www.beckersdental.com/ai-teledentistry/oryx-dental-software-releases-ori-iq-debuts-ai-voice-receptionist/">Becker's Dental</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Context: AI for radiograph reading and clinical documentation</h3>
+    <p>Two older but relevant market reference points for a multi-chair clinic or DSO: Pearl's FDA 510(k) clearance for AI reading of panoramic X-rays (flagging caries, periapical lesions and impacted molars), from Dec 2025; and Curve Dental's "Curve Care+" native clinical-AI suite for voice-driven documentation and charting, from mid-2026. Both show where diagnostic-support and ambient-scribe automation are heading, but neither is in-window.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Out of window — Dec 2025 / Jul 2026</span></div>
+    <div class="src">
+      <a href="https://hellopearl.com/news/pearl-expands-dental-ai-capabilities-with-fda-clearance-for-panoramic-x-rays">Pearl</a><span class="dot">·</span>
+      <a href="https://www.drbicuspid.com/clinical/treatment-software/ai/article/15829798/curve-dental-curve-dental-launches-curve-care-clinical-ai-suite">DrBicuspid</a>
+    </div>
+  </article>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<!-- ============ 3. TECHNOLOGY ============ -->
+<section class="cat" id="tech">
+  <div class="cat-head"><span class="cat-num">03</span><h2><a class="anchor" href="#tech">Technology</a></h2></div>
+
+  <div class="sub">New patents &amp; product launches (global + Romania)</div>
+  <article class="item">
+    <h3>Samsung unveils Exynos 2700 (2nm) chip for Galaxy S27</h3>
+    <p>Samsung officially announced its Exynos 2700 flagship system-on-chip — a 2nm part reported to be in mass production — alongside a companion Exynos Modem 2700, claiming up to ~33% stronger graphics. The chip is expected to power some Galaxy S27 models outside North America and China, with phones due in early 2027.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 22, 2026</span></div>
+    <div class="src">
+      <a href="https://neowin.net/news/samsung-unveils-exynos-2700-featuring-up-to-33-faster-graphics">Neowin</a><span class="dot">·</span>
+      <a href="https://androidauthority.com/samsung-exynos-2700-announced-3748958">Android Authority</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>HONOR Magic9 Pro Max launched for Middle East &amp; Africa (Abu Dhabi)</h3>
+    <p>HONOR unveiled the Magic9 Pro Max at an Abu Dhabi imaging event, headlining a dual-200MP camera co-developed with ARRI, a Snapdragon 8 Elite Extreme-class chip, a ~6.8" LTPO OLED and an 8,000mAh battery, with UAE pre-orders from AED 4,499. Sources disagree on the exact on-sale date (Dec 25 vs Dec 28).</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Event Dec 22, 2026 (sale date conflicts)</span></div>
+    <div class="src">
+      <a href="https://gizmochina.com/2026/12/22/honor-magic9-pro-max-middle-east-africa-launch/">Gizmochina</a><span class="dot">·</span>
+      <a href="https://www.fonearena.com/blog/499190/honor-magic9-pro-max-abu-dhabi-launch.html">Fonearena</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Romania: HONOR confirms Magic9 series coming to the local market</h3>
+    <p>HONOR said it is preparing to bring the Magic9 series (Pro Max, Lite+ and Lite) to Romania, with full specs, prices and availability to follow "soon." No Romanian price or on-sale date has been given; broader European timing is reported for January 2027.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Dec 23, 2026 (no concrete RO price/date)</span></div>
+    <div class="src">
+      <a href="https://www.economica.net/honor-pregateste-lansarea-noi-serii-honor-magic9-in-romania_1007690.html">Economica.net</a><span class="dot">·</span>
+      <a href="https://www.revistabiz.ro/honor-pregateste-lansarea-noi-serii-magic9-in-romania/">Revista Biz</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Patents: USPTO weekly grants + IPWatchdog "2026 in Patents" retrospective</h3>
+    <p>The USPTO's Dec 22 issue week produced large flagship tallies reported by patent trackers (e.g. Samsung ~179, Apple ~51 grants), and IPWatchdog published its annual "2026 in Patents" retrospective on Dec 23, noting oddities such as a 55-inventor patent and a 337-claim patent. Figures come from aggregators and were not confirmed against the USPTO database.</p>
+    <div class="meta"><span class="badge b-bad">Unverified</span><span class="when">Grant week Dec 22 / retrospective Dec 23, 2026</span></div>
+    <div class="src">
+      <a href="https://ipwatchdog.com/2026/12/23/2026-in-patents-55-inventor-patents-337-claims-in-one-patent-and-more/">IPWatchdog</a><span class="dot">·</span>
+      <a href="https://resources.nicheoverview.com/2026/12/weekly-update-on-new-patents-2026-12-22/">NicheOverview</a>
+    </div>
+  </article>
+  <div class="empty"><strong>OSIM (Romania patents):</strong> Nimic relevant în ultimele 24h. No qualifying Romanian patent news surfaced in the window.</div>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<!-- ============ 4. PSYCHOLOGY ============ -->
+<section class="cat" id="psychology">
+  <div class="cat-head"><span class="cat-num">04</span><h2><a class="anchor" href="#psychology">Psychology</a></h2></div>
+
+  <div class="sub">Adults — recent, science-based (vs. DSM-5)</div>
+  <article class="item">
+    <h3>Psychodynamic therapy matches STAIR Narrative Therapy for childhood-trauma PTSD</h3>
+    <p>The German multicentre ENHANCE randomized trial (341 analyzed) found manualized trauma-focused psychodynamic therapy non-inferior to STAIR Narrative Therapy for reducing PTSD severity, with near-identical response and remission rates. It widens evidence-based options for adults with PTSD rooted in childhood maltreatment — a condition in the DSM-5 "Trauma- and Stressor-Related Disorders" chapter. The exact December publication date could not be independently confirmed.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">~Dec 9, 2026 (JAMA Psychiatry); date unconfirmed</span></div>
+    <div class="src">
+      <a href="https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2857840">JAMA Psychiatry</a><span class="dot">·</span>
+      <a href="https://fis.tu-dresden.de/portal/en/publications/traumafocused-psychodynamic-therapy-and-stair-narrative-therapy-of-posttraumatic-stress-disorder-related-to-childhood-maltreatment(c5514366-a769-4498-ad91-e67073082bf1).html">TU Dresden research portal</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Generative-AI chatbot gave no benefit for perinatal anxiety or depression (RCT)</h3>
+    <p>A JAMA Network Open trial assigned 400 US pregnant/postpartum participants to a generative-AI chatbot (with a social worker backing up distress alerts) vs. an active control for 12 months, finding no significant improvement in anxiety or depression. Relevant to DSM-5 major depression "with peripartum onset" and anxiety disorders; authors suggest such tools may work better as adjuncts than stand-alone care.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">JAMA Netw Open, Nov 2026 (press Dec 3)</span></div>
+    <div class="src">
+      <a href="https://www.ajmc.com/view/generative-ai-chatbot-shows-no-postpartum-mental-health-benefit">AJMC</a><span class="dot">·</span>
+      <a href="https://www.2minutemedicine.com/ai-health-chatbot-shows-no-benefit-for-perinatal-anxiety-or-depression/">2 Minute Medicine</a>
+    </div>
+  </article>
+
+  <div class="sub">Children — what develops at ~6 (Andrei, b. 2020), what to watch for</div>
+  <article class="item">
+    <h3>Executive function &amp; self-regulation are in an active growth phase</h3>
+    <p>Working memory, impulse control, sustained attention and flexible thinking — largely prefrontal-cortex functions — develop rapidly through the school years. Over the coming year expect him to follow more multi-step instructions and stay with a task roughly 15 minutes. Watch for persistent trouble following 2–3 step directions, extreme impulsivity, or inability to settle relative to peers.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Evergreen developmental guidance</span></div>
+    <div class="src">
+      <a href="https://developingchild.harvard.edu/wp-content/uploads/2024/10/InBrief-Executive-Function-Skills-for-Life-and-Learning-2.pdf">Harvard Center on the Developing Child</a><span class="dot">·</span>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2792574">Best &amp; Miller (review)</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Shift toward logical ("concrete operational") thinking</h3>
+    <p>Around 6–7, thinking moves from preschool magical/egocentric reasoning toward more logical thought: early reasoning, justifying ideas, comparing objects, and better separating fantasy from reality, though abstract reasoning is still immature. Expect steady growth in problem-solving; raise concerns if thinking seems stuck at a much younger level.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Evergreen developmental guidance</span></div>
+    <div class="src">
+      <a href="https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.cognitive-development--ages-6-to-10-years.te6253">Kaiser Permanente</a><span class="dot">·</span>
+      <a href="https://www.scholastic.com/parents/family-life/creativity-and-critical-thinking/development-milestones/cognitive-development-6-7-year-olds.html">Scholastic</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Reading, writing and early math take off — the key learning-difference watch window</h3>
+    <p>First-graders typically start decoding unfamiliar words, reading age-appropriate books, writing simple sentences and doing basic addition/subtraction. Because formal literacy ramps up now, this is the prime age to notice learning differences — flag persistent difficulty decoding, ongoing letter reversals or marked frustration to the pediatrician early, as support helps most when started young.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Evergreen developmental guidance</span></div>
+    <div class="src">
+      <a href="https://www.webmd.com/parenting/child-at-6-milestones">WebMD</a><span class="dot">·</span>
+      <a href="https://sesameworkshop.org/resources/milestones-your-six-year-old/">Sesame Workshop</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Social-emotional growth: friendships, self-comparison, naming feelings</h3>
+    <p>At 6 he increasingly meets social needs through friends and admired adults, begins comparing himself with others (shaping self-esteem), and should be learning to use words rather than outbursts to express frustration. Over the year, expect cooperative play with 2–3 peers for 20+ minutes. Watch for ongoing inability to express/understand emotions, aggression that doesn't ease, or marked withdrawal.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Evergreen developmental guidance</span></div>
+    <div class="src">
+      <a href="https://sesameworkshop.org/resources/milestones-your-six-year-old/">Sesame Workshop</a><span class="dot">·</span>
+      <a href="https://www.greatschools.org/gk/articles/developmental-milestones-your-6-year-old-child/">GreatSchools</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Protect the "inputs": sleep, physical play and screen limits</h3>
+    <p>Brain development at this age is supported by adequate sleep, daily physical activity, reading together, and keeping screens from crowding out play, sleep and family time. Watch for screens displacing active play or sleep; keep steady limits and keep reading aloud with him.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Evergreen developmental guidance</span></div>
+    <div class="src">
+      <a href="https://www.webmd.com/parenting/child-at-6-milestones">WebMD</a><span class="dot">·</span>
+      <a href="https://www.greatschools.org/gk/articles/developmental-milestones-your-6-year-old-child/">GreatSchools</a>
+    </div>
+  </article>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<!-- ============ 5. EDUCATION ============ -->
+<section class="cat" id="education">
+  <div class="cat-head"><span class="cat-num">05</span><h2><a class="anchor" href="#education">Education</a></h2></div>
+
+  <div class="sub">The next ~20 years vs. classical schooling</div>
+  <article class="item">
+    <h3>OECD — Trends Shaping Education 2025</h3>
+    <p>The OECD's triennial foresight report maps the economic, social, technological and environmental forces reshaping schooling, arguing that as AI's capabilities rise, "more profound questions about the overall goals of education" emerge. It promotes strategic foresight and its four "Scenarios for the Future of Schooling"; a companion policy outlook finds lifelong learning increasingly essential yet participation beyond initial education stagnant.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Jan 2025</span></div>
+    <div class="src">
+      <a href="https://www.oecd.org/en/publications/trends-shaping-education-2025_ee6587fd-en/full-report.html">OECD</a><span class="dot">·</span>
+      <a href="https://www.oecd.org/en/topics/future-of-education-and-skills.html">OECD — four scenarios</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>World Economic Forum — Future of Jobs Report 2025</h3>
+    <p>Based on 1,000+ employers across 55 economies, the WEF projects ~22% of jobs disrupted by 2030 (170M created, 92M displaced), with 63% of employers naming skills gaps as the top barrier. Analytical thinking is the most-valued skill, with fast-rising demand for AI, resilience and environmental skills — the strongest recent signal that front-loaded schooling must shift toward continuous reskilling.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Jan 7, 2025</span></div>
+    <div class="src">
+      <a href="https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/">WEF press</a><span class="dot">·</span>
+      <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/">WEF skills outlook</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>UNESCO — "AI and the Future of Education: Disruptions, Dilemmas and Directions" (2025)</h3>
+    <p>Released during UNESCO's 2025 Digital Learning Week, this anthology examines the philosophical, ethical and pedagogical dilemmas AI poses, pointing toward human-centred, equitable and safe adoption with safeguards for learners' and educators' rights. A consistent UNESCO message: teachers remain central regardless of technological advance.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Sept 2, 2025</span></div>
+    <div class="src">
+      <a href="https://unesco.org.uk/resources/ai-and-the-future-of-education-disruptions-dilemmas-and-directions-2025">UNESCO UK</a><span class="dot">·</span>
+      <a href="https://unesdoc.unesco.org/ark:/48223/pf0000395373">UNESCO (related report)</a>
+    </div>
+  </article>
+
+  <div class="sub">Raising a child Andrei's age (b. 2020) — evidence-based</div>
+  <article class="item">
+    <h3>Read together daily (shared reading)</h3>
+    <p>The American Academy of Pediatrics recommends shared/aloud reading from birth through at least kindergarten, describing it as a foundation for language, cognitive and social-emotional development that also strengthens the parent-child bond. For a now reading-emergent 6-year-old, continuing daily shared reading — and favoring print — supports both literacy and attachment.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">AAP policy, 2024</span></div>
+    <div class="src">
+      <a href="https://pubmed.ncbi.nlm.nih.gov/39342414/">AAP policy (PubMed)</a><span class="dot">·</span>
+      <a href="https://www.healthychildren.org/English/news/Pages/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx">HealthyChildren.org</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Screen time: quality, context and conversation over strict hour caps</h3>
+    <p>The AAP's updated digital-media guidance (early 2026) drops the old fixed hour cap for school-age children in favor of the "5 Cs" and a focus on content quality, context and conversation. For ages ~6–12 it warns that media misuse links to poorer sleep, attention and school performance, and advises shared devices, screen-free family times, and content that builds skills; the free Family Media Plan helps set household rules.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">AAP 2026 update</span></div>
+    <div class="src">
+      <a href="https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx">HealthyChildren.org</a><span class="dot">·</span>
+      <a href="https://www.edsurge.com/news/2026-02-05-new-aap-screen-time-recommendations-focus-less-on-screens-more-on-family-time">EdSurge</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Protect time for play (including unstructured, child-led play)</h3>
+    <p>The AAP's "The Power of Play" report concludes that play — especially child-led, unstructured play and "playful learning" — builds executive function, language and social skills, strengthens caregiver bonds and buffers stress, and that real-time social play beats digital media for learning. It urges families and schools to protect play rather than crowd it out with academic pressure or screens.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">AAP clinical report, 2018 (current)</span></div>
+    <div class="src">
+      <a href="https://www.healthychildren.org/English/family-life/power-of-play/Pages/the-power-of-play-how-fun-and-games-help-children-thrive.aspx">HealthyChildren.org</a><span class="dot">·</span>
+      <a href="https://www.sarahlawrence.edu/cdi/pediatricsplay.pdf">Pediatrics (Yogman et al.)</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Build social-emotional skills — they pay off long-term</h3>
+    <p>Meta-analyses of school-based social-emotional learning find lasting benefits: Durlak et al. (2011) reported roughly 11-percentile-point academic gains plus reduced aggression and distress, and a 2017 follow-up found gains persisting for years. Practically, coaching a 6-year-old to name feelings, self-regulate and cooperate supports both wellbeing and later achievement. Exact long-term magnitudes rest on a smaller study subset.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Meta-analyses 2011 &amp; 2017</span></div>
+    <div class="src">
+      <a href="https://casel.org/2017-meta-analysis-summary/">CASEL</a><span class="dot">·</span>
+      <a href="https://www.edutopia.org/sel-research-learning-outcomes">Edutopia</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Weave "number talk" into everyday life (early numeracy)</h3>
+    <p>Stanford's DREME network synthesizes evidence that everyday parent "number talk" is critical to early math, helping children link number words and numerals to quantities; a longitudinal study found toddler-era number talk predicted later understanding of cardinal number, independent of income. For a 6-year-old, counting, comparing and discussing numbers during play, cooking and shopping supports numeracy. Evidence is largely correlational.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">DREME synthesis; Levine et al. 2010</span></div>
+    <div class="src">
+      <a href="https://dreme.stanford.edu/news/making-the-most-of-talk-about-numbers">Stanford DREME</a>
+    </div>
+  </article>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<!-- ============ 6. MEDICINE ============ -->
+<section class="cat" id="medicine">
+  <div class="cat-head"><span class="cat-num">06</span><h2><a class="anchor" href="#medicine">Medicine</a></h2></div>
+  <div class="note">The strict Dec 23–26 window was effectively quiet (holiday). The three verified approvals below land on Dec 21–22, 2026 — within ~4–5 days — each confirmed by multiple independent outlets.</div>
+
+  <article class="item">
+    <h3>FDA accelerated approval — anito-cel (Zenddmya), CAR-T for multiple myeloma</h3>
+    <p>The FDA granted accelerated approval to anitocabtagene autoleucel (Gilead/Kite) for adults with relapsed or refractory multiple myeloma after at least three prior lines of therapy — the third BCMA-directed CAR-T in this setting. It is backed by the phase 2 iMMagine-1 trial (reported ~96% overall / ~76% complete response) and carries a boxed warning for CRS/ICANS.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 22, 2026</span></div>
+    <div class="src">
+      <a href="https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma">OncLive</a><span class="dot">·</span>
+      <a href="https://www.biopharminternational.com/view/fda-zenddmya-relapsed-refractory-multiple-myeloma">BioPharm International</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>FDA approval — lorundrostat (Lohypto) for uncontrolled hypertension</h3>
+    <p>The FDA approved lorundrostat (Mineralys Therapeutics), a selective aldosterone synthase inhibitor, for adults whose blood pressure is not controlled on other drugs, used in combination. It is reported usable down to an eGFR as low as 30, following AstraZeneca's baxdrostat earlier in 2026; US launch is expected in early January 2027.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 21, 2026</span></div>
+    <div class="src">
+      <a href="https://www.healio.com/news/cardiology/20261221/lohypto-approved-to-treat-patients-with-uncontrolled-hypertension">Healio</a><span class="dot">·</span>
+      <a href="https://www.tctmd.com/news/lorundrostat-gains-fda-approval-hypertension-treatment">TCTMD</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>FDA label expansion — Cablivi usable without plasma exchange in adult iTTP</h3>
+    <p>The FDA approved an expanded indication for Cablivi (caplacizumab, Sanofi) in adults with immune-mediated thrombotic thrombocytopenic purpura, allowing use with immunosuppressive therapy with or without plasma exchange — based on the phase 3 MAYARI study — to help centers that cannot readily offer plasma exchange. A severe-bleeding warning remains.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 22, 2026</span></div>
+    <div class="src">
+      <a href="https://www.morningstar.com/news/pr-newswire/20261222ny25073/sanofis-cablivi-approved-in-the-us-for-attpittp-with-or-without-plasma-exchange-in-adults">Sanofi (PR Newswire)</a><span class="dot">·</span>
+      <a href="https://www.bioworld.com/articles/375663-first-nanobody-to-market-sanofi-s-cablivi-wins-fda-approval-for-treating-attp">BioWorld</a>
+    </div>
+  </article>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<!-- ============ 7. ECONOMY ============ -->
+<section class="cat" id="economy">
+  <div class="cat-head"><span class="cat-num">07</span><h2><a class="anchor" href="#economy">Economy — M&amp;A</a></h2></div>
+  <div class="note">Deals above the briefing thresholds (EU &gt; €100M; US/China &gt; $100M; Romania &gt; €1M) announced in or just around the window.</div>
+
+  <article class="item">
+    <h3>Haveli Investments to take Commerce.com private for ~$380M</h3>
+    <p>Commerce.com (Nasdaq: CMRC) agreed to be acquired by affiliates of software PE firm Haveli Investments at $4.15/share in cash — an enterprise value of about $380M and roughly a 28% premium — via a tender offer targeted to close in Q1 2027. Sector: e-commerce software.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 23, 2026</span></div>
+    <div class="src">
+      <a href="https://globenewswire.com/news-release/2026/12/23/3427161/0/en/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash.html">Company release</a><span class="dot">·</span>
+      <a href="https://unusualwhales.com/news/commerce-com-8-k-haveli-buyout-2026-12-23">SEC 8-K</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>TransDigm's Extant Aerospace completes ~$240M purchase of Woodward product lines</h3>
+    <p>TransDigm's Extant Aerospace unit closed its acquisition of hydraulic actuation and motion-control product lines from Woodward HRT for about $240M in cash (announced September, closed Dec 23). The lines support military platforms such as the C-17 and Bell H-1 plus commercial aircraft. Sector: aerospace &amp; defense.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 23, 2026 (closing)</span></div>
+    <div class="src">
+      <a href="https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974384.html">PR Newswire</a><span class="dot">·</span>
+      <a href="https://www.sec.gov/Archives/edgar/data/0001260221/000126022126000083/exhibit991pressreleaseexta.htm">TransDigm 8-K</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Chubb to buy Panama's ASSA Seguros for ~$1.2B</h3>
+    <p>Chubb agreed to acquire ASSA Seguros, the insurance arm of Panama's Grupo ASSA and the largest privately held insurer in Central America, for about $1.2B in cash. ASSA operates across six markets with roughly $1B in gross premiums; closing is targeted for 2027, pending regulatory approvals. Sector: insurance.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 22, 2026</span></div>
+    <div class="src">
+      <a href="https://www.insurancejournal.com/news/international/2026/12/22/896814.htm">Insurance Journal</a><span class="dot">·</span>
+      <a href="https://www.businessinsurance.com/chubb-to-buy-central-american-insurer-for-1-2-billion/">Business Insurance</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Altria &amp; Japan Tobacco table "best and final" ~£30bn bid for Imperial Brands (rejected)</h3>
+    <p>Altria and Japan Tobacco raised their joint offer for UK tobacco group Imperial Brands to about £30.06bn (~$38.4B), or £40/share in cash, calling it a "best and final" bid. This is a takeover proposal, not an agreed deal — Imperial's board had rejected earlier offers and the consortium urged engagement. Sector: tobacco.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Dec 23, 2026 (contested bid, not agreed)</span></div>
+    <div class="src">
+      <a href="https://virginiabusiness.com/altria-japan-tobacco-raise-imperial-brands-bid-to-38-37b-in-cash/">Virginia Business (via Reuters)</a><span class="dot">·</span>
+      <a href="https://news.bgov.com/mergers-and-acquisitions/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share">Bloomberg Government</a>
+    </div>
+  </article>
+  <div class="empty"><strong>Romania (&gt; €1M):</strong> Nimic relevant în ultimele 24h. Romanian deals found all predate the window (e.g. PPC's ~€93M energy purchases on Dec 7, Tenaris/Artrom €86M on Dec 9, AROBS/Carl Zeiss DI €8.8M on Dec 16) — none newly announced in Dec 23–26.</div>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<!-- ============ 8. POLITICS ============ -->
+<section class="cat" id="politics">
+  <div class="cat-head"><span class="cat-num">08</span><h2><a class="anchor" href="#politics">Politics</a></h2></div>
+  <div class="note">Christmas recess: little was newly adopted strictly on Dec 23–26. Closest items are date-flagged. Primary sources (EUR-Lex, Monitorul Oficial, Federal Register) could not be opened directly this session; confirmations are multi-source secondary.</div>
+
+  <div class="sub">Appointments</div>
+  <article class="item">
+    <h3>USA — Senate confirms 103 Trump executive-branch nominees in one package</h3>
+    <p>On Dec 20 the Senate confirmed about 103 nominees as a single bloc (reported 50–47) as the Republican majority rushed to fill posts before Democrats take control in January. The batch included new heads of the CFPB and National Counterterrorism Center, two SEC commissioners, five US attorneys and roughly two dozen ambassadors; the FTC and Colombia-ambassador picks were rejected.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 20, 2026 (just outside strict window)</span></div>
+    <div class="src">
+      <a href="https://www.timesfreepress.com/news/2026/dec/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts/">Times Free Press (AP)</a><span class="dot">·</span>
+      <a href="https://www.wpxi.com/news/politics/senate-confirms-more/67DKB7P7N4YGZPIXUPTGR6ML2Q/">WPXI (AP)</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>Romania — Cristian Bușoi appointed Minister of Energy</h3>
+    <p>President Nicușor Dan signed the decree appointing Cristian Bușoi as Energy Minister after Dumitru Chisăliță resigned (having served only ~46 days). Bușoi left the PNL because the role is incompatible with party membership, entering the government as an independent.</p>
+    <div class="meta"><span class="badge b-ok">Verified</span><span class="when">Dec 11, 2026 (context, outside window)</span></div>
+    <div class="src">
+      <a href="https://www.mediafax.ro/english/cristian-busoi-is-the-new-minister-of-energy-23858259">Mediafax</a><span class="dot">·</span>
+      <a href="https://balkangreenenergynews.com/cristian-busoi-named-romanias-new-energy-minister/">Balkan Green Energy News</a>
+    </div>
+  </article>
+  <div class="empty"><strong>EU leadership:</strong> Nimic relevant în ultimele 24h. No new EU Commission/EEAS/agency-head appointment surfaced for Dec 23–26.</div>
+
+  <div class="sub">New laws (adopted / taking effect)</div>
+  <article class="item">
+    <h3>Romania — law letting the Government issue simple ordinances during recess</h3>
+    <p>President Nicușor Dan promulgated on Dec 22 the enabling law (PL-x 792/2026) authorizing the Government to adopt ordinary ("simple") ordinances during the parliamentary vacation, valid until Parliament reconvenes in early 2027. Passed by the Chamber of Deputies on Dec 16 (168–66, 20 abstentions); unlike emergency ordinances these need no "extraordinary situation" but cannot touch organic-law domains. The exact Monitorul Oficial number is unconfirmed.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Promulgated Dec 22, 2026 (MO number NEVERIFICAT)</span></div>
+    <div class="src">
+      <a href="https://www.bursa.ro/-presedintele-nicusor-dan-a-promulgat-legea-care-permite-guvernului-sa-emita-ordonante-in-vacanta-parlamentara-07835160">Bursa</a><span class="dot">·</span>
+      <a href="https://observatornews.ro/politic/nicusor-dan-a-promulgat-legea-care-permite-guvernului-sa-emita-ordonante-in-timpul-vacantei-parlamentare-676528.html">Observator</a>
+    </div>
+  </article>
+  <article class="item">
+    <h3>EU — Deforestation Regulation (EUDR) becomes applicable on Dec 30, 2026</h3>
+    <p>The EU anti-deforestation rules become applicable for medium and large operators on Dec 30, 2026 (and June 30, 2027 for micro/small operators) — days after this window. The date was fixed by the one-year postponement regulation published in late December 2025; no further 2026 postponement surfaced, so the Dec 30 start stands.</p>
+    <div class="meta"><span class="badge b-warn">Partial</span><span class="when">Applies Dec 30, 2026</span></div>
+    <div class="src">
+      <a href="https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation">European Commission</a><span class="dot">·</span>
+      <a href="https://www.bakermckenzie.com/en/insight/publications/alerts/2025/12/european-union-provisional-agreement-on-eudr-one-year-postponement">Baker McKenzie</a>
+    </div>
+  </article>
+  <div class="empty"><strong>USA new laws:</strong> Nimic relevant în ultimele 24h. No new federal law was signed strictly within Dec 23–26; the nearest item was a stopgap government-funding bill signed around Dec 12 (next deadline March 2027).</div>
+  <a class="totop" href="#top">↑ Back to contents</a>
+</section>
+
+<footer>
+  <p><strong>Daily Briefing</strong> · Edition of December 26, 2026. Compiled from public sources; summaries are written in the editor's own words. Confidence badges reflect how many independent sources confirmed each item — <span style="color:#7fe3a4">Verified</span> (≥2 independent), <span style="color:#e9c67f">Partial</span> (one strong source or an unconfirmed detail), <span style="color:#f0a79c">Unverified</span> (single/promotional source). Treat items outside the strict 24–48h window, flagged by date, as the freshest available context.</p>
+  <p><a href="arhiva/">📂 Archive — past editions</a></p>
+</footer>
+
+</div>
+</body>
+</html>

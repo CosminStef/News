@@ -1,0 +1,10 @@
+{
+  "name": "Daily Briefing",
+  "short_name": "Briefing",
+  "description": "Personal daily news briefing",
+  "display": "standalone",
+  "start_url": ".",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "icons": []
+}
